@@ -1,0 +1,36 @@
+# Revisio — preuzimanje
+
+Revisio prati verzije Word i Excel dokumenata: pokazuje šta je promenjeno između verzija,
+čuva istoriju i omogućava razmenu sa koautorom.
+
+## ⤓ [Preuzmi poslednju verziju](https://github.com/zkucekovic/Revisio-download/releases/latest)
+
+Na stranici izdanja, u delu **Assets**, izaberi fajl za svoj računar:
+
+| Računar | Fajl |
+|---|---|
+| Windows 10 / 11 | `Revisio-…-Windows-Setup.exe` |
+| Mac sa M1–M4 procesorom (većina od 2021) | `Revisio-…-mac-arm64.dmg` |
+| Mac sa Intel procesorom | `Revisio-…-mac-intel.dmg` |
+
+Na Mac-u: Meni  › O ovom Mac računaru › „Čip“ ili „Procesor“ pokazuje koji procesor imaš.
+
+## Instalacija
+
+**Windows:** pokreni `Setup.exe`. Ako se pojavi „Windows je zaštitio računar“, klikni
+**Više informacija › Ipak pokreni**.
+
+**macOS:** otvori DMG i prevuci **Revisio** u **Applications**. Pri prvom pokretanju macOS kaže da ne
+može da proveri aplikaciju: otvori **Podešavanja sistema › Privatnost i bezbednost** i klikni
+**Ipak otvori**. Ovo se radi samo jednom.
+
+**Nova verzija** se instalira preko stare; licenca i podešavanja ostaju sačuvani. Aplikacija sama
+javlja kad je dostupna nova verzija.
+
+## Registracija
+
+Aplikacija se aktivira licencnim ključem vezanim za računar. Na ekranu „Registracija“ klikni
+**Pošalji e-poštom** ili **Kopiraj ID** i pošalji ID računara autoru; dobićeš ključ koji nalepiš u aplikaciju.
+
+---
+Ovaj repozitorijum sadrži samo instalacione fajlove i opise izmena; izvorni kod nije javan.
