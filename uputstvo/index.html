@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisio uputstvo</title>
+<meta name="description" content="Korisničko uputstvo za Revisio — čuvanje i poređenje verzija Word i Excel dokumenata.">
+<style>
+:root{
+  --red:#e30613;--red-dark:#b8050f;--red-soft:#fdecee;
+  --ink:#1d2330;--mut:#5d6677;--line:#e3e7ee;--bg:#ffffff;--soft:#f6f7fa;--card:#ffffff;
+  --ins:#11723b;--ins-bg:#e3f6e9;--del:#b3261e;--del-bg:#fde7e6;--chg:#fff7d6;--chg-line:#e2a400;
+  --tip:#eef5ff;--tip-line:#3b6fd8;--warn:#fff8e6;--warn-line:#e2a400;
+  --r:12px;--w:760px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --ink:#e8eaf0;--mut:#a3abbb;--line:#2e3442;--bg:#14171d;--soft:#1b1f27;--card:#1b1f27;
+  --red-soft:#3a1518;--ins:#7fd9a0;--ins-bg:#16301f;--del:#ff9a92;--del-bg:#3a1a19;--chg:#3a3216;
+  --tip:#172235;--warn:#2f2814;
+}}
+:root[data-theme="dark"]{
+  --ink:#e8eaf0;--mut:#a3abbb;--line:#2e3442;--bg:#14171d;--soft:#1b1f27;--card:#1b1f27;
+  --red-soft:#3a1518;--ins:#7fd9a0;--ins-bg:#16301f;--del:#ff9a92;--del-bg:#3a1a19;--chg:#3a3216;
+  --tip:#172235;--warn:#2f2814;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--red)}a:hover{color:var(--red-dark)}
+
+/* zaglavlje */
+.hero{background:var(--red);color:#fff;padding:44px 16px 40px}
+.hero .in{max-width:1100px;margin:0 auto;display:flex;gap:22px;align-items:center}
+.mark{flex:none;width:72px;height:72px;background:#fff;color:var(--red);display:flex;align-items:center;justify-content:center;font:700 52px/1 Arial,Helvetica,sans-serif}
+.hero h1{margin:0;font-size:34px;line-height:1.2;letter-spacing:-.3px}
+.hero p{margin:6px 0 0;font-size:18px;opacity:.92}
+
+/* raspored */
+.layout{max-width:1100px;margin:0 auto;padding:0 16px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px}
+nav.toc{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:28px 0}
+nav.toc b{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.8px;color:var(--mut);margin-bottom:8px}
+nav.toc ol{list-style:none;margin:0;padding:0;counter-reset:t}
+nav.toc li{counter-increment:t}
+nav.toc a{display:flex;gap:10px;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.35}
+nav.toc a:before{content:counter(t);color:var(--mut);font-variant-numeric:tabular-nums;min-width:16px}
+nav.toc a:hover{background:var(--soft)}
+nav.toc a.on{background:var(--red-soft);color:var(--red);font-weight:600}
+nav.toc a.on:before{color:var(--red)}
+main{max-width:var(--w);padding:28px 0 80px;min-width:0}
+
+/* sadržaj */
+section{padding-top:18px;margin-bottom:34px}
+h2{font-size:27px;line-height:1.25;margin:0 0 14px;letter-spacing:-.2px;display:flex;gap:12px;align-items:baseline}
+h2 .n{flex:none;color:#fff;background:var(--red);font-size:16px;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;transform:translateY(-3px)}
+h3{font-size:20px;margin:28px 0 8px}
+p{margin:0 0 14px}
+.lead{font-size:19px;color:var(--mut)}
+ol.steps{list-style:none;padding:0;margin:0 0 18px;counter-reset:s}
+ol.steps>li{counter-increment:s;position:relative;padding:0 0 14px 44px}
+ol.steps>li:before{content:counter(s);position:absolute;left:0;top:1px;width:30px;height:30px;border-radius:50%;border:2px solid var(--red);color:var(--red);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+ul{padding-left:22px;margin:0 0 14px}li{margin-bottom:4px}
+.btn{display:inline-block;font:600 .9em system-ui,sans-serif;background:var(--soft);border:1px solid var(--line);border-radius:7px;padding:1px 8px;white-space:nowrap}
+.btn.primary{background:#2f5bd3;border-color:#2f5bd3;color:#fff}
+kbd{font:600 .85em ui-monospace,Menlo,Consolas,monospace;background:var(--soft);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px}
+figure{margin:16px 0 24px}
+figure img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 24px rgba(20,30,50,.08)}
+figcaption{font-size:14.5px;color:var(--mut);margin-top:8px}
+.box{border-left:4px solid var(--tip-line);background:var(--tip);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0 20px}
+.box.warn{border-color:var(--warn-line);background:var(--warn)}
+.box.ok{border-color:var(--ins);background:var(--ins-bg)}
+.box b:first-child{display:block;margin-bottom:2px}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.os{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:12px 0 18px}
+.os>div{border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;background:var(--card)}
+.os h3{margin-top:0}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin:10px 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+ins{background:var(--ins-bg);color:var(--ins);text-decoration:none;border-bottom:2px solid var(--ins);padding:0 3px;border-radius:2px}
+del{background:var(--del-bg);color:var(--del);padding:0 3px;border-radius:2px}
+.chgp{border-left:4px solid var(--chg-line);background:var(--chg);padding:0 8px}
+.chgc{background:var(--chg);padding:0 8px;border-radius:3px}
+details{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;background:var(--card)}
+summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none;display:flex;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"+";color:var(--red);font-weight:700;width:14px}
+details[open] summary:before{content:"–"}
+details>div{padding:0 16px 6px 40px}
+code{font:.88em ui-monospace,Menlo,Consolas,monospace;background:var(--soft);padding:1px 5px;border-radius:4px;word-break:break-all}
+.dl{display:inline-block;background:var(--red);color:#fff!important;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:9px;margin:4px 0 14px}
+.dl:hover{background:var(--red-dark)}
+footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:18px;margin-top:40px}
+.theme{position:fixed;right:14px;bottom:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 12px;font:14px system-ui;cursor:pointer}
+
+@media (max-width:860px){
+  .layout{display:block}
+  nav.toc{position:static;max-height:none;padding:20px 0 0;border-bottom:1px solid var(--line)}
+  nav.toc ol{columns:2;column-gap:12px}
+  .hero{padding:30px 16px}.hero h1{font-size:27px}.mark{width:56px;height:56px;font-size:40px}
+  h2{font-size:23px}
+}
+@media (max-width:480px){nav.toc ol{columns:1}body{font-size:16.5px}}
+@media print{
+  nav.toc,.theme{display:none}.layout{display:block}.hero{background:none;color:var(--ink);padding:0 0 20px}
+  .mark{border:2px solid var(--red)}section{break-inside:avoid-page}figure{break-inside:avoid}
+  details{break-inside:avoid}details>div{display:block}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="in">
+    <div class="mark" aria-hidden="true">R</div>
+    <div>
+      <h1>Revisio — korisničko uputstvo</h1>
+      <p>Čuvanje i poređenje verzija Word i Excel dokumenata, bez fajlova „rad_final_v7.docx“.</p>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+<nav class="toc" aria-label="Sadržaj">
+  <b>Sadržaj</b>
+  <ol>
+    <li><a href="#sta-je">Šta je Revisio</a></li>
+    <li><a href="#instalacija">Instalacija</a></li>
+    <li><a href="#registracija">Registracija</a></li>
+    <li><a href="#prvi-koraci">Prvi koraci</a></li>
+    <li><a href="#cuvanje">Čuvanje verzije</a></li>
+    <li><a href="#izmene">Pregled izmena</a></li>
+    <li><a href="#istorija">Istorija i poređenje</a></li>
+    <li><a href="#vracanje">Vraćanje stare verzije</a></li>
+    <li><a href="#koautor">Rezervna kopija i koautor</a></li>
+    <li><a href="#nova-verzija">Nova verzija aplikacije</a></li>
+    <li><a href="#pitanja">Česta pitanja</a></li>
+  </ol>
+</nav>
+
+<main>
+
+<section id="sta-je">
+  <h2><span class="n">1</span>Šta je Revisio</h2>
+  <p class="lead">Revisio pamti svaku važnu verziju vašeg rada i pokazuje tačno šta se promenilo između njih —
+    kao „Praćenje izmena“ u Wordu, ali za ceo projekat i za sve verzije unazad.</p>
+  <p>Umesto da čuvate fajlove kao <i>Rad.docx</i>, <i>Rad_ispravljen.docx</i>, <i>Rad_konacno.docx</i>…, radite u jednom
+    fajlu kao i do sada. Kad završite deo posla, u Revisiju kliknete <span class="btn primary">💾 Sačuvaj verziju</span> i
+    napišete jednu rečenicu o tome šta ste uradili. Kasnije u svakom trenutku možete:</p>
+  <ul>
+    <li>videti šta je dodato, obrisano ili izmenjeno — reč po reč u Wordu, ćelija po ćeliju u Excelu,</li>
+    <li>uporediti bilo koje dve verzije (npr. onu poslatu mentoru i današnju),</li>
+    <li>vratiti tekst iz stare verzije, bez rizika da izgubite sadašnji,</li>
+    <li>razmenjivati verzije sa koautorom preko Dropbox-a, OneDrive-a, Google Drive-a ili USB diska.</li>
+  </ul>
+  <div class="box ok"><b>Vaši fajlovi ostaju tamo gde jesu.</b>
+    <p>Revisio ne premešta, ne menja i ne briše vaše dokumente. Word i Excel koristite potpuno isto kao i ranije.</p></div>
+  <p>Ovo uputstvo u svakom trenutku otvarate dugmetom <span class="btn">❓ Uputstvo</span> gore desno u aplikaciji.</p>
+</section>
+
+<section id="instalacija">
+  <h2><span class="n">2</span>Instalacija</h2>
+  <a class="dl" href="https://github.com/zkucekovic/Revisio-download/releases/latest">⤓ Preuzmi Revisio</a>
+  <p>Na stranici za preuzimanje, u delu <b>Assets</b>, izaberite fajl za svoj računar:</p>
+  <div class="os">
+    <div>
+      <h3>Windows 10 i 11</h3>
+      <ol class="steps">
+        <li>Preuzmite fajl koji se završava sa <b>Windows-Setup.exe</b>.</li>
+        <li>Dvaput kliknite na njega i pratite uputstva. Administratorska lozinka nije potrebna.</li>
+        <li>Ako se pojavi plavi prozor <i>„Windows je zaštitio računar“</i>, kliknite <b>Više informacija</b>, pa
+          <b>Ipak pokreni</b>.</li>
+        <li>Revisio je u Start meniju i (ako ste tako izabrali) na radnoj površini.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Mac</h3>
+      <ol class="steps">
+        <li>Proverite procesor: meni <b></b> › <b>O ovom Mac računaru</b>. Ako piše <i>Apple M1, M2, M3 ili M4</i>,
+          preuzmite <b>mac-arm64.dmg</b>; ako piše <i>Intel</i>, preuzmite <b>mac-intel.dmg</b>.</li>
+        <li>Otvorite preuzeti fajl i prevucite ikonicu <b>Revisio</b> u folder <b>Applications</b>.</li>
+        <li>Pokrenite Revisio. Mac će reći da ne može da proveri aplikaciju — kliknite <b>Gotovo</b>
+          (ne „Premesti u smeće“).</li>
+        <li>Otvorite <b>Podešavanja sistema</b> › <b>Privatnost i bezbednost</b>, spustite se do poruke o aplikaciji
+          Revisio i kliknite <b>Ipak otvori</b>, pa potvrdite lozinkom računara.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="box"><b>Zašto ova upozorenja?</b>
+    <p>Windows i Mac upozoravaju na svaku aplikaciju koja nije kupljena kroz njihovu prodavnicu. To je uobičajeno
+      i radi se samo jednom, pri prvom pokretanju.</p></div>
+</section>
+
+<section id="registracija">
+  <h2><span class="n">3</span>Registracija</h2>
+  <p>Pri prvom pokretanju Revisio traži registraciju. Ključ važi samo za vaš računar.</p>
+  <ol class="steps">
+    <li>Kliknite <span class="btn primary">✉ Pošalji e-poštom</span> — otvoriće se nova poruka sa ID-jem vašeg računara.
+      Samo je pošaljite. (Ili kliknite <span class="btn">⧉ Kopiraj ID</span> i nalepite ga u poruku sami.)</li>
+    <li>Dobićete odgovor sa <b>licencnim ključem</b> — dugačkim nizom slova i brojeva.</li>
+    <li>Kopirajte ceo ključ, nalepite ga u polje <b>Licencni ključ</b> i kliknite <span class="btn primary">🔑 Aktiviraj</span>.</li>
+  </ol>
+  <figure><img src="img/12-registracija.webp" alt="Ekran za registraciju sa ID-jem računara i poljem za ključ" loading="lazy">
+    <figcaption>Ekran za registraciju. ID računara je ispisan na vrhu.</figcaption></figure>
+  <p>Ovo se radi samo jednom. Ako kasnije zamenite računar, javite se za novi ključ.</p>
+</section>
+
+<section id="prvi-koraci">
+  <h2><span class="n">4</span>Prvi koraci</h2>
+  <h3>Upišite svoje ime</h3>
+  <p>Na početku Revisio pita za vaše ime. Ono se upisuje uz svaku verziju koju sačuvate, da bi se u zajedničkom radu
+    videlo ko je šta menjao. Ime kasnije možete promeniti klikom na <span class="btn">👤</span> gore desno.</p>
+
+  <h3>Otvorite folder projekta</h3>
+  <p><b>Projekat</b> je obična fascikla (folder) na vašem računaru u kojoj držite sve fajlove jednog rada — na primer
+    disertaciju, tabele sa podacima i prateće dokumente.</p>
+  <ol class="steps">
+    <li>Kliknite <span class="btn primary">Otvori folder projekta</span>.</li>
+    <li>Izaberite folder u kome je vaš rad i potvrdite.</li>
+  </ol>
+  <figure><img src="img/01-pocetak.webp" alt="Početni ekran sa dugmetom Otvori folder projekta" loading="lazy">
+    <figcaption>Početni ekran. Ispod dugmeta su nedavno otvoreni projekti — za sledeći put.</figcaption></figure>
+
+  <h3>Uključite praćenje verzija</h3>
+  <p>Kad prvi put otvorite neki folder, Revisio pita da li da počne da prati verzije. Kliknite
+    <span class="btn primary">Uključi praćenje verzija</span>. Ovo se radi jednom po projektu.</p>
+  <figure><img src="img/02-ukljuci.webp" alt="Ekran za uključivanje praćenja verzija" loading="lazy"></figure>
+  <div class="box"><b>Dobro je znati</b>
+    <p>U folderu projekta pojaviće se skrivena fascikla u kojoj Revisio čuva istoriju. Nemojte je brisati —
+      u njoj su sve vaše sačuvane verzije.</p></div>
+</section>
+
+<section id="cuvanje">
+  <h2><span class="n">5</span>Čuvanje verzije</h2>
+  <p>Radite u Wordu i Excelu kao i obično, i čuvajte fajlove kao i uvek (<kbd>Ctrl</kbd>+<kbd>S</kbd> ili
+    <kbd>⌘</kbd>+<kbd>S</kbd>). Kad završite neku celinu — poglavlje, ispravke po komentarima, novu tabelu — sačuvajte
+    verziju u Revisiju:</p>
+  <ol class="steps">
+    <li><b>Zatvorite dokument</b> u Wordu ili Excelu (da bi se sačuvala poslednja izmena).</li>
+    <li>U Revisiju kliknite <b>Trenutno stanje</b> levo gore. Videćete koji fajlovi su promenjeni i šta je u njima novo.</li>
+    <li>U polje <b>Šta je promenjeno?</b> napišite kratak opis, npr. <i>„Ispravke posle komentara mentora“</i>.</li>
+    <li>Po želji upišite <b>oznaku prekretnice</b> — npr. <i>„Poslato mentoru“</i> ili <i>„Predato časopisu“</i>.
+      Takve verzije se lako pronalaze u istoriji.</li>
+    <li>Kliknite <span class="btn primary">💾 Sačuvaj verziju</span>.</li>
+  </ol>
+  <figure><img src="img/03-sacuvaj.webp" alt="Ekran Trenutno stanje sa formom za čuvanje verzije i izmenama ispod" loading="lazy">
+    <figcaption>Levo je istorija svih verzija; desno opis nove verzije, a ispod — šta se promenilo od prethodne.</figcaption></figure>
+  <div class="box ok"><b>Koliko često?</b>
+    <p>Kad god biste inače napravili novu kopiju fajla: na kraju radnog dana, pre slanja nekome, posle većih ispravki.
+      Nema ograničenja — verzije zauzimaju malo prostora.</p></div>
+</section>
+
+<section id="izmene">
+  <h2><span class="n">6</span>Pregled izmena</h2>
+  <p>Revisio izmene prikazuje bojama:</p>
+  <div class="legend">
+    <span><del>precrtano crveno</del> = obrisano</span>
+    <span><ins>podvučeno zeleno</ins> = dodato</span>
+    <span><span class="chgp">žuta traka levo</span> = izmenjen pasus</span>
+    <span><span class="chgc">žuto polje</span> = izmenjena ćelija u Excelu</span>
+  </div>
+
+  <h3>Word dokumenti</h3>
+  <p>Prikazuju se samo pasusi koji su promenjeni, i po jedan pasus pre i posle njih da biste znali gde se nalazite.
+    Sve ostalo je sklopljeno u traku <span class="btn">⋯ 28 nepromenjenih pasusa ⋯</span>, pa ne morate da prelistavate
+    ceo dokument.</p>
+  <figure><img src="img/05-word.webp" alt="Prikaz izmena u Word dokumentu sa sklopljenim delom" loading="lazy">
+    <figcaption>Dodate reči su zelene, a sklopljena traka krije 28 pasusa koji nisu menjani.</figcaption></figure>
+  <ul>
+    <li><b>Klik na traku</b> otvara sakriveni deo na licu mesta. Klik na <span class="btn">▴ Sakrij</span> (na vrhu ili
+      dnu) ga ponovo sklapa.</li>
+    <li><span class="btn">⊕ Prikaži sve</span> otvara ceo dokument, <span class="btn">⊖ Samo izmene</span> ga vraća na
+      pregled samo izmena.</li>
+    <li>Klik na strelicu <span class="btn">▾</span> pored imena fajla sklapa ceo fajl — korisno kad je promenjeno više fajlova.</li>
+    <li>Dugmad <span class="btn">↑ Prethodna</span> i <span class="btn">↓ Sledeća</span> dole desno skaču s jedne izmene
+      na drugu (ili tasteri <kbd>p</kbd> i <kbd>n</kbd>).</li>
+  </ul>
+  <figure><img src="img/06-rasireno.webp" alt="Raširen sklopljeni deo dokumenta" loading="lazy">
+    <figcaption>Raširen deo je obeležen sivom linijom levo.</figcaption></figure>
+
+  <h3>Excel tabele</h3>
+  <p>Excel se prikazuje kao tabela: izmenjene ćelije su žute (stara vrednost precrtana, nova zelena), a redovi bez
+    izmena su sklopljeni isto kao pasusi u Wordu. Ispod tabele je i spisak svih izmenjenih ćelija.</p>
+  <figure><img src="img/07-excel.webp" alt="Prikaz izmena u Excel tabeli" loading="lazy">
+    <figcaption>U tabeli su promenjeni podaci za dve godine.</figcaption></figure>
+  <div class="box warn"><b>Šta se ne vidi u pregledu</b>
+    <p>Pregled prikazuje tekst, naslove i tabele u Wordu, i vrednosti i formule u Excelu. Promene formatiranja, slika,
+      fusnota i komentara se ne prikazuju — ali se <b>čuvaju</b> u verzijama i vraćaju se zajedno sa fajlom.</p></div>
+</section>
+
+<section id="istorija">
+  <h2><span class="n">7</span>Istorija i poređenje verzija</h2>
+  <p>Levo je spisak svih sačuvanih verzija, najnovija na vrhu. Uz svaku piše opis, datum i ko ju je sačuvao.
+    Verzije sa oznakom prekretnice imaju ljubičastu oznaku 🏷.</p>
+  <p><b>Kliknite na verziju</b> da vidite šta je u njoj promenjeno u odnosu na prethodnu.</p>
+  <figure><img src="img/04-verzija.webp" alt="Prikaz jedne sačuvane verzije sa izmenama" loading="lazy">
+    <figcaption>Izabrana je verzija sa oznakom „Poslato mentoru“.</figcaption></figure>
+  <h3>Poređenje bilo koje dve verzije</h3>
+  <p>Iznad izmena je padajući meni <b>Prikaži izmene u odnosu na</b>. Izaberite bilo koju drugu verziju — na primer
+    onu koju ste poslali mentoru — i videćete sve što se promenilo od tada do izabrane verzije.</p>
+  <figure><img src="img/08-poredjenje.webp" alt="Padajući meni za izbor verzije za poređenje" loading="lazy"></figure>
+  <h3>Dodavanje oznake kasnije</h3>
+  <p>Oznaku možete dodati i već sačuvanoj verziji: kliknite na nju, pa na <span class="btn">＋ Oznaka</span>.</p>
+</section>
+
+<section id="vracanje">
+  <h2><span class="n">8</span>Vraćanje stare verzije</h2>
+  <p>Ako vam treba tekst iz neke ranije verzije:</p>
+  <ol class="steps">
+    <li>Kliknite na tu verziju u istoriji levo.</li>
+    <li>Pored imena fajla kliknite <span class="btn">⤓ Kopija iz ove verzije</span>.</li>
+    <li>Fajl iz te verzije pojaviće se u folderu projekta kao <b>kopija</b>, sa datumom u imenu — npr.
+      <i>Disertacija (verzija 2026-11-30).docx</i>. Otvorite je u Wordu ili
+      Excelu i prekopirajte šta vam treba.</li>
+  </ol>
+  <div class="box ok"><b>Ništa se ne briše.</b>
+    <p>Vaš trenutni fajl ostaje netaknut. Revisio nikad ne prepisuje vaš rad starom verzijom.</p></div>
+</section>
+
+<section id="koautor">
+  <h2><span class="n">9</span>Rezervna kopija i rad sa koautorom</h2>
+  <p>Istoriju verzija možete čuvati i na drugom mestu — kao rezervnu kopiju ili da biste je delili sa koautorom.</p>
+  <h3>Podešavanje (jednom po projektu)</h3>
+  <ol class="steps">
+    <li>Gore desno kliknite <span class="btn">📁 Rezervni folder</span>.</li>
+    <li>Izaberite folder na <b>USB disku</b> ili folder koji se sinhronizuje preko <b>Dropbox-a, OneDrive-a ili
+      Google Drive-a</b>.</li>
+  </ol>
+  <figure><img src="img/09-rezervni.webp" alt="Prozor za izbor rezervnog foldera" loading="lazy"></figure>
+  <h3>Svakodnevno</h3>
+  <ul>
+    <li><span class="btn">⬆ Pošalji</span> — šalje vaše nove verzije u rezervni folder. Kliknite posle čuvanja verzije.</li>
+    <li><span class="btn">⬇ Preuzmi</span> — donosi verzije koje je sačuvao koautor. Kliknite pre nego što počnete da radite.</li>
+  </ul>
+  <figure><img src="img/10-traka.webp" alt="Gornja traka sa dugmadima Rezervni folder, Preuzmi i Pošalji" loading="lazy"></figure>
+  <h3>Rad sa koautorom</h3>
+  <p>Koautor instalira Revisio, otvori svoj primerak projekta i izabere <b>isti deljeni folder</b> kao rezervni. Od tada
+    svako klikne <b>Preuzmi</b> pre rada i <b>Pošalji</b> posle čuvanja verzije.</p>
+  <div class="box"><b>Ako ste oboje menjali isti fajl</b>
+    <p>Ništa se ne gubi: vaša verzija ostaje, a koautorova se snima pored nje kao npr.
+      <i>Disertacija (verzija - Marko).docx</i>. Razlike zatim spojite u Wordu: <b>Pregled › Uporedi</b>.</p></div>
+</section>
+
+<section id="nova-verzija">
+  <h2><span class="n">10</span>Nova verzija aplikacije</h2>
+  <p>Kad izađe nova verzija Revisija, pri pokretanju se na vrhu pojavi zelena traka. Klik na <b>Šta je novo</b> pokazuje
+    izmene, a <span class="btn primary">⤓ Preuzmi</span> otvara stranicu za preuzimanje.</p>
+  <figure><img src="img/11-nova-verzija.webp" alt="Zelena traka sa obaveštenjem o novoj verziji" loading="lazy"></figure>
+  <p>Novu verziju instalirajte <b>preko postojeće</b>, isto kao prvi put (na Mac-u prevucite je u Applications i
+    potvrdite zamenu). Licenca, podešavanja i sve verzije vaših dokumenata ostaju sačuvani.</p>
+  <p>Koju verziju imate, piše gore levo, pored naziva Revisio.</p>
+</section>
+
+<section id="pitanja">
+  <h2><span class="n">11</span>Česta pitanja</h2>
+  <details><summary>Revisio kaže da je fajl „otvoren u drugom programu“.</summary>
+    <div><p>Zatvorite dokument u Wordu ili Excelu (ne samo prozor, već i sam fajl), pa kliknite ponovo
+      <b>Sačuvaj verziju</b>. Dok je fajl otvoren, Word ga zaključava i Revisio ne može pouzdano da pročita poslednje izmene.</p></div></details>
+  <details><summary>Ne vidim izmene koje sam upravo napravio.</summary>
+    <div><p>Proverite da li ste sačuvali fajl u Wordu/Excelu. Zatim u Revisiju kliknite <b>Trenutno stanje</b> — ili
+      <span class="btn">↻ Osveži</span> — da se prikaz učita ponovo.</p></div></details>
+  <details><summary>Gde se čuvaju moje verzije? Da li idu na internet?</summary>
+    <div><p>Sve ostaje na vašem računaru, u skrivenoj fascikli unutar foldera projekta. Na internet ne ide ništa,
+      osim ako sami izaberete rezervni folder koji sinhronizuje Dropbox, OneDrive ili Google Drive.</p></div></details>
+  <details><summary>Šta ako premestim ili preimenujem folder projekta?</summary>
+    <div><p>Slobodno. Istorija putuje zajedno sa folderom. U Revisiju kliknite <b>Promeni projekat</b> i otvorite folder
+      na novom mestu.</p></div></details>
+  <details><summary>Šta ako obrišem Revisio?</summary>
+    <div><p>Vaši dokumenti i sve verzije ostaju u folderu projekta. Kad ponovo instalirate Revisio i otvorite isti folder,
+      sve je tu.</p></div></details>
+  <details><summary>Kupio sam novi računar.</summary>
+    <div><p>Prebacite folder projekta (najlakše preko rezervnog foldera ili USB diska), instalirajte Revisio i zatražite
+      novi licencni ključ — ključ važi samo za jedan računar.</p></div></details>
+  <details><summary>Mogu li da pratim i druge fajlove, ne samo Word i Excel?</summary>
+    <div><p>Da — Revisio čuva verzije svih fajlova u folderu (PDF, PowerPoint, slike…). Pregled izmena postoji za Word
+      (.docx) i Excel (.xlsx); za ostale fajlove vidi se samo da su promenjeni.</p></div></details>
+  <details><summary>Nešto ne radi kako treba. Kome da se javim?</summary>
+    <div><p>Pošaljite opis problema autoru aplikacije i, ako možete, priložite fajl sa zapisom grešaka:</p>
+      <ul><li><b>Windows:</b> u adresu Explorera upišite <code>%APPDATA%\Revisio</code> i priložite <code>greske.log</code></li>
+        <li><b>Mac:</b> u Finderu izaberite <b>Idi › Idi u folder…</b>, upišite
+          <code>~/Library/Application Support/Revisio</code> i priložite <code>greske.log</code></li></ul></div></details>
+
+  <footer>Revisio · korisničko uputstvo · <a href="https://github.com/zkucekovic/Revisio-download/releases/latest">poslednja verzija</a></footer>
+</section>
+
+</main>
+</div>
+
+<button class="theme" id="theme" type="button" aria-label="Promeni svetlu/tamnu temu">◐ Tema</button>
+<script>
+// označi trenutni odeljak u sadržaju
+(function () {
+  const links = [...document.querySelectorAll('nav.toc a')];
+  const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+  const io = new IntersectionObserver(es => {
+    es.forEach(e => { if (e.isIntersecting) { links.forEach(a => a.classList.remove('on')); map.get(e.target.id)?.classList.add('on'); } });
+  }, {rootMargin: '-20% 0px -70% 0px'});
+  document.querySelectorAll('main section').forEach(s => io.observe(s));
+})();
+// svetla/tamna tema (pamti se samo u ovom pregledaču)
+(function () {
+  const root = document.documentElement;
+  try { const t = localStorage.getItem('revisio-tema'); if (t) root.dataset.theme = t; } catch (e) {}
+  document.getElementById('theme').onclick = () => {
+    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+    try { localStorage.setItem('revisio-tema', root.dataset.theme); } catch (e) {}
+  };
+})();
+// pri štampi otvori sva pitanja
+addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+</script>
+</body>
+</html>
