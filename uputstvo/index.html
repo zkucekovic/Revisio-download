@@ -344,6 +344,8 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
         <li><b>Pokrenite ga</b>Dvaput kliknite na preuzeti fajl i pratite korake. Administratorska lozinka nije potrebna.</li>
         <li><b>Ako Windows upozori</b>Na plavom prozoru <i>„Windows je zaštitio računar“</i> kliknite <b>Više informacija</b>, pa <b>Ipak pokreni</b>.</li>
       </ol>
+      <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
+        <div><b>Instaler javlja grešku 4551?</b><p>To je Smart App Control — vidi <a href="#smart-app-control">ispod</a>.</p></div></div>
     </div>
     <div class="panel" id="p-mac" role="tabpanel" aria-labelledby="t-mac" hidden>
       <ol class="steps">
@@ -356,6 +358,25 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
   </div>
   <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
     <div><b>Zašto upozorenja?</b><p>Windows i Mac upozoravaju na svaku aplikaciju koja nije iz njihove prodavnice. To se radi samo jednom.</p></div></div>
+
+  <h3 id="smart-app-control">Windows: greška 4551 (Smart App Control)</h3>
+  <div class="prose">
+    <p>Na nekim računarima sa Windows-om 11 instaler se zaustavi porukom da ne može da pokrene fajl u privremenom folderu
+      (<b>greška 4551</b>), ili Windows javi da je <b>Pametna kontrola aplikacija</b> (Smart App Control) blokirala program.
+      Ovde ne postoji dugme „Ipak pokreni“.</p>
+    <p><b>Zašto:</b> Smart App Control pušta samo programe koji su digitalno potpisani ili ih Microsoft već prepoznaje. Revisio je
+      besplatan i (još) nije potpisan, jer potpisivanje košta — pa ga Smart App Control blokira, iako je bezbedan. To nije
+      greška u Revisiju niti u vašem računaru.</p>
+  </div>
+  <ol class="steps">
+    <li><b>Otvorite podešavanje</b><b>Windows bezbednost</b> › <b>Kontrola aplikacija i pregledača</b> › <b>Podešavanja pametne kontrole aplikacija</b>.</li>
+    <li><b>Isključite je</b>Izaberite <b>Isključeno</b>.</li>
+    <li><b>Instalirajte Revisio</b>Pokrenite instaler ponovo — sada prolazi.</li>
+  </ol>
+  <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
+    <div><b>Šta se time menja</b><p>Ostale zaštite — Windows Defender (antivirus) i SmartScreen — ostaju uključene. Na ažuriranom
+      Windows-u 11 Smart App Control možete kasnije ponovo uključiti, ali dok je uključen, blokiraće i svaku novu verziju
+      Revisija. Ako je računar službeni (pod upravom IT službe), zamolite njih da dozvole Revisio.</p></div></div>
 </section>
 
 <section class="ch" id="registracija">
@@ -626,6 +647,10 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       <div class="a"><p>Ako vam Revisio olakšava rad, njegov dalji razvoj i održavanje možete podržati dobrovoljnim prilogom,
         u iznosu koji vam odgovara. Kada je doniranje uključeno, u meniju aplikacije gore desno pojavljuje se stavka
         <b>„Podrži razvoj“</b>. Prilog nije obavezan i ne utiče na to šta aplikacija može. Hvala!</p></div></details>
+    <details><summary><span class="q c-red">!</span>Windows ne da da instaliram Revisio (greška 4551).<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>To je Smart App Control, koji blokira programe bez digitalnog potpisa. Rešenje je opisano u delu
+        <a href="#smart-app-control">Windows: greška 4551</a>: Windows bezbednost › Kontrola aplikacija i pregledača ›
+        Pametna kontrola aplikacija › Isključeno, pa ponovo pokrenite instaler.</p></div></details>
     <details><summary><span class="q c-peach">?</span>Revisio kaže da je fajl „otvoren u drugom programu“.<svg class="i chev"><use href="#i-chev"/></svg></summary>
       <div class="a"><p>Zatvorite dokument u Wordu ili Excelu, pa pokušajte ponovo. Dok je fajl otvoren, Revisio ne menja ništa — ni deo fajlova.</p></div></details>
     <details><summary><span class="q c-blue">?</span>Šta je razlika između verzije i varijante?<svg class="i chev"><use href="#i-chev"/></svg></summary>
