@@ -4,218 +4,181 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Revisio uputstvo</title>
-<meta name="description" content="Korisničko uputstvo za Revisio — čuvanje i poređenje verzija Word i Excel dokumenata.">
+<meta name="description" content="Korisničko uputstvo za Revisio — čuvanje, poređenje i spajanje verzija Word i Excel dokumenata.">
 <meta name="color-scheme" content="light dark">
 <style>
-/* ---------------------------------------------------------------- Catppuccin Latte (svetla) */
+/* Catppuccin Latte (svetla) */
 :root{
-  --rosewater:#dc8a78;--flamingo:#dd7878;--pink:#ea76cb;--mauve:#8839ef;--red:#d20f39;--maroon:#e64553;
-  --peach:#fe640b;--yellow:#df8e1d;--green:#40a02b;--teal:#179299;--sky:#04a5e5;--sapphire:#209fb5;
-  --blue:#1e66f5;--lavender:#7287fd;
-  --text:#4c4f69;--subtext1:#5c5f77;--subtext0:#6c6f85;--overlay2:#7c7f93;--overlay1:#8c8fa1;--overlay0:#9ca0b0;
-  --surface2:#acb0be;--surface1:#bcc0cc;--surface0:#ccd0da;--base:#eff1f5;--mantle:#e6e9ef;--crust:#dce0e8;
-  --card:#ffffff;--shadow:0 1px 2px rgba(76,79,105,.06),0 8px 28px rgba(76,79,105,.10);
-  --tint:6%;
+  --pink:#ea76cb;--mauve:#8839ef;--red:#d20f39;--peach:#fe640b;--yellow:#df8e1d;--green:#40a02b;--teal:#179299;
+  --sapphire:#209fb5;--blue:#1e66f5;--lavender:#7287fd;
+  --text:#4c4f69;--subtext1:#5c5f77;--subtext0:#6c6f85;--overlay1:#8c8fa1;--overlay0:#9ca0b0;
+  --surface0:#ccd0da;--base:#eff1f5;--mantle:#e6e9ef;--crust:#dce0e8;--card:#ffffff;--tint:7%;
 }
-/* ---------------------------------------------------------------- Catppuccin Frappé (tamna) */
+/* Catppuccin Frappé (tamna) */
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --rosewater:#f2d5cf;--flamingo:#eebebe;--pink:#f4b8e4;--mauve:#ca9ee6;--red:#e78284;--maroon:#ea999c;
-  --peach:#ef9f76;--yellow:#e5c890;--green:#a6d189;--teal:#81c8be;--sky:#99d1db;--sapphire:#85c1dc;
-  --blue:#8caaee;--lavender:#babbf1;
-  --text:#c6d0f5;--subtext1:#b5bfe2;--subtext0:#a5adce;--overlay2:#949cbb;--overlay1:#838ba7;--overlay0:#737994;
-  --surface2:#626880;--surface1:#51576d;--surface0:#414559;--base:#303446;--mantle:#292c3c;--crust:#232634;
-  --card:#353a4d;--shadow:0 1px 2px rgba(0,0,0,.25),0 10px 30px rgba(0,0,0,.30);--tint:14%;
+  --pink:#f4b8e4;--mauve:#ca9ee6;--red:#e78284;--peach:#ef9f76;--yellow:#e5c890;--green:#a6d189;--teal:#81c8be;
+  --sapphire:#85c1dc;--blue:#8caaee;--lavender:#babbf1;
+  --text:#c6d0f5;--subtext1:#b5bfe2;--subtext0:#a5adce;--overlay1:#838ba7;--overlay0:#737994;
+  --surface0:#414559;--base:#303446;--mantle:#292c3c;--crust:#232634;--card:#353a4d;--tint:14%;
 }}
 :root[data-theme="dark"]{
-  --rosewater:#f2d5cf;--flamingo:#eebebe;--pink:#f4b8e4;--mauve:#ca9ee6;--red:#e78284;--maroon:#ea999c;
-  --peach:#ef9f76;--yellow:#e5c890;--green:#a6d189;--teal:#81c8be;--sky:#99d1db;--sapphire:#85c1dc;
-  --blue:#8caaee;--lavender:#babbf1;
-  --text:#c6d0f5;--subtext1:#b5bfe2;--subtext0:#a5adce;--overlay2:#949cbb;--overlay1:#838ba7;--overlay0:#737994;
-  --surface2:#626880;--surface1:#51576d;--surface0:#414559;--base:#303446;--mantle:#292c3c;--crust:#232634;
-  --card:#353a4d;--shadow:0 1px 2px rgba(0,0,0,.25),0 10px 30px rgba(0,0,0,.30);--tint:14%;
+  --pink:#f4b8e4;--mauve:#ca9ee6;--red:#e78284;--peach:#ef9f76;--yellow:#e5c890;--green:#a6d189;--teal:#81c8be;
+  --sapphire:#85c1dc;--blue:#8caaee;--lavender:#babbf1;
+  --text:#c6d0f5;--subtext1:#b5bfe2;--subtext0:#a5adce;--overlay1:#838ba7;--overlay0:#737994;
+  --surface0:#414559;--base:#303446;--mantle:#292c3c;--crust:#232634;--card:#353a4d;--tint:14%;
 }
 
-/* ---------------------------------------------------------------- osnova */
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--base);color:var(--text);
-  font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
-  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--base);color:var(--text);font:15.5px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--blue);text-underline-offset:3px}
-a:hover{color:var(--sapphire)}
-p{margin:0 0 16px}
-strong,b{color:var(--text);font-weight:650}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-svg.i{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+p{margin:0 0 12px}
+b,strong{font-weight:650;color:var(--text)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+svg.i{width:1.1em;height:1.1em;flex:none;vertical-align:-.18em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-/* ---------------------------------------------------------------- traka na vrhu */
-.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--base) 82%,transparent);
-  backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--crust)}
-.bar .wrap{height:64px;display:flex;align-items:center;gap:14px}
-.brand{display:flex;align-items:center;gap:11px;color:var(--text);text-decoration:none;font-weight:700;font-size:17px}
-.brand .r{width:32px;height:32px;background:#e30613;color:#fff;display:flex;align-items:center;justify-content:center;font:700 23px/1 Arial,Helvetica,sans-serif}
-.brand small{font-weight:500;color:var(--subtext0);font-size:15px}
+/* traka */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--base) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--crust)}
+.bar .wrap{height:56px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:700;font-size:15.5px}
+.brand .r{width:28px;height:28px;background:#e30613;color:#fff;display:flex;align-items:center;justify-content:center;font:700 20px/1 Arial,Helvetica,sans-serif}
+.brand small{font-weight:500;color:var(--subtext0);font-size:14px}
 .bar .sp{flex:1}
-.pill-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--surface0);background:var(--card);color:var(--text);
-  border-radius:999px;padding:7px 14px;font:600 14.5px system-ui,sans-serif;cursor:pointer;text-decoration:none;transition:.15s}
-.pill-btn:hover{border-color:var(--overlay0);color:var(--text)}
-.pill-btn.accent{background:var(--blue);border-color:var(--blue);color:var(--base)}
-.pill-btn.accent:hover{filter:brightness(1.08);color:var(--base)}
-.theme-ico .moon{display:none}
-:root[data-theme="dark"] .theme-ico .sun{display:none}:root[data-theme="dark"] .theme-ico .moon{display:inline}
-@media (prefers-color-scheme: dark){:root:not([data-theme]) .theme-ico .sun{display:none}:root:not([data-theme]) .theme-ico .moon{display:inline}}
+.btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--surface0);background:var(--card);color:var(--text);border-radius:8px;padding:6px 12px;font:600 13.5px system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--mantle)}
+.btn.accent{background:var(--blue);border-color:var(--blue);color:var(--base)}
+.btn.accent:hover{filter:brightness(1.08);background:var(--blue)}
+.theme .moon{display:none}
+:root[data-theme="dark"] .theme .sun{display:none}:root[data-theme="dark"] .theme .moon{display:inline}
+@media (prefers-color-scheme: dark){:root:not([data-theme]) .theme .sun{display:none}:root:not([data-theme]) .theme .moon{display:inline}}
 
-/* ---------------------------------------------------------------- uvod */
-.hero{padding:64px 0 28px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 system-ui,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--mauve)}
-.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.08;letter-spacing:-1.2px;margin:14px 0 16px;max-width:15em;color:var(--text)}
-.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--mauve),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .lead{font-size:20px;line-height:1.6;color:var(--subtext0);max-width:36em;margin:0 0 34px}
-.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.quick a{display:block;background:var(--card);border:1px solid var(--crust);border-radius:18px;padding:20px 22px;text-decoration:none;color:var(--text);box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
-.quick a:hover{transform:translateY(-2px);border-color:var(--lavender)}
-.quick .ic{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:20px}
-.quick b{display:block;font-size:17.5px;margin-bottom:2px}
-.quick span{color:var(--subtext0);font-size:15px;line-height:1.5}
+/* uvod */
+.hero{padding:44px 0 24px}
+.eyebrow{font:700 12px/1 system-ui,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--mauve)}
+.hero h1{font-size:clamp(28px,4vw,40px);line-height:1.12;letter-spacing:-.8px;margin:12px 0 12px;max-width:18em}
+.hero .lead{font-size:17px;color:var(--subtext0);max-width:40em;margin:0 0 24px}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.quick a{display:block;background:var(--card);border:1px solid var(--crust);border-radius:12px;padding:16px;text-decoration:none;color:var(--text)}
+.quick a:hover{border-color:var(--lavender)}
+.quick b{display:block;font-size:15px;margin:8px 0 2px}
+.quick span{color:var(--subtext0);font-size:13.5px;line-height:1.45;display:block}
+.ic{width:32px;height:32px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;font-size:16px}
 .c-blue{background:color-mix(in srgb,var(--blue) var(--tint),transparent);color:var(--blue)}
 .c-green{background:color-mix(in srgb,var(--green) calc(var(--tint) + 4%),transparent);color:var(--green)}
 .c-mauve{background:color-mix(in srgb,var(--mauve) var(--tint),transparent);color:var(--mauve)}
 .c-peach{background:color-mix(in srgb,var(--peach) var(--tint),transparent);color:var(--peach)}
 .c-teal{background:color-mix(in srgb,var(--teal) var(--tint),transparent);color:var(--teal)}
 .c-pink{background:color-mix(in srgb,var(--pink) var(--tint),transparent);color:var(--pink)}
+.c-red{background:color-mix(in srgb,var(--red) var(--tint),transparent);color:var(--red)}
 
-/* ---------------------------------------------------------------- raspored */
-.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:56px;padding-top:28px}
-nav.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding-bottom:20px}
-nav.toc .t{font:700 12px system-ui,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--overlay1);margin:0 0 10px 12px}
-nav.toc ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--crust)}
-nav.toc a{display:block;margin-left:-2px;border-left:2px solid transparent;padding:6px 12px;color:var(--subtext0);text-decoration:none;font-size:15px;line-height:1.4;transition:.15s}
+/* raspored */
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px;padding-top:16px}
+nav.toc{position:sticky;top:72px;align-self:start;max-height:calc(100vh - 88px);overflow:auto;padding-bottom:20px}
+nav.toc .grp{font:700 11px system-ui,sans-serif;letter-spacing:1.1px;text-transform:uppercase;color:var(--overlay1);margin:14px 0 4px 10px}
+nav.toc .grp:first-child{margin-top:0}
+nav.toc a{display:block;border-left:2px solid var(--crust);padding:4px 10px;color:var(--subtext0);text-decoration:none;font-size:13.5px;line-height:1.4}
 nav.toc a:hover{color:var(--text)}
 nav.toc a.on{color:var(--mauve);border-left-color:var(--mauve);font-weight:650}
-main{min-width:0;padding-bottom:96px}
+main{min-width:0;padding-bottom:80px}
 
-/* ---------------------------------------------------------------- poglavlja */
-section.ch{padding:44px 0 8px;border-top:1px solid var(--crust)}
-section.ch:first-child{border-top:0;padding-top:12px}
-.ch-head{display:flex;gap:18px;align-items:flex-start;margin-bottom:22px}
-.ch-num{flex:none;width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font:700 19px system-ui,sans-serif}
-.ch-head h2{margin:2px 0 4px;font-size:30px;line-height:1.2;letter-spacing:-.5px;color:var(--text)}
-.ch-head p{margin:0;color:var(--subtext0);font-size:17.5px}
-.prose{max-width:700px}
-h3{font-size:21px;letter-spacing:-.2px;margin:34px 0 10px;color:var(--text)}
-ul.dots{list-style:none;padding:0;margin:0 0 18px}
-ul.dots li{position:relative;padding-left:26px;margin-bottom:9px}
-ul.dots li:before{content:"";position:absolute;left:6px;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--lavender)}
+/* poglavlja */
+.part{font:700 12px/1 system-ui,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--overlay1);margin:48px 0 0;padding-top:28px;border-top:1px solid var(--crust)}
+.part:first-of-type{margin-top:8px;border-top:0;padding-top:0}
+section.ch{padding:26px 0 4px}
+.ch-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:14px}
+.ch-head .ic{width:38px;height:38px;border-radius:10px;font-size:18px;flex:none}
+.ch-head h2{margin:2px 0 2px;font-size:23px;line-height:1.25;letter-spacing:-.3px}
+.ch-head p{margin:0;color:var(--subtext0);font-size:15px}
+h3{font-size:17.5px;margin:24px 0 8px;letter-spacing:-.1px}
+.prose{max-width:720px}
+ul.dots{list-style:none;padding:0;margin:0 0 14px;max-width:720px}
+ul.dots li{position:relative;padding-left:22px;margin-bottom:6px}
+ul.dots li:before{content:"";position:absolute;left:6px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--lavender)}
+ol.steps{list-style:none;margin:4px 0 18px;padding:0;counter-reset:s;max-width:720px}
+ol.steps>li{counter-increment:s;position:relative;padding:0 0 16px 46px}
+ol.steps>li:before{content:counter(s);position:absolute;left:0;top:-1px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--mauve);color:var(--mauve);font:700 13.5px/1 system-ui,sans-serif;display:flex;align-items:center;justify-content:center}
+ol.steps>li:not(:last-child):after{content:"";position:absolute;left:14px;top:32px;bottom:2px;width:2px;background:var(--crust)}
+ol.steps>li>b:first-child{display:block;font-size:15.5px}
+.ui{display:inline-flex;align-items:center;gap:4px;font:600 .86em/1.5 system-ui,sans-serif;background:var(--card);color:var(--text);border:1px solid var(--surface0);border-radius:6px;padding:0 7px;white-space:nowrap}
+.ui.main{background:#2f5bd3;border-color:#2f5bd3;color:#fff}
+kbd{font:600 .8em ui-monospace,Menlo,Consolas,monospace;background:var(--mantle);border:1px solid var(--surface0);border-bottom-width:2px;border-radius:5px;padding:0 6px}
+code{font:.85em ui-monospace,Menlo,Consolas,monospace;background:var(--mantle);padding:1px 5px;border-radius:4px;word-break:break-all}
 
-/* koraci */
-ol.steps{list-style:none;margin:6px 0 24px;padding:0;counter-reset:s;max-width:700px}
-ol.steps>li{counter-increment:s;position:relative;padding:0 0 22px 56px}
-ol.steps>li:before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;
-  background:var(--card);border:2px solid var(--mauve);color:var(--mauve);font:700 15px/1 system-ui,sans-serif;display:flex;align-items:center;justify-content:center}
-ol.steps>li:not(:last-child):after{content:"";position:absolute;left:17px;top:38px;bottom:4px;width:2px;background:var(--crust)}
-ol.steps>li>b:first-child{display:block;font-size:17.5px;margin-bottom:2px}
+/* pojmovi */
+.concepts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:8px 0 18px}
+.concept{background:var(--card);border:1px solid var(--crust);border-radius:12px;padding:14px 16px}
+.concept header{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.concept header b{font-size:15.5px}
+.concept p{margin:0;font-size:14.5px;color:var(--subtext1)}
+.concept p+p{margin-top:6px}
+.concept .ex{font-size:13.5px;color:var(--subtext0)}
+.diagram{background:var(--card);border:1px solid var(--crust);border-radius:12px;padding:18px 18px 10px;margin:8px 0 22px}
+.diagram > svg{display:block;width:100%;height:auto}
 
-/* dugmad iz aplikacije, tasteri */
-.ui{display:inline-flex;align-items:center;gap:5px;font:600 .88em/1.5 system-ui,sans-serif;background:var(--card);color:var(--text);
-  border:1px solid var(--surface0);border-radius:7px;padding:1px 9px;white-space:nowrap;box-shadow:0 1px 0 var(--crust)}
-.ui.main{background:#2f5bd3;border-color:#2f5bd3;color:#fff;box-shadow:none}
-kbd{font:600 .82em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--mantle);color:var(--text);
-  border:1px solid var(--surface0);border-bottom-width:3px;border-radius:6px;padding:1px 7px}
-code{font:.86em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--mantle);padding:2px 6px;border-radius:5px;word-break:break-all}
-
-/* snimci ekrana */
-figure{margin:22px 0 30px}
-.shot{border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--crust);box-shadow:var(--shadow)}
-.shot .chrome{height:30px;display:flex;align-items:center;gap:7px;padding:0 13px;background:var(--mantle);border-bottom:1px solid var(--crust)}
-.shot .chrome i{width:10px;height:10px;border-radius:50%;background:var(--surface0)}
-.shot .chrome span{margin-left:8px;font:600 12px system-ui,sans-serif;color:var(--overlay1)}
+/* slike */
+figure{margin:16px 0 22px}
+.shot{border-radius:10px;overflow:hidden;background:var(--card);border:1px solid var(--crust)}
 .shot img{display:block;width:100%;height:auto;cursor:zoom-in;background:#fff}
-.shot.plain .chrome{display:none}
-figcaption{display:flex;gap:9px;align-items:flex-start;font-size:15px;line-height:1.55;color:var(--subtext0);margin:12px 4px 0}
+figcaption{display:flex;gap:8px;font-size:13.5px;line-height:1.5;color:var(--subtext0);margin:8px 2px 0}
 figcaption svg{color:var(--overlay1);margin-top:2px}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:36px;align-items:start;margin:8px 0 24px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:28px;align-items:start;margin:6px 0 18px}
 .split figure{margin:0}
-.split ol.steps{margin-top:0}
+.split ol.steps,.split ul.dots{margin-top:0}
+.narrow{max-width:520px}
 
 /* napomene */
-.note{display:flex;gap:14px;border-radius:14px;padding:16px 18px;margin:20px 0 26px;max-width:700px;
-  background:color-mix(in srgb,var(--c) var(--tint),var(--card));border:1px solid color-mix(in srgb,var(--c) 28%,transparent)}
-.note .ni{flex:none;width:32px;height:32px;border-radius:9px;display:flex;align-items:center;justify-content:center;
-  background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
-.note b:first-child{display:block;color:var(--text);margin-bottom:2px}
-.note p{margin:0;color:var(--subtext1);font-size:16px}
+.note{display:flex;gap:12px;border-radius:10px;padding:12px 14px;margin:14px 0 18px;max-width:720px;background:color-mix(in srgb,var(--c) var(--tint),var(--card));border:1px solid color-mix(in srgb,var(--c) 26%,transparent)}
+.note .ni{flex:none;width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
+.note b:first-child{display:block;margin-bottom:1px}
+.note p{margin:0;color:var(--subtext1);font-size:14.5px}
 .note.tip{--c:var(--blue)}.note.ok{--c:var(--green)}.note.warn{--c:var(--peach)}
 
-/* kartice za sistem */
-.tabs{max-width:760px;margin:6px 0 10px}
-.tablist{display:inline-flex;gap:4px;padding:4px;background:var(--mantle);border:1px solid var(--crust);border-radius:12px;margin-bottom:18px}
-.tablist button{border:0;background:none;color:var(--subtext0);font:600 15px system-ui,sans-serif;padding:8px 18px;border-radius:9px;cursor:pointer;display:flex;gap:8px;align-items:center}
-.tablist button[aria-selected="true"]{background:var(--card);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+/* sistem, preuzimanje */
+.tabs{max-width:760px;margin:4px 0 8px}
+.tablist{display:inline-flex;gap:3px;padding:3px;background:var(--mantle);border:1px solid var(--crust);border-radius:10px;margin-bottom:14px}
+.tablist button{border:0;background:none;color:var(--subtext0);font:600 14px system-ui,sans-serif;padding:6px 14px;border-radius:7px;cursor:pointer;display:flex;gap:7px;align-items:center}
+.tablist button[aria-selected="true"]{background:var(--card);color:var(--text)}
 .panel[hidden]{display:none}
-.dl{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:var(--card);border:1px solid var(--crust);border-radius:16px;padding:18px 20px;margin:4px 0 26px;box-shadow:var(--shadow);max-width:760px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--card);border:1px solid var(--crust);border-radius:12px;padding:14px 16px;margin:4px 0 18px;max-width:760px}
 .dl .txt{flex:1;min-width:220px}
-.dl .txt b{display:block}
-.dl .txt span{color:var(--subtext0);font-size:15px}
-.files{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 22px;max-width:760px}
-.files div{background:var(--card);border:1px solid var(--crust);border-radius:12px;padding:12px 14px}
-.files b{display:block;font-size:15px}
-.files code{font-size:12.5px;background:none;padding:0;color:var(--subtext0)}
+.dl .txt span{color:var(--subtext0);font-size:14px;display:block}
 
-/* legenda boja */
-.legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 24px;max-width:700px}
-.legend div{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--crust);border-radius:12px;padding:11px 14px;font-size:15.5px}
-.sw{flex:none;font:500 15px Georgia,serif;padding:1px 8px;border-radius:4px}
-.sw.del{background:#fde7e6;color:#b3261e;text-decoration:line-through}
-.sw.ins{background:#e3f6e9;color:#11723b;border-bottom:2px solid #11723b}
-.sw.chg{border-left:4px solid #e2a400;background:#fffcef;color:#4c4f69}
-.sw.cell{background:#fff3c4;color:#4c4f69;font-family:ui-monospace,Menlo,monospace;font-size:13.5px}
+/* legenda */
+.legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0 18px;max-width:720px}
+.legend div{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--crust);border-radius:10px;padding:9px 12px;font-size:14.5px}
+.sw{flex:none;font:500 14px Georgia,serif;padding:0 7px;border-radius:4px}
+.sw.del{background:#fde3e6;color:#b0122f;text-decoration:line-through}
+.sw.ins{background:#dcf5e1;color:#1e6b22;border-bottom:2px solid #1e6b22}
+.sw.chg{border-left:4px solid #df8e1d;background:#fff6d9;color:#4c4f69}
 
-/* česta pitanja */
-.faq{max-width:760px}
-details{background:var(--card);border:1px solid var(--crust);border-radius:14px;margin:0 0 10px;transition:border-color .15s}
-details[open]{border-color:var(--surface0)}
-summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:14px;padding:15px 18px;font-weight:650;color:var(--text)}
+/* scenariji */
+.scenario{background:var(--card);border:1px solid var(--crust);border-radius:12px;padding:16px 18px;margin:0 0 14px;max-width:820px}
+.scenario h3{margin:0 0 4px;display:flex;align-items:center;gap:10px}
+.scenario .when{color:var(--subtext0);font-size:14.5px;margin-bottom:10px}
+.scenario ol{margin:0;padding-left:20px}
+.scenario li{margin-bottom:6px;font-size:14.5px}
+
+/* pitanja */
+.faq{max-width:780px}
+details{background:var(--card);border:1px solid var(--crust);border-radius:10px;margin:0 0 8px}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;padding:12px 14px;font-weight:650}
 summary::-webkit-details-marker{display:none}
 summary .chev{margin-left:auto;color:var(--overlay1);transition:transform .2s}
 details[open] summary .chev{transform:rotate(180deg)}
-summary .q{flex:none;width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px}
-details .a{padding:0 18px 4px 60px;color:var(--subtext1);font-size:16.5px}
+details .a{padding:0 14px 4px 44px;color:var(--subtext1);font-size:14.5px}
+summary .q{flex:none;width:22px;height:22px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px}
 
-/* dno */
-footer{margin-top:56px;padding:26px 0;border-top:1px solid var(--crust);color:var(--subtext0);font-size:15px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+footer{margin-top:48px;padding:20px 0;border-top:1px solid var(--crust);color:var(--subtext0);font-size:13.5px;display:flex;gap:14px;flex-wrap:wrap}
 footer .sp{flex:1}
 
-/* uvećana slika */
 dialog.zoom{border:0;padding:0;background:transparent;max-width:min(96vw,1700px);max-height:94vh}
-dialog.zoom::backdrop{background:rgba(35,38,52,.78);backdrop-filter:blur(3px)}
-dialog.zoom img{display:block;max-width:100%;max-height:90vh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.45);background:#fff}
-dialog.zoom p{color:#e6e9ef;text-align:center;font-size:14px;margin:10px 0 0}
+dialog.zoom::backdrop{background:rgba(35,38,52,.8)}
+dialog.zoom img{display:block;max-width:100%;max-height:90vh;border-radius:10px;background:#fff}
+dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 
-/* ---------------------------------------------------------------- telefon i tablet */
-@media (max-width:980px){
-  .layout{grid-template-columns:1fr;gap:0}
-  nav.toc{display:none}
-  .split{grid-template-columns:1fr;gap:4px}
-}
-@media (max-width:720px){
-  body{font-size:16.5px}
-  .wrap{padding:0 16px}
-  .hero{padding:40px 0 14px}
-  .quick{grid-template-columns:1fr;gap:10px}
-  .quick a{display:grid;grid-template-columns:42px 1fr;column-gap:14px;padding:14px 16px;border-radius:14px}
-  .quick .ic{grid-row:span 2;margin:0}
-  .hero .lead{font-size:18px;margin-bottom:24px}
-  .files{grid-template-columns:1fr}
-  .legend{grid-template-columns:1fr}
-  .ch-head h2{font-size:25px}.ch-num{width:42px;height:42px}
-  .bar .hide-sm{display:none}
-  details .a{padding-left:18px}
-  .shot .chrome{display:none}
-}
-@media print{
-  .bar,nav.toc,dialog{display:none}.layout{display:block}
-  section.ch,figure,details,.note{break-inside:avoid}.quick a{box-shadow:none}
-}
+@media (max-width:1000px){.layout{grid-template-columns:1fr;gap:0}nav.toc{display:none}.split{grid-template-columns:1fr;gap:4px}.quick{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){body{font-size:15px}.wrap{padding:0 16px}.quick,.concepts,.legend{grid-template-columns:1fr}.bar .hide-sm{display:none}details .a{padding-left:14px}}
+@media print{.bar,nav.toc,dialog{display:none}.layout{display:block}section.ch,figure,.scenario,details,.note{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -233,90 +196,142 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:14px;margin:10px 0 0}
   <symbol id="i-mac" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8m-4-4v4"/></symbol>
 </svg>
 
-<header class="bar">
-  <div class="wrap">
-    <a class="brand" href="#"><span class="r" aria-hidden="true">R</span>Revisio <small>uputstvo</small></a>
-    <span class="sp"></span>
-    <a class="pill-btn accent hide-sm" href="https://github.com/zkucekovic/Revisio-download/releases/latest"><svg class="i"><use href="#i-down"/></svg>Preuzmi</a>
-    <button class="pill-btn theme-ico" id="theme" type="button" aria-label="Svetla ili tamna tema">
-      <svg class="i sun"><use href="#i-sun"/></svg><svg class="i moon"><use href="#i-moon"/></svg></button>
-  </div>
-</header>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="#"><span class="r" aria-hidden="true">R</span>Revisio <small>uputstvo</small></a>
+  <span class="sp"></span>
+  <a class="btn accent hide-sm" href="https://github.com/zkucekovic/Revisio-download/releases/latest"><svg class="i"><use href="#i-down"/></svg>Preuzmi</a>
+  <button class="btn theme" id="theme" type="button" aria-label="Svetla ili tamna tema"><svg class="i sun"><use href="#i-sun"/></svg><svg class="i moon"><use href="#i-moon"/></svg></button>
+</div></header>
 
 <div class="wrap">
-
 <div class="hero">
   <span class="eyebrow">Korisničko uputstvo</span>
-  <h1>Sve verzije vašeg rada, <em>na jednom mestu</em></h1>
-  <p class="lead">Revisio pamti svaku važnu verziju vaših Word i Excel dokumenata i pokazuje tačno šta se promenilo
-    — bez fajlova kao što je „rad_final_v7.docx“.</p>
+  <h1>Sve verzije vašeg rada na jednom mestu</h1>
+  <p class="lead">Revisio pamti svaku važnu verziju vaših Word i Excel dokumenata, pokazuje tačno šta se promenilo,
+    omogućava da isprobate drugačiji pristup bez rizika i da spojite svoj rad sa radom koautora. Besplatan je.</p>
   <div class="quick">
-    <a href="#instalacija"><span class="ic c-blue">⤓</span><b>Instalirajte</b><span>Preuzmite Revisio za Windows ili Mac i aktivirajte ga.</span></a>
-    <a href="#prvi-koraci"><span class="ic c-green">📁</span><b>Otvorite projekat</b><span>Izaberite folder u kome držite svoj rad.</span></a>
-    <a href="#cuvanje"><span class="ic c-mauve">💾</span><b>Sačuvajte verziju</b><span>Jednim klikom, sa kratkim opisom šta ste uradili.</span></a>
+    <a href="#pojmovi"><span class="ic c-mauve">💡</span><b>Osnovni pojmovi</b><span>Verzija, varijanta, spajanje, backup — za dva minuta.</span></a>
+    <a href="#instalacija"><span class="ic c-blue">⤓</span><b>Instalacija</b><span>Windows ili Mac, i besplatna registracija.</span></a>
+    <a href="#cuvanje"><span class="ic c-green">💾</span><b>Svakodnevni rad</b><span>Čuvanje verzija i pregled izmena.</span></a>
+    <a href="#scenariji"><span class="ic c-peach">🧭</span><b>Scenariji</b><span>Mentor, recenzent, koautor — korak po korak.</span></a>
   </div>
 </div>
 
 <div class="layout">
 <nav class="toc" aria-label="Sadržaj">
-  <p class="t">Sadržaj</p>
-  <ol>
-    <li><a href="#sta-je">Šta je Revisio</a></li>
-    <li><a href="#instalacija">Instalacija</a></li>
-    <li><a href="#registracija">Registracija</a></li>
-    <li><a href="#prvi-koraci">Prvi koraci</a></li>
-    <li><a href="#cuvanje">Čuvanje verzije</a></li>
-    <li><a href="#izmene">Pregled izmena</a></li>
-    <li><a href="#istorija">Istorija i poređenje</a></li>
-    <li><a href="#vracanje">Vraćanje stare verzije</a></li>
-    <li><a href="#koautor">Rezervna kopija i koautor</a></li>
-    <li><a href="#nova-verzija">Nova verzija aplikacije</a></li>
-    <li><a href="#pitanja">Česta pitanja</a></li>
-  </ol>
+  <div class="grp">Upoznavanje</div>
+  <a href="#sta-je">Šta je Revisio</a><a href="#pojmovi">Osnovni pojmovi</a>
+  <div class="grp">Početak</div>
+  <a href="#instalacija">Instalacija</a><a href="#registracija">Registracija</a><a href="#prvi-koraci">Prvi koraci</a>
+  <div class="grp">Svakodnevni rad</div>
+  <a href="#cuvanje">Čuvanje verzije</a><a href="#izmene">Pregled izmena</a><a href="#istorija">Istorija i poređenje</a>
+  <a href="#vracanje">Vraćanje i korpa</a>
+  <div class="grp">Varijante i saradnja</div>
+  <a href="#varijante">Varijante</a><a href="#spajanje">Spajanje</a><a href="#backup">Backup i koautor</a>
+  <div class="grp">Pomoć</div>
+  <a href="#scenariji">Scenariji</a><a href="#nova-verzija">Nova verzija aplikacije</a><a href="#pitanja">Česta pitanja</a>
 </nav>
 
 <main>
 
-<!-- ============================================================ 1 -->
+<p class="part">Upoznavanje</p>
+
 <section class="ch" id="sta-je">
-  <div class="ch-head"><span class="ch-num c-mauve">1</span>
-    <div><h2>Šta je Revisio</h2><p>Kao „Praćenje izmena“ u Wordu — ali za ceo projekat i sve verzije unazad.</p></div></div>
+  <div class="ch-head"><span class="ic c-mauve">R</span><div><h2>Šta je Revisio</h2>
+    <p>Kao „Praćenje izmena“ u Wordu — ali za ceo projekat, za sve verzije unazad i za rad u timu.</p></div></div>
   <div class="prose">
-    <p>Umesto da čuvate fajlove kao <i>Rad.docx</i>, <i>Rad_ispravljen.docx</i>, <i>Rad_konacno.docx</i>…, radite u jednom
-      fajlu kao i do sada. Kad završite deo posla, u Revisiju kliknete <span class="ui main">💾 Sačuvaj verziju</span> i
-      napišete jednu rečenicu o tome šta ste uradili. Posle toga u svakom trenutku možete da:</p>
+    <p>Umesto fajlova <i>Rad.docx</i>, <i>Rad_ispravljen.docx</i>, <i>Rad_konacno.docx</i>…, radite u jednom fajlu kao i
+      do sada. Kad završite deo posla, u Revisiju kliknete <span class="ui main">💾 Sačuvaj verziju</span> i napišete jednu
+      rečenicu o tome šta ste uradili. Posle toga možete da:</p>
     <ul class="dots">
       <li>vidite šta je dodato, obrisano ili izmenjeno — reč po reč u Wordu, ćeliju po ćeliju u Excelu,</li>
-      <li>uporedite bilo koje dve verzije, na primer onu poslatu mentoru i današnju,</li>
-      <li>vratite tekst iz stare verzije, bez rizika da izgubite sadašnji,</li>
-      <li>razmenjujete verzije sa koautorom preko Dropbox-a, OneDrive-a, Google Drive-a ili USB diska.</li>
+      <li>uporedite bilo koje dve verzije (npr. onu poslatu mentoru i današnju),</li>
+      <li>vratite tekst ili ceo fajl iz stare verzije — a svaku takvu radnju i poništite,</li>
+      <li>isprobate drugačiji pristup u <b>varijanti</b>, a da glavna verzija ostane netaknuta,</li>
+      <li>razmenjujete verzije sa koautorom i birate koje njegove izmene prihvatate.</li>
     </ul>
   </div>
   <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
-    <div><b>Vaši fajlovi ostaju tamo gde jesu.</b><p>Revisio ne premešta, ne menja i ne briše vaše dokumente. Word i Excel
-      koristite potpuno isto kao i ranije.</p></div></div>
+    <div><b>Vaši fajlovi ostaju tamo gde jesu.</b><p>Revisio ne premešta vaše dokumente. Word i Excel koristite isto kao i
+      ranije; Revisio samo pamti verzije u skrivenoj fascikli unutar foldera projekta.</p></div></div>
   <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
-    <div><b>Revisio je besplatan.</b><p>Potrebna je samo besplatna registracija (jednom, pri prvom pokretanju).
-      Aplikaciju razvija i održava jedna osoba u slobodno vreme — ako vam koristi, projekat možete podržati
-      dobrovoljnim prilogom. Prilog nije obavezan i ne utiče na to šta aplikacija može.</p></div></div>
-  <p class="prose">Ovo uputstvo u svakom trenutku otvarate iz menija aplikacije gore desno (<span class="ui">☰</span> › Uputstvo).</p>
+    <div><b>Revisio je besplatan.</b><p>Potrebna je samo besplatna registracija, jednom, pri prvom pokretanju. Aplikaciju
+      razvija i održava jedna osoba u slobodno vreme — ako vam koristi, projekat možete podržati dobrovoljnim prilogom
+      (vidi <a href="#pitanja">Česta pitanja</a>).</p></div></div>
 </section>
 
-<!-- ============================================================ 2 -->
-<section class="ch" id="instalacija">
-  <div class="ch-head"><span class="ch-num c-blue">2</span>
-    <div><h2>Instalacija</h2><p>Par minuta, jednom na svakom računaru.</p></div></div>
+<section class="ch" id="pojmovi">
+  <div class="ch-head"><span class="ic c-blue">💡</span><div><h2>Osnovni pojmovi</h2>
+    <p>Osam reči koje treba znati. Sve ostalo je kombinacija ovih.</p></div></div>
+  <div class="concepts">
+    <article class="concept"><header><span class="ic c-teal">📁</span><b>Projekat</b></header>
+      <p>Obična fascikla na računaru sa svim fajlovima jednog rada: disertacija, tabele, slike, literatura.</p></article>
+    <article class="concept"><header><span class="ic c-green">💾</span><b>Verzija</b></header>
+      <p>Snimak stanja svih fajlova projekta u jednom trenutku, sa kratkim opisom, datumom i imenom ko ju je sačuvao.
+        Pravite je vi, kad procenite da je deo posla završen.</p></article>
+    <article class="concept"><header><span class="ic c-mauve">✏️</span><b>Trenutno stanje</b></header>
+      <p>Fajlovi onakvi kakvi su sada u folderu. Sve što ste promenili posle poslednje verzije su <b>nesačuvane izmene</b>
+        — postaju verzija tek kad kliknete „Sačuvaj verziju“.</p></article>
+    <article class="concept"><header><span class="ic c-pink">🏷</span><b>Oznaka</b></header>
+      <p>Natpis uz važnu verziju, da se lako pronađe.</p>
+      <p class="ex">Npr. „Poslato mentoru“, „Predato časopisu“, „Posle recenzije“.</p></article>
+    <article class="concept"><header><span class="ic c-teal">🔀</span><b>Varijanta</b></header>
+      <p>Paralelna verzija istog rada, u kojoj slobodno isprobavate nešto dok glavna ostaje netaknuta. Između varijanti
+        prelazite jednim klikom.</p>
+      <p class="ex">Npr. drugačiji način citiranja (APA umesto Čikaga), prerada samo jednog poglavlja, skraćena verzija
+        za konferenciju.</p></article>
+    <article class="concept"><header><span class="ic c-peach">🔗</span><b>Spajanje</b></header>
+      <p>Prenošenje izmena iz druge varijante (ili od koautora) u vašu. Svaku izmenu pregledate i odlučite da li je
+        prihvatate.</p></article>
+    <article class="concept"><header><span class="ic c-blue">💽</span><b>Backup</b></header>
+      <p>Rezervna kopija cele istorije na drugom mestu — USB disk ili Dropbox/OneDrive/Google Drive folder. Služi i za
+        razmenu verzija sa koautorom.</p></article>
+    <article class="concept"><header><span class="ic c-red">🗑</span><b>Korpa</b></header>
+      <p>Pre svake radnje koja menja vaše fajlove (odbacivanje, vraćanje, prelazak na varijantu) Revisio sačuva njihovo
+        trenutno stanje u korpu na 30 dana — ništa se ne gubi.</p></article>
+  </div>
 
+  <figure class="diagram" aria-label="Primer istorije sa varijantom i spajanjem">
+    <svg viewBox="0 0 760 236" role="img">
+      <title>Glavna varijanta sa četiri verzije; od treće verzije odvaja se varijanta „Prerada uvoda“ sa jednom verzijom,
+        koja se zatim spaja nazad u glavnu.</title>
+      <style>
+        .ln{stroke:var(--overlay0);stroke-width:3;fill:none}.lv{stroke:var(--teal);stroke-width:3;fill:none}
+        .lm{stroke:var(--peach);stroke-width:3;fill:none;stroke-dasharray:6 6}
+        .n{fill:var(--card);stroke:var(--mauve);stroke-width:3}.nv{fill:var(--card);stroke:var(--teal);stroke-width:3}
+        .nm{fill:var(--peach);stroke:var(--peach);stroke-width:3}
+        .t{font:600 13px system-ui,sans-serif;fill:var(--text)}.s{font:12px system-ui,sans-serif;fill:var(--subtext0)}
+        .tag{fill:color-mix(in srgb,var(--pink) 16%,transparent)}.tagt{font:600 11px system-ui,sans-serif;fill:var(--pink)}
+      </style>
+      <text class="s" x="10" y="124">Glavna</text>
+      <text class="s" x="10" y="194" style="fill:var(--teal)">Prerada uvoda</text>
+      <path class="ln" d="M100 120 H690"/>
+      <path class="lv" d="M370 120 C 370 175, 400 190, 450 190 H 560"/>
+      <path class="lm" d="M560 190 C 615 190, 630 120, 650 120"/>
+      <circle class="n" cx="120" cy="120" r="10"/><circle class="n" cx="240" cy="120" r="10"/>
+      <circle class="n" cx="370" cy="120" r="10"/><circle class="n" cx="500" cy="120" r="10"/>
+      <circle class="nv" cx="560" cy="190" r="10"/><circle class="nm" cx="660" cy="120" r="11"/>
+      <text class="t" x="120" y="82" text-anchor="middle">Verzija 1</text><text class="s" x="120" y="98" text-anchor="middle">prva radna</text>
+      <rect class="tag" x="186" y="20" width="108" height="22" rx="11"/><text class="tagt" x="240" y="35" text-anchor="middle">🏷 Poslato mentoru</text>
+      <text class="t" x="240" y="82" text-anchor="middle">Verzija 2</text><text class="s" x="240" y="98" text-anchor="middle">dodati rezultati</text>
+      <text class="t" x="370" y="82" text-anchor="middle">Verzija 3</text><text class="s" x="370" y="98" text-anchor="middle">posle komentara</text>
+      <text class="t" x="500" y="82" text-anchor="middle">Verzija 4</text><text class="s" x="500" y="98" text-anchor="middle">rad na glavnoj</text>
+      <text class="t" x="560" y="222" text-anchor="middle" style="fill:var(--teal)">nov uvod</text>
+      <text class="t" x="664" y="82" text-anchor="middle" style="fill:var(--peach)">Spojeno</text><text class="s" x="664" y="98" text-anchor="middle">uvod prihvaćen</text>
+    </svg>
+    <figcaption><svg class="i"><use href="#i-info"/></svg>Varijanta „Prerada uvoda“ odvaja se od verzije 3. Dok u njoj
+      prerađujete uvod, na glavnoj nastavljate ostalo; kad je uvod gotov, spajanjem ga prenosite u glavnu.</figcaption>
+  </figure>
+</section>
+
+<p class="part">Početak</p>
+
+<section class="ch" id="instalacija">
+  <div class="ch-head"><span class="ic c-blue">⤓</span><div><h2>Instalacija</h2><p>Par minuta, jednom na svakom računaru.</p></div></div>
   <div class="dl">
     <div class="txt"><b>Poslednja verzija Revisija</b><span>Na stranici koja se otvori, u delu <b>Assets</b>, izaberite fajl za svoj računar.</span></div>
-    <a class="pill-btn accent" href="https://github.com/zkucekovic/Revisio-download/releases/latest"><svg class="i"><use href="#i-down"/></svg>Preuzmi Revisio</a>
+    <a class="btn accent" href="https://github.com/zkucekovic/Revisio-download/releases/latest"><svg class="i"><use href="#i-down"/></svg>Preuzmi Revisio</a>
   </div>
-  <div class="files">
-    <div><b>Windows 10 i 11</b><code>Revisio-…-Windows-Setup.exe</code></div>
-    <div><b>Mac sa M1–M4 čipom</b><code>Revisio-…-mac-arm64.dmg</code></div>
-    <div><b>Mac sa Intel procesorom</b><code>Revisio-…-mac-intel.dmg</code></div>
-  </div>
-
   <div class="tabs" id="osTabs">
     <div class="tablist" role="tablist">
       <button role="tab" id="t-win" aria-controls="p-win" aria-selected="true"><svg class="i"><use href="#i-win"/></svg>Windows</button>
@@ -326,274 +341,316 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:14px;margin:10px 0 0}
       <ol class="steps">
         <li><b>Preuzmite instaler</b>Fajl koji se završava sa <b>Windows-Setup.exe</b>.</li>
         <li><b>Pokrenite ga</b>Dvaput kliknite na preuzeti fajl i pratite korake. Administratorska lozinka nije potrebna.</li>
-        <li><b>Ako Windows upozori</b>Na plavom prozoru <i>„Windows je zaštitio računar“</i> kliknite <b>Više informacija</b>,
-          pa <b>Ipak pokreni</b>.</li>
-        <li><b>Gotovo</b>Revisio je u Start meniju, a po želji i na radnoj površini.</li>
+        <li><b>Ako Windows upozori</b>Na plavom prozoru <i>„Windows je zaštitio računar“</i> kliknite <b>Više informacija</b>, pa <b>Ipak pokreni</b>.</li>
       </ol>
     </div>
     <div class="panel" id="p-mac" role="tabpanel" aria-labelledby="t-mac" hidden>
       <ol class="steps">
-        <li><b>Proverite koji Mac imate</b>Meni <b></b> › <b>O ovom Mac računaru</b>. Ako piše <i>Apple M1, M2, M3 ili M4</i>,
-          preuzmite <b>mac-arm64.dmg</b>; ako piše <i>Intel</i>, preuzmite <b>mac-intel.dmg</b>.</li>
-        <li><b>Prevucite u Applications</b>Otvorite preuzeti fajl i prevucite ikonicu <b>Revisio</b> u folder <b>Applications</b>.</li>
-        <li><b>Prvo pokretanje</b>Mac će reći da ne može da proveri aplikaciju. Kliknite <b>Gotovo</b> — ne „Premesti u smeće“.</li>
-        <li><b>Dozvolite otvaranje</b>Otvorite <b>Podešavanja sistema</b> › <b>Privatnost i bezbednost</b>, spustite se do poruke
-          o aplikaciji Revisio, kliknite <b>Ipak otvori</b> i potvrdite lozinkom računara.</li>
+        <li><b>Proverite koji Mac imate</b>Meni <b></b> › <b>O ovom Mac računaru</b>: za <i>Apple M1–M4</i> preuzmite <b>mac-arm64.dmg</b>, za <i>Intel</i> preuzmite <b>mac-intel.dmg</b>.</li>
+        <li><b>Prevucite u Applications</b>Otvorite preuzeti fajl i prevucite <b>Revisio</b> u folder <b>Applications</b>.</li>
+        <li><b>Prvo pokretanje</b>Mac kaže da ne može da proveri aplikaciju — kliknite <b>Gotovo</b> (ne „Premesti u smeće“).</li>
+        <li><b>Dozvolite otvaranje</b><b>Podešavanja sistema</b> › <b>Privatnost i bezbednost</b> › <b>Ipak otvori</b>, pa potvrdite lozinkom računara.</li>
       </ol>
     </div>
   </div>
   <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
-    <div><b>Zašto ova upozorenja?</b><p>Windows i Mac upozoravaju na svaku aplikaciju koja nije iz njihove prodavnice.
-      To je uobičajeno i radi se samo jednom, pri prvom pokretanju.</p></div></div>
+    <div><b>Zašto upozorenja?</b><p>Windows i Mac upozoravaju na svaku aplikaciju koja nije iz njihove prodavnice. To se radi samo jednom.</p></div></div>
 </section>
 
-<!-- ============================================================ 3 -->
 <section class="ch" id="registracija">
-  <div class="ch-head"><span class="ch-num c-peach">3</span>
-    <div><h2>Registracija</h2><p>Besplatna, jednom, pri prvom pokretanju. Ključ važi samo za vaš računar.</p></div></div>
+  <div class="ch-head"><span class="ic c-peach">🔑</span><div><h2>Registracija</h2><p>Besplatna, jednom, pri prvom pokretanju. Ključ važi za vaš računar.</p></div></div>
   <div class="split">
     <ol class="steps">
-      <li><b>Pošaljite ID računara</b>Kliknite <span class="ui main">✉ Pošalji e-poštom</span> — otvoriće se poruka sa
-        ID-jem vašeg računara; samo je pošaljite. Ili kliknite <span class="ui">⧉ Kopiraj ID</span> i nalepite ga u poruku sami.</li>
-      <li><b>Sačekajte ključ</b>Dobićete odgovor sa <b>licencnim ključem</b> — dugačkim nizom slova i brojeva.</li>
-      <li><b>Aktivirajte</b>Kopirajte ceo ključ, nalepite ga u polje <b>Licencni ključ</b> i kliknite
-        <span class="ui main">🔑 Aktiviraj</span>.</li>
+      <li><b>Pošaljite ID računara</b>Kliknite <span class="ui main">✉ Pošalji e-poštom</span> — otvara se poruka sa ID-jem računara;
+        samo je pošaljite. Ili kliknite <span class="ui">⧉ Kopiraj ID</span> i nalepite ga u poruku sami.</li>
+      <li><b>Sačekajte ključ</b>Dobićete odgovor sa licencnim ključem — dugačkim nizom slova i brojeva.</li>
+      <li><b>Aktivirajte</b>Nalepite ceo ključ u polje <b>Licencni ključ</b> i kliknite <span class="ui main">🔑 Aktiviraj</span>.</li>
     </ol>
-    <figure>
-      <div class="shot plain"><img src="img/12-registracija.webp" alt="Ekran za registraciju sa ID-jem računara i poljem za ključ" loading="lazy"></div>
-      <figcaption><svg class="i"><use href="#i-img"/></svg>ID računara je ispisan na vrhu ekrana.</figcaption>
-    </figure>
+    <figure class="narrow"><div class="shot"><img src="img/12-registracija.webp" alt="Ekran za registraciju" loading="lazy"></div></figure>
   </div>
-  <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
-    <div><b>Novi računar?</b><p>Ključ važi samo za računar na kome je aktiviran. Kad pređete na drugi, javite se za novi ključ.</p></div></div>
 </section>
 
-<!-- ============================================================ 4 -->
 <section class="ch" id="prvi-koraci">
-  <div class="ch-head"><span class="ch-num c-green">4</span>
-    <div><h2>Prvi koraci</h2><p>Recite Revisiju koji folder da prati.</p></div></div>
-  <div class="prose">
-    <p><b>Projekat</b> je obična fascikla (folder) na vašem računaru u kojoj držite sve fajlove jednog rada — na primer
-      disertaciju, tabele sa podacima i prateće dokumente.</p>
-  </div>
+  <div class="ch-head"><span class="ic c-green">📁</span><div><h2>Prvi koraci</h2><p>Otvorite folder projekta i uključite praćenje verzija.</p></div></div>
   <ol class="steps">
-    <li><b>Upišite svoje ime</b>Na početku Revisio pita za ime. Ono stoji uz svaku verziju koju sačuvate, da bi se u
-      zajedničkom radu videlo ko je šta menjao. Kasnije ga menjate klikom na <span class="ui">👤</span> gore desno.</li>
-    <li><b>Otvorite folder projekta</b>Kliknite <span class="ui main">Otvori folder projekta</span> i izaberite folder u
-      kome je vaš rad.</li>
-    <li><b>Uključite praćenje</b>Kad prvi put otvorite neki folder, kliknite <span class="ui main">Uključi praćenje verzija</span>.
-      Ovo se radi jednom po projektu.</li>
+    <li><b>Otvorite folder projekta</b>Kliknite <span class="ui main">Otvori folder projekta</span> i izaberite folder u kome je vaš rad.</li>
+    <li><b>Uključite praćenje</b>Prvi put kliknite <span class="ui main">Uključi praćenje verzija</span> — jednom po projektu.</li>
+    <li><b>Upišite svoje ime</b>Ono stoji uz svaku verziju, da se u zajedničkom radu vidi ko je šta menjao.</li>
   </ol>
-  <figure>
-    <div class="shot"><div class="chrome"><i></i><i></i><i></i><span>Revisio</span></div>
-      <img src="img/01-pocetak.webp" alt="Početni ekran sa dugmetom Otvori folder projekta" loading="lazy"></div>
-    <figcaption><svg class="i"><use href="#i-img"/></svg>Početni ekran. Ispod dugmeta su nedavno otvoreni projekti, za sledeći put.</figcaption>
-  </figure>
-  <figure>
-    <div class="shot"><div class="chrome"><i></i><i></i><i></i><span>Revisio</span></div>
-      <img src="img/02-ukljuci.webp" alt="Ekran za uključivanje praćenja verzija" loading="lazy"></div>
-    <figcaption><svg class="i"><use href="#i-img"/></svg>Pri prvom otvaranju foldera Revisio pita da li da počne da prati verzije.</figcaption>
-  </figure>
-  <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
-    <div><b>Ne brišite skrivenu fasciklu</b><p>U folderu projekta pojaviće se skrivena fascikla u kojoj Revisio čuva
-      istoriju. U njoj su sve vaše sačuvane verzije.</p></div></div>
-</section>
-
-<!-- ============================================================ 5 -->
-<section class="ch" id="cuvanje">
-  <div class="ch-head"><span class="ch-num c-mauve">5</span>
-    <div><h2>Čuvanje verzije</h2><p>Kad god biste inače napravili novu kopiju fajla.</p></div></div>
-  <div class="prose"><p>Radite u Wordu i Excelu kao i obično i čuvajte fajlove kao i uvek
-    (<kbd>Ctrl</kbd>&nbsp;+&nbsp;<kbd>S</kbd> ili <kbd>⌘</kbd>&nbsp;+&nbsp;<kbd>S</kbd>). Kad završite neku celinu —
-    poglavlje, ispravke po komentarima, novu tabelu — sačuvajte verziju:</p></div>
-  <ol class="steps">
-    <li><b>Zatvorite dokument</b>u Wordu ili Excelu, da bi se sačuvala poslednja izmena.</li>
-    <li><b>Kliknite „Trenutno stanje“</b>levo gore. Videćete koji fajlovi su promenjeni i šta je u njima novo.</li>
-    <li><b>Opišite šta ste uradili</b>U polje <b>Šta je promenjeno?</b> napišite kratko, npr. <i>„Ispravke posle komentara mentora“</i>.</li>
-    <li><b>Po želji dodajte oznaku</b>Na primer <i>„Poslato mentoru“</i> ili <i>„Predato časopisu“</i> — takve verzije se lako pronalaze.</li>
-    <li><b>Sačuvajte</b>Kliknite <span class="ui main">💾 Sačuvaj verziju</span>.</li>
-  </ol>
-  <figure>
-    <div class="shot"><div class="chrome"><i></i><i></i><i></i><span>Revisio — Doktorska disertacija</span></div>
-      <img src="img/03-sacuvaj.webp" alt="Ekran Trenutno stanje sa formom za čuvanje verzije i izmenama ispod" loading="lazy"></div>
-    <figcaption><svg class="i"><use href="#i-img"/></svg>Levo je istorija svih verzija; desno opis nove verzije, a ispod — šta se promenilo od prethodne.</figcaption>
-  </figure>
-  <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
-    <div><b>Koliko često?</b><p>Na kraju radnog dana, pre slanja nekome, posle većih ispravki. Nema ograničenja —
-      verzije zauzimaju malo prostora.</p></div></div>
-</section>
-
-<!-- ============================================================ 6 -->
-<section class="ch" id="izmene">
-  <div class="ch-head"><span class="ch-num c-teal">6</span>
-    <div><h2>Pregled izmena</h2><p>Samo ono što se promenilo — ostatak je sklopljen.</p></div></div>
-  <div class="legend">
-    <div><span class="sw del">tekst</span>obrisano</div>
-    <div><span class="sw ins">tekst</span>dodato</div>
-    <div><span class="sw chg">pasus</span>izmenjen pasus</div>
-    <div><span class="sw cell">3,41</span>izmenjena ćelija u Excelu</div>
+  <div class="split">
+    <figure><div class="shot"><img src="img/01-pocetak.webp" alt="Početni ekran" loading="lazy"></div>
+      <figcaption><svg class="i"><use href="#i-img"/></svg>Početni ekran sa nedavnim projektima.</figcaption></figure>
+    <figure><div class="shot"><img src="img/02-ukljuci.webp" alt="Uključivanje praćenja verzija" loading="lazy"></div>
+      <figcaption><svg class="i"><use href="#i-img"/></svg>Pri prvom otvaranju foldera. „Ne sada“ vraća na početak.</figcaption></figure>
   </div>
-
-  <h3>Word dokumenti</h3>
-  <div class="prose"><p>Prikazuju se samo promenjeni pasusi i po jedan pasus pre i posle njih, da znate gde se nalazite.
-    Sve ostalo je sklopljeno u traku <span class="ui">⋯ 28 nepromenjenih pasusa ⋯</span> — ne morate da prelistavate ceo dokument.</p></div>
-  <figure>
-    <div class="shot plain"><img src="img/05-word.webp" alt="Prikaz izmena u Word dokumentu sa sklopljenim delom" loading="lazy"></div>
-    <figcaption><svg class="i"><use href="#i-img"/></svg>Dodate reči su zelene, a traka u sredini krije 28 pasusa koji nisu menjani.</figcaption>
-  </figure>
+  <h3>Gde je šta</h3>
+  <figure><div class="shot"><img src="img/10-traka.webp" alt="Gornja traka" loading="lazy"></div></figure>
   <div class="split">
     <ul class="dots">
-      <li><b>Klik na traku</b> otvara sakriveni deo na licu mesta. <span class="ui">▴ Sakrij</span> ga ponovo sklapa.</li>
-      <li><span class="ui">⊕ Prikaži sve</span> otvara ceo dokument, <span class="ui">⊖ Samo izmene</span> vraća pregled samo izmena.</li>
-      <li>Strelica <span class="ui">▾</span> pored imena fajla sklapa ceo fajl — korisno kad je promenjeno više fajlova.</li>
-      <li><span class="ui">↑ Prethodna</span> i <span class="ui">↓ Sledeća</span> dole desno skaču s izmene na izmenu
-        (ili tasteri <kbd>p</kbd> i <kbd>n</kbd>).</li>
+      <li><b>Naziv projekta</b> (levo) je meni: prikaži folder, nedavni projekti, otvori drugi folder.</li>
+      <li><span class="ui">⬇ Preuzmi</span> <span class="ui">⬆ Pošalji</span> — razmena sa backup-om (vidi <a href="#backup">Backup</a>).</li>
+      <li><b>Meni aplikacije</b> (vaši inicijali, desno): ime, korpa, backup, svetla/tamna tema, uputstvo i „O aplikaciji“.</li>
+      <li><b>Levo</b> je istorija verzija i izbor varijante; <b>desno</b> je ono što ste izabrali.</li>
     </ul>
-    <figure>
-      <div class="shot plain"><img src="img/06-rasireno.webp" alt="Raširen sklopljeni deo dokumenta" loading="lazy"></div>
-      <figcaption><svg class="i"><use href="#i-img"/></svg>Raširen deo je obeležen sivom linijom levo.</figcaption>
-    </figure>
+    <figure class="narrow"><div class="shot"><img src="img/19-meni.webp" alt="Meni aplikacije" loading="lazy"></div></figure>
   </div>
-
-  <h3>Excel tabele</h3>
-  <div class="prose"><p>Excel se prikazuje kao tabela: izmenjene ćelije su žute — stara vrednost precrtana, nova zelena.
-    Redovi bez izmena su sklopljeni, a ispod tabele je spisak svih izmenjenih ćelija.</p></div>
-  <figure>
-    <div class="shot plain"><img src="img/07-excel.webp" alt="Prikaz izmena u Excel tabeli" loading="lazy"></div>
-    <figcaption><svg class="i"><use href="#i-img"/></svg>Promenjeni su podaci za dve godine.</figcaption>
-  </figure>
   <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
-    <div><b>Šta se ne vidi u pregledu</b><p>Promene formatiranja, slika, fusnota i komentara se ne prikazuju — ali se
-      <b>čuvaju</b> u verzijama i vraćaju se zajedno sa fajlom.</p></div></div>
+    <div><b>Ne brišite skrivenu fasciklu</b><p>U folderu projekta postoji skrivena fascikla sa istorijom verzija. Ako je
+      obrišete, Revisio će to jasno reći — ali verzije se mogu vratiti samo iz backup-a.</p></div></div>
 </section>
 
-<!-- ============================================================ 7 -->
-<section class="ch" id="istorija">
-  <div class="ch-head"><span class="ch-num c-blue">7</span>
-    <div><h2>Istorija i poređenje</h2><p>Svaka sačuvana verzija, sa opisom, datumom i autorom.</p></div></div>
-  <div class="prose"><p>Levo je spisak svih verzija, najnovija na vrhu. Verzije sa oznakom imaju ljubičastu etiketu 🏷.
-    <b>Kliknite na verziju</b> da vidite šta je u njoj promenjeno u odnosu na prethodnu.</p></div>
-  <figure>
-    <div class="shot"><div class="chrome"><i></i><i></i><i></i><span>Revisio — Doktorska disertacija</span></div>
-      <img src="img/04-verzija.webp" alt="Prikaz jedne sačuvane verzije sa izmenama" loading="lazy"></div>
-    <figcaption><svg class="i"><use href="#i-img"/></svg>Izabrana je verzija sa oznakom „Poslato mentoru“.</figcaption>
-  </figure>
-  <h3>Poređenje bilo koje dve verzije</h3>
-  <div class="prose"><p>Iznad izmena je meni <b>Prikaži izmene u odnosu na</b>. Izaberite bilo koju drugu verziju — na primer
-    onu poslatu mentoru — i videćete sve što se promenilo od tada.</p></div>
-  <figure>
-    <div class="shot plain"><img src="img/08-poredjenje.webp" alt="Meni za izbor verzije za poređenje" loading="lazy"></div>
-  </figure>
-  <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
-    <div><b>Oznaka i posle čuvanja</b><p>Kliknite na već sačuvanu verziju, pa na <span class="ui">＋ Oznaka</span>.</p></div></div>
-</section>
+<p class="part">Svakodnevni rad</p>
 
-<!-- ============================================================ 8 -->
-<section class="ch" id="vracanje">
-  <div class="ch-head"><span class="ch-num c-pink">8</span>
-    <div><h2>Vraćanje stare verzije</h2><p>Bez rizika — trenutni fajl se nikad ne dira.</p></div></div>
+<section class="ch" id="cuvanje">
+  <div class="ch-head"><span class="ic c-green">💾</span><div><h2>Čuvanje verzije</h2><p>Kad god biste inače napravili novu kopiju fajla.</p></div></div>
   <ol class="steps">
-    <li><b>Izaberite verziju</b>Kliknite na nju u istoriji levo.</li>
-    <li><b>Napravite kopiju</b>Pored imena fajla kliknite <span class="ui">⤓ Kopija iz ove verzije</span>.</li>
-    <li><b>Otvorite kopiju</b>U folderu projekta pojaviće se fajl sa datumom u imenu, npr.
-      <i>Disertacija (verzija 2026-11-30).docx</i>. Otvorite ga i prekopirajte šta vam treba.</li>
+    <li><b>Zatvorite dokument</b>u Wordu ili Excelu, da bi se sačuvala poslednja izmena.</li>
+    <li><b>Kliknite „Trenutno stanje“</b>levo gore — vidite koji su fajlovi promenjeni i šta je novo. Revisio se i sam osveži kad se vratite u njega.</li>
+    <li><b>Opišite šta ste uradili</b>npr. <i>„Ispravke posle komentara mentora“</i>. Po želji dodajte <b>oznaku</b> („Poslato mentoru“).</li>
+    <li><b>Sačuvajte</b>Kliknite <span class="ui main">💾 Sačuvaj verziju</span>.</li>
   </ol>
+  <figure><div class="shot"><img src="img/03-sacuvaj.webp" alt="Čuvanje verzije" loading="lazy"></div>
+    <figcaption><svg class="i"><use href="#i-img"/></svg>Promenjeni fajlovi su podeljeni na Word i Excel (vidi se šta je promenjeno) i ostale (čuvaju se, bez pregleda).</figcaption></figure>
   <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
-    <div><b>Ništa se ne briše.</b><p>Revisio nikad ne prepisuje vaš rad starom verzijom — uvek pravi kopiju pored.</p></div></div>
+    <div><b>Predomislili ste se?</b><p>Odmah posle čuvanja, u poruci na dnu kliknite <span class="ui">Poništi</span>:
+      verzija se uklanja, izmene ostaju u fajlovima, a opis se vraća u formular.</p></div></div>
 </section>
 
-<!-- ============================================================ 9 -->
-<section class="ch" id="koautor">
-  <div class="ch-head"><span class="ch-num c-green">9</span>
-    <div><h2>Rezervna kopija i koautor</h2><p>Istorija na još jednom mestu — za sigurnost ili zajednički rad.</p></div></div>
+<section class="ch" id="izmene">
+  <div class="ch-head"><span class="ic c-teal">🔍</span><div><h2>Pregled izmena</h2><p>Samo ono što se promenilo — ostatak je sklopljen.</p></div></div>
+  <div class="legend">
+    <div><span class="sw del">tekst</span>obrisano</div><div><span class="sw ins">tekst</span>dodato</div>
+    <div><span class="sw chg">pasus</span>izmenjen pasus</div><div><span class="sw chg">ćelija</span>izmenjena ćelija u Excelu</div>
+  </div>
+  <figure><div class="shot"><img src="img/05-word.webp" alt="Izmene u Word dokumentu" loading="lazy"></div>
+    <figcaption><svg class="i"><use href="#i-img"/></svg>Prikazuju se samo promenjeni pasusi i po jedan pre i posle njih. Traka u sredini krije nepromenjen tekst.</figcaption></figure>
+  <ul class="dots">
+    <li><b>Klik na traku</b> „⋯ 28 nepromenjenih pasusa ⋯“ otvara taj deo; <span class="ui">▴ Sakrij</span> ga sklapa.
+      <span class="ui">⊕ Prikaži sve</span> i <span class="ui">⊖ Samo izmene</span> rade za ceo dokument.</li>
+    <li><span class="ui">↑ Prethodna</span> i <span class="ui">↓ Sledeća</span> (dole desno, ili tasteri <kbd>p</kbd> i <kbd>n</kbd>)
+      vode na <b>početak</b> izmene i kratko je istaknu; brojač pokazuje i fajl. Na prvoj i poslednjoj izmeni odgovarajuće dugme je isključeno.</li>
+    <li>Strelica <span class="ui">▾</span> pored imena fajla sklapa ceo fajl.</li>
+    <li><b>Klik na ime fajla</b> otvara ga u programu za tu vrstu fajla (Word, Excel, PDF…).</li>
+  </ul>
+  <figure><div class="shot"><img src="img/21-sledeca.webp" alt="Kretanje kroz izmene" loading="lazy"></div>
+    <figcaption><svg class="i"><use href="#i-img"/></svg>Tekuća izmena je uokvirena; dole desno je brojač.</figcaption></figure>
+  <h3>Excel</h3>
+  <p class="prose">Izmenjene ćelije imaju istu oznaku kao izmenjeni pasusi; stara vrednost je precrtana, nova zelena. Redovi
+    bez izmena su sklopljeni, a „Sledeća“ ide red po red.</p>
+  <figure><div class="shot"><img src="img/07-excel.webp" alt="Izmene u Excel tabeli" loading="lazy"></div></figure>
+  <h3>Ostali fajlovi</h3>
+  <div class="split">
+    <p>PDF, slike, PowerPoint i drugi fajlovi se <b>čuvaju</b> u verzijama, ali Revisio ne prikazuje šta je u njima promenjeno.
+      Nalaze se u posebnoj kartici na dnu; otvorite ih da pogledate.</p>
+    <figure><div class="shot"><img src="img/18-ostali-fajlovi.webp" alt="Ostali fajlovi" loading="lazy"></div></figure>
+  </div>
+  <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
+    <div><b>Šta se ne vidi u pregledu</b><p>Promene formatiranja, slika, fusnota i komentara u Wordu se ne prikazuju — ali se čuvaju i vraćaju zajedno sa fajlom.</p></div></div>
+</section>
+
+<section class="ch" id="istorija">
+  <div class="ch-head"><span class="ic c-blue">🕘</span><div><h2>Istorija i poređenje</h2><p>Svaka verzija, sa opisom, datumom i autorom.</p></div></div>
+  <p class="prose">Kliknite na verziju u istoriji levo da vidite šta je u njoj promenjeno u odnosu na prethodnu. Verzije sa
+    oznakom imaju ljubičastu tačku i natpis.</p>
+  <figure><div class="shot"><img src="img/04-verzija.webp" alt="Prikaz jedne verzije" loading="lazy"></div></figure>
   <div class="split">
     <div>
-      <h3 style="margin-top:0">Podešavanje, jednom po projektu</h3>
-      <ol class="steps">
-        <li><b>Kliknite „Podesi backup“</b>Dugme <span class="ui">📁 Backup</span> gore desno.</li>
-        <li><b>Izaberite mesto</b>Folder na <b>USB disku</b>, ili folder koji se sinhronizuje preko <b>Dropbox-a,
-          OneDrive-a ili Google Drive-a</b>.</li>
-      </ol>
+      <h3 style="margin-top:0">Poređenje bilo koje dve verzije</h3>
+      <p>U meniju <b>Prikaži izmene u odnosu na</b> izaberite drugu verziju — npr. onu sa oznakom „Poslato mentoru“ — i
+        vidite sve što se promenilo od tada. <span class="ui">↺ Vrati na prethodnu verziju</span> vraća uobičajeno poređenje.</p>
+      <h3>Oznaka i kasnije</h3>
+      <p>Kliknite na verziju, pa na <span class="ui">＋ Oznaka</span>.</p>
     </div>
-    <figure>
-      <div class="shot plain"><img src="img/09-rezervni.webp" alt="Prozor za izbor backup-a" loading="lazy"></div>
-    </figure>
+    <figure><div class="shot"><img src="img/08-poredjenje.webp" alt="Izbor verzije za poređenje" loading="lazy"></div></figure>
   </div>
-  <h3>Svakodnevno</h3>
-  <figure>
-    <div class="shot plain"><img src="img/10-traka.webp" alt="Gornja traka sa dugmadima Backup, Preuzmi i Pošalji" loading="lazy"></div>
-  </figure>
-  <ul class="dots prose">
-    <li><span class="ui">⬆ Pošalji</span> šalje vaše nove verzije u backup — kliknite posle čuvanja verzije.</li>
-    <li><span class="ui">⬇ Preuzmi</span> donosi verzije koje je sačuvao koautor — kliknite pre nego što počnete da radite.</li>
+</section>
+
+<section class="ch" id="vracanje">
+  <div class="ch-head"><span class="ic c-red">↺</span><div><h2>Vraćanje i korpa</h2><p>Sve što menja vaše fajlove ide preko korpe i može da se poništi.</p></div></div>
+  <ul class="dots">
+    <li><b>Odbaci izmene</b> — u „Trenutnom stanju“, ikonica <span class="ui">↶</span> pored fajla vraća taj fajl na poslednju
+      sačuvanu verziju; <span class="ui">↶ Odbaci sve izmene</span> to radi za sve fajlove.</li>
+    <li><b>Vrati ovaj fajl</b> — u pregledu stare verzije: fajl postaje kao u toj verziji (kao nesačuvana izmena, pa ga sačuvate kad ste spremni).</li>
+    <li><b>Vrati ceo projekat na ovu verziju</b> — svi fajlovi postaju kao tada. Fajlovi koji nikad nisu sačuvani ostaju netaknuti.</li>
+    <li><b>Kopija iz ove verzije</b> — fajl iz stare verzije se snima <i>pored</i> trenutnog, npr. <i>Disertacija (verzija 2026-11-30).docx</i>.</li>
+    <li><b>Otvori ovu verziju</b> — otvara fajl iz stare verzije samo za čitanje, bez ikakvog rizika.</li>
   </ul>
-  <h3>Rad sa koautorom</h3>
-  <div class="prose"><p>Koautor instalira Revisio, otvori svoj primerak projekta i izabere <b>isti deljeni folder</b> kao
-    rezervni. Od tada svako klikne <b>Preuzmi</b> pre rada i <b>Pošalji</b> posle čuvanja verzije.</p></div>
-  <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
-    <div><b>Ako ste oboje menjali isti fajl</b><p>Ništa se ne gubi: vaša verzija ostaje, a koautorova se snima pored kao npr.
-      <i>Disertacija (verzija - Marko).docx</i>. Razlike spojite u Wordu: <b>Pregled › Uporedi</b>.</p></div></div>
-</section>
-
-<!-- ============================================================ 10 -->
-<section class="ch" id="nova-verzija">
-  <div class="ch-head"><span class="ch-num c-teal">10</span>
-    <div><h2>Nova verzija aplikacije</h2><p>Revisio sam javlja kad je spremna.</p></div></div>
-  <div class="prose"><p>Pri pokretanju se na vrhu pojavi zelena traka. <b>Šta je novo</b> pokazuje izmene, a
-    <span class="ui main">⤓ Preuzmi</span> otvara stranicu za preuzimanje.</p></div>
-  <figure>
-    <div class="shot plain"><img src="img/11-nova-verzija.webp" alt="Zelena traka sa obaveštenjem o novoj verziji" loading="lazy"></div>
-  </figure>
-  <div class="prose"><p>Novu verziju instalirajte <b>preko postojeće</b>, isto kao prvi put (na Mac-u je prevucite u
-    Applications i potvrdite zamenu). Licenca, podešavanja i sve verzije dokumenata ostaju sačuvani. Koju verziju imate,
-    piše gore levo, pored naziva Revisio.</p></div>
-</section>
-
-<!-- ============================================================ 11 -->
-<section class="ch" id="pitanja">
-  <div class="ch-head"><span class="ch-num c-peach">11</span>
-    <div><h2>Česta pitanja</h2><p>Kliknite na pitanje da vidite odgovor.</p></div></div>
-  <div class="faq">
-    <details><summary><span class="q c-green">?</span>Da li Revisio nešto košta?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Ne. Revisio je besplatan; registracija je takođe besplatna i služi samo da se aplikacija aktivira
-        na vašem računaru. Sve mogućnosti su dostupne svima, bez ograničenja i bez probnog perioda.</p></div></details>
-    <details><summary><span class="q c-pink">?</span>Kako mogu da podržim razvoj?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Ako vam Revisio štedi vreme, dalji razvoj i održavanje možete podržati dobrovoljnim prilogom —
-        koliko možete (npr. 5, 10, 15 ili 20 €). Kada je doniranje uključeno, u meniju aplikacije gore desno
-        (<span class="ui">☰</span>) pojavljuje se stavka <b>„Podrži razvoj“</b>. Hvala vam!</p></div></details>
-    <details><summary><span class="q c-peach">?</span>Revisio kaže da je fajl „otvoren u drugom programu“.<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Zatvorite dokument u Wordu ili Excelu, pa ponovo kliknite <b>Sačuvaj verziju</b>. Dok je fajl
-        otvoren, Word ga zaključava i Revisio ne može pouzdano da pročita poslednje izmene.</p></div></details>
-    <details><summary><span class="q c-blue">?</span>Ne vidim izmene koje sam upravo napravio.<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Proverite da li ste sačuvali fajl u Wordu ili Excelu. Zatim u Revisiju kliknite <b>Trenutno stanje</b>
-        ili <span class="ui">↻ Osveži</span>.</p></div></details>
-    <details><summary><span class="q c-green">?</span>Gde se čuvaju moje verzije? Da li idu na internet?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Sve ostaje na vašem računaru, u skrivenoj fascikli unutar foldera projekta. Na internet ne ide ništa,
-        osim ako sami izaberete backup koji sinhronizuje Dropbox, OneDrive ili Google Drive.</p></div></details>
-    <details><summary><span class="q c-mauve">?</span>Šta ako premestim ili preimenujem folder projekta?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Slobodno — istorija putuje zajedno sa folderom. U Revisiju kliknite <b>Promeni projekat</b> i otvorite
-        folder na novom mestu.</p></div></details>
-    <details><summary><span class="q c-teal">?</span>Šta ako obrišem Revisio?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Vaši dokumenti i sve verzije ostaju u folderu projekta. Kad ponovo instalirate Revisio i otvorite isti
-        folder, sve je tu.</p></div></details>
-    <details><summary><span class="q c-pink">?</span>Kupio sam novi računar.<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Prebacite folder projekta (najlakše preko backup-a ili USB diska), instalirajte Revisio i
-        zatražite novi licencni ključ — ključ važi samo za jedan računar.</p></div></details>
-    <details><summary><span class="q c-blue">?</span>Mogu li da pratim i druge fajlove, ne samo Word i Excel?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Da — Revisio čuva verzije svih fajlova u folderu (PDF, PowerPoint, slike…). Pregled izmena postoji za
-        Word (.docx) i Excel (.xlsx); za ostale fajlove vidi se samo da su promenjeni.</p></div></details>
-    <details><summary><span class="q c-peach">?</span>Nešto ne radi kako treba. Kome da se javim?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Pošaljite opis problema autoru aplikacije i, ako možete, priložite fajl <code>greske.log</code>:</p>
-        <ul class="dots"><li><b>Windows:</b> u adresnu traku Explorera upišite <code>%APPDATA%\Revisio</code></li>
-          <li><b>Mac:</b> u Finderu izaberite <b>Idi › Idi u folder…</b> i upišite <code>~/Library/Application Support/Revisio</code></li></ul></div></details>
+  <div class="split">
+    <figure><div class="shot"><img src="img/17-odbaci.webp" alt="Potvrda odbacivanja izmena" loading="lazy"></div>
+      <figcaption><svg class="i"><use href="#i-img"/></svg>Svaka takva radnja traži potvrdu.</figcaption></figure>
+    <figure><div class="shot"><img src="img/16-korpa.webp" alt="Korpa" loading="lazy"></div>
+      <figcaption><svg class="i"><use href="#i-img"/></svg>Korpa (meni aplikacije › Korpa): prethodna stanja, 30 dana.</figcaption></figure>
   </div>
+  <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
+    <div><b>Dva načina da se predomislite</b><p>Odmah posle radnje — dugme <span class="ui">Poništi</span> u poruci na dnu.
+      Kasnije — <b>Korpa</b> › <span class="ui">Vrati</span>.</p></div></div>
 </section>
 
-<footer>
-  <span>Revisio · korisničko uputstvo</span><span class="sp"></span>
-  <a href="https://github.com/zkucekovic/Revisio-download/releases/latest">Poslednja verzija</a>
-  <a href="#">Na vrh ↑</a>
-</footer>
+<p class="part">Varijante i saradnja</p>
+
+<section class="ch" id="varijante">
+  <div class="ch-head"><span class="ic c-teal">🔀</span><div><h2>Varijante</h2><p>Isprobajte nešto bez rizika — glavna verzija ostaje netaknuta.</p></div></div>
+  <div class="prose">
+    <p><b>Varijanta</b> je paralelna verzija istog rada. Svaka varijanta ima svoju istoriju verzija, a fajlovi u folderu
+      uvek su kao u varijanti u kojoj se trenutno nalazite. Kada je koristiti:</p>
+    <ul class="dots">
+      <li><b>Drugačiji način citiranja</b> — časopis traži APA umesto Čikaga: napravite varijantu „APA citiranje“ i prepravite reference u njoj.</li>
+      <li><b>Fokus na jedan segment</b> — želite da potpuno preradite uvod ili jedno poglavlje, a da ostatak ostane stabilan:
+        varijanta „Prerada uvoda“, pa kasnije spajanje samo onog što valja.</li>
+      <li><b>Druga namena</b> — skraćena verzija rada za konferenciju, ili verzija za drugi časopis, dok glavna ide dalje.</li>
+      <li><b>Hrabar eksperiment</b> — drugačija struktura teksta ili tabela; ako ne uspe, samo se vratite na glavnu.</li>
+    </ul>
+  </div>
+  <div class="split">
+    <ol class="steps">
+      <li><b>Otvorite izbor varijante</b>Na vrhu istorije, polje <b>Varijanta</b>.</li>
+      <li><b>Nova varijanta…</b>Upišite naziv (npr. „APA citiranje“). Počinje od trenutnog stanja; nesačuvane izmene prelaze u nju.
+        Varijanta može da počne i od bilo koje stare verzije — u pregledu verzije: <span class="ui">Nova varijanta odavde</span>.</li>
+      <li><b>Radite kao i obično</b>Čuvajte verzije — one pripadaju samo toj varijanti.</li>
+      <li><b>Prelazak</b>Izaberite drugu varijantu u istom meniju; fajlovi u folderu postaju kao u njoj. Ako imate nesačuvane
+        izmene, Revisio pita šta s njima (najbolje ih je prvo sačuvati).</li>
+    </ol>
+    <figure class="narrow"><div class="shot"><img src="img/13-varijante.webp" alt="Meni varijanti" loading="lazy"></div></figure>
+  </div>
+  <figure class="narrow"><div class="shot"><img src="img/14-nova-varijanta.webp" alt="Nova varijanta" loading="lazy"></div></figure>
+  <p class="prose">U istom meniju varijanta se preimenuje ili briše (uz potvrdu i dugme „Poništi“). Glavna varijanta se ne može obrisati.</p>
+</section>
+
+<section class="ch" id="spajanje">
+  <div class="ch-head"><span class="ic c-peach">🔗</span><div><h2>Spajanje</h2><p>Prenesite dobre izmene — i samo njih.</p></div></div>
+  <ol class="steps">
+    <li><b>Budite u varijanti u koju spajate</b>(najčešće „Glavna“), bez nesačuvanih izmena.</li>
+    <li><b>Spoji varijantu…</b>Meni varijanti › <b>Spoji varijantu u „Glavna“</b> › izaberite varijantu.</li>
+    <li><b>Pregledajte izmene</b>Svaka izmena iz druge varijante je jedan od dva slučaja (vidi ispod).</li>
+    <li><b>Završite</b>Kliknite <span class="ui main">Završi spajanje</span>. Nastaje verzija „Spojeno: …“; i ovo se može poništiti.</li>
+  </ol>
+  <figure><div class="shot"><img src="img/15-spajanje.webp" alt="Pregled spajanja" loading="lazy"></div></figure>
+  <div class="concepts">
+    <article class="concept"><header><span class="ic c-green">✓</span><b>Predlog</b></header>
+      <p>Mesto koje je menjala samo druga varijanta. <span class="ui">Prihvati</span> (podrazumevano) ili <span class="ui">Odbaci</span>.
+        „Prihvati sve predloge“ i „Odbaci sve predloge“ rade za sve odjednom.</p></article>
+    <article class="concept"><header><span class="ic c-peach">!</span><b>Sukob</b></header>
+      <p>Isto mesto menjano u obe varijante. Vidite obe verzije jednu pored druge i birate <span class="ui">Moja</span>,
+        <span class="ui">Njihova</span> ili <span class="ui">Obe</span>. Spajanje se ne može završiti dok ne izaberete.</p></article>
+  </div>
+  <ul class="dots">
+    <li><b>Word</b> se spaja po pasusima — svaki pasus zadržava svoje formatiranje.</li>
+    <li><b>Excel</b> se spaja po redovima ćelija.</li>
+    <li><b>Ceo fajl</b> se bira kad delimično spajanje ne bi bilo bezbedno: ostali fajlovi, Word sa slikama, fusnotama ili
+      komentarima u izmenjenim delovima, Excel sa grafikonima. Kod sukoba „Obe“ zadržava vaš, a njihov snima kao kopiju pored.</li>
+  </ul>
+</section>
+
+<section class="ch" id="backup">
+  <div class="ch-head"><span class="ic c-blue">💽</span><div><h2>Backup i rad sa koautorom</h2><p>Istorija na još jednom mestu — za sigurnost i zajednički rad.</p></div></div>
+  <div class="split">
+    <ol class="steps">
+      <li><b>Podesite backup</b>Gore desno <span class="ui">Podesi backup</span> (ili meni aplikacije › Backup…).</li>
+      <li><b>Izaberite mesto</b>Folder na USB disku, ili folder koji se sinhronizuje preko Dropbox-a, OneDrive-a ili Google Drive-a. Ne sme biti unutar foldera projekta.</li>
+      <li><b>Pošalji</b>Posle čuvanja verzije kliknite <span class="ui">⬆ Pošalji</span> — šalju se i varijante.</li>
+    </ol>
+    <figure class="narrow"><div class="shot"><img src="img/09-backup.webp" alt="Podešavanje backup-a" loading="lazy"></div></figure>
+  </div>
+  <h3>Rad sa koautorom</h3>
+  <ol class="steps">
+    <li><b>Isti deljeni folder</b>Koautor instalira Revisio, otvori svoj primerak projekta i izabere <b>isti deljeni folder</b> za backup.</li>
+    <li><b>Pre rada: Preuzmi</b><span class="ui">⬇ Preuzmi</span> donosi koautorove verzije. Ako ima nečeg novog, otvara se
+      <b>pregled izmena</b>, isti kao kod spajanja varijanti: predloge prihvatate ili odbacujete, sukobe rešavate.</li>
+    <li><b>Posle rada: Pošalji</b>Sačuvajte verziju i kliknite <span class="ui">⬆ Pošalji</span>.</li>
+  </ol>
+  <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
+    <div><b>Nove varijante od koautora</b><p>„Preuzmi“ donosi i varijante koje je koautor napravio; pojavljuju se u meniju varijanti, a vaši fajlovi se ne menjaju dok na njih ne pređete.</p></div></div>
+</section>
+
+<p class="part">Pomoć</p>
+
+<section class="ch" id="scenariji">
+  <div class="ch-head"><span class="ic c-peach">🧭</span><div><h2>Scenariji</h2><p>Česte situacije, korak po korak.</p></div></div>
+
+  <article class="scenario"><h3><span class="ic c-pink">🏷</span>Šaljem rad mentoru</h3>
+    <p class="when">Želite da kasnije tačno vidite šta ste promenili posle njegovih komentara.</p>
+    <ol><li>Zatvorite dokument i sačuvajte verziju sa oznakom <b>„Poslato mentoru“</b>.</li>
+      <li>Pošaljite fajl mentoru kao i obično i nastavite rad.</li>
+      <li>Kad dobijete komentare i unesete ispravke, sačuvajte novu verziju.</li>
+      <li>Kliknite na nju i u „Prikaži izmene u odnosu na“ izaberite verziju „Poslato mentoru“ — vidite sve ispravke odjednom.</li></ol></article>
+
+  <article class="scenario"><h3><span class="ic c-teal">🔀</span>Časopis traži drugi način citiranja</h3>
+    <p class="when">Ne želite da kvarite glavnu verziju dok ne budete sigurni.</p>
+    <ol><li>Sačuvajte verziju, pa napravite varijantu <b>„APA citiranje“</b>.</li>
+      <li>Prepravite reference i čuvajte verzije u toj varijanti.</li>
+      <li>U svakom trenutku se vratite na „Glavna“ — fajl je opet sa starim citatima.</li>
+      <li>Kad odlučite: spojite varijantu u glavnu (Prihvati sve), ili je samo ostavite za taj časopis.</li></ol></article>
+
+  <article class="scenario"><h3><span class="ic c-mauve">✏️</span>Želim da preradim samo uvod</h3>
+    <p class="when">Fokus na jedan segment, a ostatak teksta i dalje doterujete.</p>
+    <ol><li>Napravite varijantu <b>„Prerada uvoda“</b> i u njoj prerađujte uvod.</li>
+      <li>Za ostatak teksta pređite na „Glavna“ i radite tamo — svaka varijanta pamti svoje.</li>
+      <li>Kad je uvod gotov: na „Glavna“ › Spoji varijantu › „Prerada uvoda“.</li>
+      <li>Prihvatite predloge iz uvoda, odbacite slučajne izmene drugde, a gde ste menjali isto mesto izaberite koju verziju zadržavate.</li></ol></article>
+
+  <article class="scenario"><h3><span class="ic c-red">↺</span>Obrisao sam pasus koji mi sada treba</h3>
+    <p class="when">Tekst postoji u nekoj ranijoj verziji.</p>
+    <ol><li>U istoriji kliknite na verziju u kojoj je pasus još postojao.</li>
+      <li>Kliknite <b>Otvori ovu verziju</b> — fajl se otvara samo za čitanje — i prekopirajte pasus u svoj dokument.</li>
+      <li>Ili, ako želite ceo fajl kakav je tada bio: <b>Vrati ovaj fajl</b> (trenutni ide u korpu).</li></ol></article>
+
+  <article class="scenario"><h3><span class="ic c-blue">👥</span>Pišem rad sa koautorom</h3>
+    <p class="when">Oboje menjate isti dokument, svako na svom računaru.</p>
+    <ol><li>Oboje podesite backup na <b>isti deljeni folder</b> (npr. u Dropbox-u).</li>
+      <li>Pre rada: <b>Preuzmi</b> i pregledajte koautorove izmene.</li>
+      <li>Posle rada: <b>Sačuvaj verziju</b>, pa <b>Pošalji</b>.</li>
+      <li>Ako ste menjali isti pasus, u pregledu birate čiju verziju zadržavate (ili obe).</li></ol></article>
+
+  <article class="scenario"><h3><span class="ic c-green">💻</span>Prelazim na novi računar</h3>
+    <p class="when">Želite da ponesete i sve verzije, ne samo fajlove.</p>
+    <ol><li>Na starom računaru: <b>Pošalji</b> u backup (npr. na USB disk).</li>
+      <li>Na novom: instalirajte Revisio i zatražite novi ključ (ključ važi za jedan računar).</li>
+      <li>Napravite prazan folder za projekat, uključite praćenje, podesite isti backup i kliknite <b>Preuzmi</b>.</li></ol></article>
+</section>
+
+<section class="ch" id="nova-verzija">
+  <div class="ch-head"><span class="ic c-teal">✨</span><div><h2>Nova verzija aplikacije</h2><p>Revisio sam javlja kad je spremna.</p></div></div>
+  <figure><div class="shot"><img src="img/11-nova-verzija.webp" alt="Obaveštenje o novoj verziji" loading="lazy"></div></figure>
+  <p class="prose">Kliknite <span class="ui main">⤓ Preuzmi</span> i instalirajte novu verziju preko postojeće. Licenca, podešavanja i
+    sve verzije dokumenata ostaju sačuvani. Koju verziju imate, piše u meniju aplikacije › „O aplikaciji“.</p>
+</section>
+
+<section class="ch" id="pitanja">
+  <div class="ch-head"><span class="ic c-pink">?</span><div><h2>Česta pitanja</h2><p>Kliknite na pitanje.</p></div></div>
+  <div class="faq">
+    <details><summary><span class="q c-green">€</span>Da li Revisio nešto košta?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Ne. Revisio je besplatan; registracija je takođe besplatna i služi samo da se aplikacija aktivira na vašem
+        računaru. Sve mogućnosti su dostupne svima, bez ograničenja i bez probnog perioda.</p></div></details>
+    <details><summary><span class="q c-pink">♥</span>Kako mogu da podržim razvoj?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Ako vam Revisio štedi vreme, dalji razvoj i održavanje možete podržati dobrovoljnim prilogom — koliko možete
+        (npr. 5, 10, 15 ili 20 €). Kada je doniranje uključeno, u meniju aplikacije gore desno pojavljuje se stavka
+        <b>„Podrži razvoj“</b>. Prilog nije obavezan i ne utiče na to šta aplikacija može. Hvala!</p></div></details>
+    <details><summary><span class="q c-peach">?</span>Revisio kaže da je fajl „otvoren u drugom programu“.<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Zatvorite dokument u Wordu ili Excelu, pa pokušajte ponovo. Dok je fajl otvoren, Revisio ne menja ništa — ni deo fajlova.</p></div></details>
+    <details><summary><span class="q c-blue">?</span>Šta je razlika između verzije i varijante?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p><b>Verzija</b> je jedan snimak stanja — tačka u istoriji. <b>Varijanta</b> je cela paralelna linija
+        verzija. U jednoj varijanti imate mnogo verzija; varijanti obično ima malo (glavna i po neka za eksperiment).</p></div></details>
+    <details><summary><span class="q c-green">?</span>Gde se čuvaju moje verzije? Idu li na internet?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Na vašem računaru, u skrivenoj fascikli unutar foldera projekta. Na internet ne ide ništa, osim ako sami
+        izaberete backup u folderu koji sinhronizuje Dropbox, OneDrive ili Google Drive.</p></div></details>
+    <details><summary><span class="q c-mauve">?</span>Šta ako premestim, preimenujem ili obrišem folder projekta?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Premeštanje i preimenovanje su bezbedni — istorija putuje sa folderom; samo ga ponovo otvorite. Ako folder
+        nestane dok je Revisio otvoren, aplikacija to jasno kaže i vraća na početni ekran.</p></div></details>
+    <details><summary><span class="q c-teal">?</span>Šta ako obrišem Revisio?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Dokumenti i sve verzije ostaju u folderu projekta. Posle ponovne instalacije otvorite isti folder — sve je tu.</p></div></details>
+    <details><summary><span class="q c-blue">?</span>Mogu li da pratim i druge fajlove?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Da — čuvaju se verzije svih fajlova u folderu (PDF, slike, PowerPoint…). Pregled izmena postoji za Word i Excel.</p></div></details>
+    <details><summary><span class="q c-mauve">?</span>Na stranici za preuzimanje piše i „Source code“ — šta je to?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>To GitHub automatski dodaje uz svako izdanje. Ta arhiva sadrži samo stranicu za preuzimanje i ovo uputstvo,
+        ne i aplikaciju — za instalaciju vam treba samo fajl za vaš računar (<b>Windows-Setup.exe</b> ili <b>.dmg</b>).</p></div></details>
+    <details><summary><span class="q c-peach">?</span>Nešto ne radi. Kome da se javim?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Pošaljite opis autoru (adresa je u meniju aplikacije › „O aplikaciji“) i, ako možete, priložite fajl <code>greske.log</code>:</p>
+        <ul class="dots"><li><b>Windows:</b> u adresnu traku Explorera upišite <code>%APPDATA%\Revisio</code></li>
+          <li><b>Mac:</b> Finder › <b>Idi › Idi u folder…</b> › <code>~/Library/Application Support/Revisio</code></li></ul></div></details>
+  </div>
+  <footer><span>Revisio · korisničko uputstvo</span><span class="sp"></span>
+    <a href="https://github.com/zkucekovic/Revisio-download/releases/latest">Poslednja verzija</a><a href="#">Na vrh ↑</a></footer>
+</section>
 
 </main>
 </div>
@@ -602,7 +659,6 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:14px;margin:10px 0 0}
 <dialog class="zoom" id="zoom" aria-label="Uvećana slika"><img alt=""><p>Klik bilo gde ili Esc za zatvaranje</p></dialog>
 
 <script>
-// tema: Latte / Frappé, pamti se samo u ovom pregledaču
 (function () {
   const root = document.documentElement;
   try { const t = localStorage.getItem('revisio-tema'); if (t) root.dataset.theme = t; } catch (e) {}
@@ -612,41 +668,27 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:14px;margin:10px 0 0}
     try { localStorage.setItem('revisio-tema', root.dataset.theme); } catch (e) {}
   });
 })();
-
-// kartice Windows / Mac — unapred izabran sistem posetioca
 (function () {
   const tabs = [...document.querySelectorAll('#osTabs [role=tab]')];
-  const pick = id => tabs.forEach(t => {
-    const on = t.id === id;
-    t.setAttribute('aria-selected', on);
-    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
-  });
+  const pick = id => tabs.forEach(t => { const on = t.id === id; t.setAttribute('aria-selected', on); document.getElementById(t.getAttribute('aria-controls')).hidden = !on; });
   tabs.forEach(t => t.addEventListener('click', () => pick(t.id)));
   if (/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)) pick('t-mac');
 })();
-
-// sadržaj: istakni poglavlje koje se čita
 (function () {
   const links = new Map([...document.querySelectorAll('nav.toc a')].map(a => [a.hash.slice(1), a]));
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return;
-    links.forEach(a => a.classList.remove('on'));
-    links.get(e.target.id)?.classList.add('on');
+    links.forEach(a => a.classList.remove('on')); links.get(e.target.id)?.classList.add('on');
   }), {rootMargin: '-15% 0px -75% 0px'});
   document.querySelectorAll('section.ch').forEach(s => io.observe(s));
 })();
-
-// klik na sliku je uvećava
 (function () {
   const dlg = document.getElementById('zoom'), big = dlg.querySelector('img');
   document.querySelectorAll('.shot img').forEach(img => img.addEventListener('click', () => {
-    big.src = img.currentSrc || img.src; big.alt = img.alt;
-    if (dlg.showModal) dlg.showModal(); else window.open(big.src);
+    big.src = img.currentSrc || img.src; big.alt = img.alt; dlg.showModal ? dlg.showModal() : window.open(big.src);
   }));
   dlg.addEventListener('click', () => dlg.close());
 })();
-
-// pri štampi otvori sve odgovore
 addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
 </script>
 </body>
