@@ -3,6 +3,9 @@
 Revisio prati verzije Word i Excel dokumenata: pokazuje šta je promenjeno između verzija,
 čuva istoriju i omogućava razmenu sa koautorom.
 
+**Revisio je besplatan.** Potrebna je samo besplatna registracija, jednom, pri prvom pokretanju — sve mogućnosti
+su dostupne svima, bez ograničenja.
+
 ## ⤓ [Preuzmi poslednju verziju](https://github.com/zkucekovic/Revisio-download/releases/latest)
 
 📖 **[Korisničko uputstvo](https://zkucekovic.github.io/Revisio-download/uputstvo/)** — instalacija, registracija i svakodnevni rad, korak po korak.
@@ -29,10 +32,16 @@ može da proveri aplikaciju: otvori **Podešavanja sistema › Privatnost i bezb
 **Nova verzija** se instalira preko stare; licenca i podešavanja ostaju sačuvani. Aplikacija sama
 javlja kad je dostupna nova verzija.
 
-## Registracija
+## Registracija (besplatna)
 
 Aplikacija se aktivira licencnim ključem vezanim za računar. Na ekranu „Registracija“ klikni
 **Pošalji e-poštom** ili **Kopiraj ID** i pošalji ID računara autoru; dobićeš ključ koji nalepiš u aplikaciju.
+
+## Podrška projektu
+
+Revisio razvija i održava jedna osoba u slobodno vreme. Ako vam štedi vreme, dalji razvoj možete podržati
+dobrovoljnim prilogom — koliko možete. Kada je doniranje uključeno, u meniju aplikacije gore desno pojavljuje se
+stavka **„Podrži razvoj“**. Prilog nije obavezan i ne utiče na to šta aplikacija može. Hvala!
 
 ---
 Ovaj repozitorijum sadrži samo instalacione fajlove i opise izmena; izvorni kod nije javan.
