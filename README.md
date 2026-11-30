@@ -5,6 +5,8 @@ Revisio prati verzije Word i Excel dokumenata: pokazuje šta je promenjeno izme�
 
 ## ⤓ [Preuzmi poslednju verziju](https://github.com/zkucekovic/Revisio-download/releases/latest)
 
+📖 **[Korisničko uputstvo](https://zkucekovic.github.io/Revisio-download/uputstvo/)** — instalacija, registracija i svakodnevni rad, korak po korak.
+
 Na stranici izdanja, u delu **Assets**, izaberi fajl za svoj računar:
 
 | Računar | Fajl |
