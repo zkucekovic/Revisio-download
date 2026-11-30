@@ -24,6 +24,9 @@ Na Mac-u: Meni  › O ovom Mac računaru › „Čip“ ili „Procesor“ pokaz
 
 **Windows:** pokreni `Setup.exe`. Ako se pojavi „Windows je zaštitio računar“, klikni
 **Više informacija › Ipak pokreni**.
+Ako instaler javi **grešku 4551**, Windows-ova Pametna kontrola aplikacija (Smart App Control) blokira programe bez
+digitalnog potpisa: isključite je u **Windows bezbednost › Kontrola aplikacija i pregledača › Pametna kontrola
+aplikacija**, pa ponovo pokrenite instaler ([detaljnije u uputstvu](https://zkucekovic.github.io/Revisio-download/uputstvo/#smart-app-control)).
 
 **macOS:** otvori DMG i prevuci **Revisio** u **Applications**. Pri prvom pokretanju macOS kaže da ne
 može da proveri aplikaciju: otvori **Podešavanja sistema › Privatnost i bezbednost** i klikni
