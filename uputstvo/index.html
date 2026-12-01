@@ -218,13 +218,14 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 <div class="hero">
   <span class="eyebrow">Korisničko uputstvo</span>
   <h1>Revisio — čuvanje i poređenje verzija dokumenata</h1>
-  <p class="lead">Revisio čuva verzije Word i Excel dokumenata, prikazuje razlike između njih i omogućava rad na
-    više varijanti istog dokumenta, kao i saradnju sa koautorima. Korišćenje je besplatno, uz registraciju.</p>
+  <p class="lead">Revisio čuva verzije Word i Excel dokumenata i prikazuje razlike između njih. Posebno je namenjen
+    zajedničkom radu: koautori rade paralelno, svako na svom delu, a njihovi delovi se zatim uklapaju u jedinstven
+    dokument. Korišćenje je besplatno, uz registraciju.</p>
   <div class="quick">
-    <a href="#pojmovi"><span class="num">2</span><b>Osnovni pojmovi</b><span>Značenje izraza koji se koriste u aplikaciji.</span></a>
     <a href="#instalacija"><span class="num">3</span><b>Instalacija</b><span>Postupak za Windows i Mac.</span></a>
     <a href="#cuvanje"><span class="num">6</span><b>Čuvanje verzije</b><span>Osnovna radnja u svakodnevnom radu.</span></a>
-    <a href="#scenariji"><span class="num">14</span><b>Primeri primene</b><span>Postupci za najčešće situacije.</span></a>
+    <a href="#saradnja"><span class="num">10</span><b>Rad više autora</b><span>Paralelni rad i objedinjavanje u jedan dokument.</span></a>
+    <a href="#scenariji"><span class="num">15</span><b>Primeri primene</b><span>Postupci za najčešće situacije.</span></a>
   </div>
 </div>
 
@@ -237,10 +238,11 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
   <div class="grp">Svakodnevni rad</div>
   <a href="#cuvanje">6. Čuvanje verzije</a><a href="#izmene">7. Pregled izmena</a><a href="#istorija">8. Istorija i poređenje</a>
   <a href="#vracanje">9. Vraćanje i korpa</a>
-  <div class="grp">Varijante i saradnja</div>
-  <a href="#varijante">10. Varijante</a><a href="#spajanje">11. Spajanje</a><a href="#backup">12. Backup i koautori</a>
+  <div class="grp">Zajednički rad</div>
+  <a href="#saradnja">10. Rad više autora</a><a href="#varijante">11. Varijante</a><a href="#spajanje">12. Spajanje</a>
+  <a href="#backup">13. Backup i razmena</a>
   <div class="grp">Dodatno</div>
-  <a href="#nova-verzija">13. Ažuriranje aplikacije</a><a href="#scenariji">14. Primeri primene</a><a href="#pitanja">15. Česta pitanja</a>
+  <a href="#nova-verzija">14. Ažuriranje aplikacije</a><a href="#scenariji">15. Primeri primene</a><a href="#pitanja">16. Česta pitanja</a>
 </nav>
 
 <main>
@@ -260,9 +262,13 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       <li>poređenje bilo koje dve verzije, na primer verzije poslate mentoru i trenutne;</li>
       <li>vraćanje teksta ili celog fajla iz ranije verzije, pri čemu se svaka takva radnja može poništiti;</li>
       <li>rad u zasebnoj <b>varijanti</b>, bez uticaja na glavnu verziju dokumenta;</li>
-      <li>razmenu verzija sa koautorom i izbor izmena koje se prihvataju.</li>
+      <li>razmenu verzija sa koautorima i izbor izmena koje se prihvataju.</li>
     </ul>
   </div>
+  <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
+    <div><b>Zajednički rad više autora</b><p>Najveću prednost Revisio pruža pri radu u timu. Koautori rade istovremeno,
+      svako na svom računaru i u svojoj varijanti, a njihovi delovi se spajanjem uklapaju u jedinstven fajl — bez ručnog
+      prenošenja teksta iz jedne kopije u drugu. Postupak je opisan u odeljku <a href="#saradnja">10. Rad više autora</a>.</p></div></div>
   <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
     <div><b>Fajlovi ostaju na istom mestu</b><p>Revisio ne premešta dokumente. Word i Excel se koriste kao i ranije, a
       verzije se čuvaju u skrivenom folderu unutar foldera projekta.</p></div></div>
@@ -447,7 +453,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       <li><b>Naziv projekta</b> (gore levo) otvara meni sa opcijama: prikaz foldera u sistemu, nedavni projekti i
         otvaranje drugog foldera.</li>
       <li>Dugmad <span class="ui">Preuzmi</span> i <span class="ui">Pošalji</span> služe za razmenu sa backup-om
-        (odeljak <a href="#backup">12</a>).</li>
+        (odeljak <a href="#backup">13</a>).</li>
       <li><b>Meni aplikacije</b> (inicijali, gore desno) sadrži ime korisnika, korpu, podešavanje backup-a, izbor svetle ili
         tamne teme, ovo uputstvo i podatke o aplikaciji.</li>
       <li><b>Leva traka</b> prikazuje istoriju verzija i izbor varijante, a <b>desni deo</b> sadržaj izabrane stavke.
@@ -512,6 +518,10 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
   </ul>
   <figure><div class="shot"><img src="img/21-sledeca.webp" alt="Kretanje kroz izmene" loading="lazy"></div>
     <figcaption><svg class="i"><use href="#i-img"/></svg>Tekuća izmena je uokvirena; brojač izmena nalazi se dole desno.</figcaption></figure>
+  <h3>Fusnote i komentari</h3>
+  <p class="prose">Izmene u fusnotama, napomenama na kraju dokumenta i komentarima prikazuju se ispod teksta dokumenta,
+    u posebnim delovima pod nazivima <b>Fusnote</b>, <b>Napomene na kraju</b> i <b>Komentari</b>. Ovi delovi se
+    prikazuju samo kada u njima postoje izmene. Uz svaki komentar navodi se ime njegovog autora.</p>
   <h3>Excel tabele</h3>
   <p class="prose">Izmenjene ćelije označene su na isti način kao izmenjeni pasusi: stara vrednost je precrtana, a nova
     prikazana zelenom bojom. Redovi bez izmena su skupljeni, a dugme „Sledeća“ prelazi sa reda na red.</p>
@@ -523,8 +533,8 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
     <figure><div class="shot"><img src="img/18-ostali-fajlovi.webp" alt="Ostali fajlovi" loading="lazy"></div></figure>
   </div>
   <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
-    <div><b>Ograničenja prikaza</b><p>Promene formatiranja, slika, fusnota i komentara u Word dokumentima ne prikazuju se
-      u pregledu. One se ipak čuvaju i vraćaju zajedno sa fajlom.</p></div></div>
+    <div><b>Ograničenja prikaza</b><p>Promene formatiranja i slika u Word dokumentima ne prikazuju se u pregledu. One se
+      ipak čuvaju i vraćaju zajedno sa fajlom.</p></div></div>
 </section>
 
 <section class="ch" id="istorija">
@@ -543,6 +553,28 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
     </div>
     <figure><div class="shot"><img src="img/08-poredjenje.webp" alt="Izbor verzije za poređenje" loading="lazy"></div></figure>
   </div>
+  <h3 id="word-sa-izmenama">Word dokument sa označenim izmenama</h3>
+  <p class="prose">Časopisi pri reviziji rada, kao i mentori, često traže dokument u kome su izmene označene Word-ovom
+    funkcijom „Praćenje izmena“ (Track Changes). Revisio takav dokument pravi za bilo koje dve verzije.</p>
+  <ol class="steps">
+    <li><b>Prikažite željeno poređenje</b>Izaberite verziju u levoj traci i, po potrebi, u meniju <b>Prikaži izmene u
+      odnosu na</b> izaberite stariju verziju, na primer onu sa oznakom „Predato časopisu“. Za poređenje poslednje
+      verzije sa trenutnim stanjem fajla koristite „Trenutno stanje“.</li>
+    <li><b>Napravite dokument</b>Uz naziv Word fajla kliknite <span class="ui">Word sa izmenama</span>.</li>
+    <li><b>Sačuvajte ga</b>Izaberite gde se dokument čuva (početno je predložena radna površina). Predloženi naziv
+      sadrži datum starije verzije, na primer <i>Disertacija (izmene od 2026-11-28).docx</i>.</li>
+    <li><b>Pošaljite ga</b>Dokument otvorite dugmetom <span class="ui">Otvori</span> u obaveštenju i proverite ga pre
+      slanja.</li>
+  </ol>
+  <ul class="dots">
+    <li>Osnova dokumenta je novija verzija, pa formatiranje, slike, tabele i fusnote ostaju kakvi su u njoj. Dodat tekst je
+      označen kao umetnut, a uklonjen tekst kao obrisan, sa vašim imenom kao autorom izmena.</li>
+    <li>Primalac u Word-u može da prihvati ili odbije svaku izmenu (kartica <b>Pregled</b> › <b>Prihvati</b> /
+      <b>Odbij</b>).</li>
+    <li>U pasusima koji sadrže hiperveze, polja za citate ili ranije označene izmene, ceo pasus se označava kao
+      zamenjen (stari obrisan, novi umetnut), umesto označavanja pojedinačnih reči.</li>
+    <li>Dokument se čuva izvan foldera projekta i ne menja vaše fajlove.</li>
+  </ul>
 </section>
 
 <section class="ch" id="vracanje">
@@ -573,10 +605,92 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       ekrana. Kasnije: meni aplikacije › <b>Korpa</b> › <span class="ui">Vrati</span>.</p></div></div>
 </section>
 
-<p class="part">Varijante i saradnja</p>
+<p class="part">Zajednički rad</p>
+
+<section class="ch" id="saradnja">
+  <div class="ch-head"><span class="num">10</span><div><h2>Rad više autora</h2>
+    <p>Paralelni rad koautora i objedinjavanje njihovih delova u jedinstven dokument.</p></div></div>
+  <div class="prose">
+    <p>Pri zajedničkom pisanju koautori najčešće razmenjuju fajlove e-poštom i ručno prenose izmene iz jedne kopije u
+      drugu. Takav rad je spor, a izmene se lako izgube ili jedna drugu ponište. Revisio taj postupak zamenjuje
+      organizovanim tokom rada, zasnovanim na sledećim mogućnostima:</p>
+  </div>
+  <div class="concepts">
+    <article class="concept"><header><b>Paralelni rad u varijantama</b></header>
+      <p>Svaki koautor radi na svom računaru, istovremeno sa ostalima. Za svoj deo posla — poglavlje, analizu podataka,
+        odgovor recenzentima — otvara zasebnu varijantu, na primer „Marko – rezultati“. Rad jednog autora tako ne ometa
+        rad ostalih, a glavna verzija ostaje stabilna.</p></article>
+    <article class="concept"><header><b>Objedinjavanje u jedan fajl</b></header>
+      <p>Spajanjem se delovi koje su pisali različiti koautori uklapaju u jedinstven dokument: Word po pasusima, Excel po
+        redovima. Izmene na različitim mestima prenose se automatski, kao predlozi; odluku traže samo mesta koja je menjalo
+        više autora.</p></article>
+    <article class="concept"><header><b>Pregled pre prihvatanja</b></header>
+      <p>Nijedna izmena koautora ne ulazi u dokument bez pregleda. Svaka se pojedinačno prihvata ili odbacuje, a celo
+        spajanje može se poništiti.</p></article>
+    <article class="concept"><header><b>Evidencija autorstva</b></header>
+      <p>Uz svaku verziju navode se ime autora, datum i opis izmena, pa je uvek poznato ko je, šta i kada izmenio.
+        Razmena se obavlja preko zajedničkog foldera (Dropbox, OneDrive, Google Drive).</p></article>
+  </div>
+
+  <figure class="diagram" aria-label="Paralelni rad dva koautora i spajanje u glavnu varijantu">
+    <svg viewBox="0 0 760 250" role="img">
+      <title>Iz glavne varijante odvajaju se varijante „Ana – uvod“ i „Marko – rezultati“; obe se zatim spajaju nazad u
+        glavnu, koja sadrži delove oba autora.</title>
+      <style>
+        .cl{stroke:var(--overlay0);stroke-width:3;fill:none}.ca{stroke:var(--teal);stroke-width:3;fill:none}
+        .cm{stroke:var(--blue);stroke-width:3;fill:none}.cj{stroke:var(--peach);stroke-width:3;fill:none;stroke-dasharray:6 6}
+        .cn{fill:var(--card);stroke:var(--mauve);stroke-width:3}.can{fill:var(--card);stroke:var(--teal);stroke-width:3}
+        .cmn{fill:var(--card);stroke:var(--blue);stroke-width:3}.cjn{fill:var(--peach);stroke:var(--peach);stroke-width:3}
+        .ct{font:600 13px system-ui,sans-serif;fill:var(--text)}.cs{font:12px system-ui,sans-serif;fill:var(--subtext0)}
+      </style>
+      <text class="cs" x="10" y="122">Glavna</text>
+      <text class="cs" x="10" y="54" style="fill:var(--teal)">Ana – uvod</text>
+      <text class="cs" x="10" y="209" style="fill:var(--blue)">Marko – rezultati</text>
+      <path class="cl" d="M130 125 H700"/>
+      <path class="ca" d="M170 125 C 170 80, 200 50, 250 50 H 470"/>
+      <path class="cm" d="M170 125 C 170 170, 200 205, 250 205 H 520"/>
+      <path class="cj" d="M470 50 C 540 50, 560 125, 590 125"/>
+      <path class="cj" d="M520 205 C 590 205, 600 125, 630 125"/>
+      <circle class="cn" cx="170" cy="125" r="10"/>
+      <circle class="can" cx="320" cy="50" r="10"/><circle class="can" cx="470" cy="50" r="10"/>
+      <circle class="cmn" cx="330" cy="205" r="10"/><circle class="cmn" cx="520" cy="205" r="10"/>
+      <circle class="cjn" cx="600" cy="125" r="10"/><circle class="cjn" cx="640" cy="125" r="11"/>
+      <text class="ct" x="156" y="152" text-anchor="end">Zajednički početak</text>
+      <text class="cs" x="395" y="30" text-anchor="middle">Ana piše uvod</text>
+      <text class="cs" x="425" y="235" text-anchor="middle">Marko istovremeno piše rezultate</text>
+      <text class="ct" x="660" y="160" text-anchor="middle" style="fill:var(--peach)">Spojeno</text>
+      <text class="cs" x="660" y="176" text-anchor="middle">jedan dokument</text>
+    </svg>
+    <figcaption><svg class="i"><use href="#i-info"/></svg>Ana i Marko istovremeno rade na različitim delovima rada, svako u
+      svojoj varijanti. Spajanjem se oba dela uklapaju u glavnu varijantu, koja tada sadrži doprinos oba autora.</figcaption>
+  </figure>
+
+  <h3>Preporučeni tok rada</h3>
+  <ol class="steps">
+    <li><b>Priprema projekta</b>Jedan autor uključuje praćenje verzija, čuva prvu verziju, za backup bira zajednički
+      folder (na primer u servisu Dropbox) i klikne <span class="ui">Pošalji</span>.</li>
+    <li><b>Pridruživanje koautora</b>Svaki koautor instalira Revisio, pravi prazan folder za projekat, uključuje praćenje
+      verzija, za backup bira <b>isti zajednički folder</b> i klikne <span class="ui">Preuzmi</span>.</li>
+    <li><b>Podela posla</b>Svaki koautor pravi varijantu za svoj deo (na primer „Ana – uvod“, „Marko – rezultati“) i radi u
+      njoj. Posle svake sačuvane verzije klikne <span class="ui">Pošalji</span>.</li>
+    <li><b>Objedinjavanje</b>Autor koji objedinjuje rad klikne <span class="ui">Preuzmi</span>, pređe na varijantu
+      „Glavna“ i redom spaja varijante koautora (<b>Spoji varijantu u „Glavna“</b>). Pregleda predloge, razreši eventualne
+      sukobe, završi spajanje i klikne <span class="ui">Pošalji</span>.</li>
+    <li><b>Nastavak rada</b>Ostali koautori kliknu <span class="ui">Preuzmi</span> i pređu na varijantu „Glavna“, koja
+      sada sadrži delove svih autora. Za sledeći krug rada postupak se ponavlja.</li>
+  </ol>
+  <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
+    <div><b>Podela po celinama olakšava spajanje</b><p>Kada koautori menjaju različite pasuse, spajanje je potpuno
+      automatsko. Odluka je potrebna samo za pasus koji je menjalo više autora; tada se obe verzije prikazuju jedna pored
+      druge i bira se jedna od njih ili obe.</p></div></div>
+  <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
+    <div><b>Objedinjene izmene za mentora</b><p>Posle spajanja, dugmetom <span class="ui">Word sa izmenama</span> može se
+      napraviti dokument u kome su svi doprinosi koautora označeni kao u „Praćenju izmena“ (odeljak
+      <a href="#word-sa-izmenama">Word dokument sa označenim izmenama</a>).</p></div></div>
+</section>
 
 <section class="ch" id="varijante">
-  <div class="ch-head"><span class="num">10</span><div><h2>Varijante</h2><p>Rad na izmenama bez uticaja na glavnu verziju.</p></div></div>
+  <div class="ch-head"><span class="num">11</span><div><h2>Varijante</h2><p>Rad na izmenama bez uticaja na glavnu verziju.</p></div></div>
   <div class="prose">
     <p><b>Varijanta</b> je zasebna linija rada na istom projektu. Svaka varijanta ima sopstvenu istoriju verzija, a fajlovi
       u folderu uvek odgovaraju varijanti koja je trenutno izabrana. Varijanta se preporučuje u sledećim slučajevima:</p>
@@ -608,7 +722,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 </section>
 
 <section class="ch" id="spajanje">
-  <div class="ch-head"><span class="num">11</span><div><h2>Spajanje</h2><p>Prenošenje odabranih izmena iz jedne varijante u drugu.</p></div></div>
+  <div class="ch-head"><span class="num">12</span><div><h2>Spajanje</h2><p>Prenošenje odabranih izmena iz jedne varijante u drugu.</p></div></div>
   <ol class="steps">
     <li><b>Izaberite ciljnu varijantu</b>Pređite na varijantu u koju se izmene prenose (najčešće „Glavna“). U njoj ne sme
       biti nesačuvanih izmena.</li>
@@ -639,7 +753,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 </section>
 
 <section class="ch" id="backup">
-  <div class="ch-head"><span class="num">12</span><div><h2>Backup i rad sa koautorima</h2><p>Rezervna kopija istorije i razmena verzija.</p></div></div>
+  <div class="ch-head"><span class="num">13</span><div><h2>Backup i razmena</h2><p>Rezervna kopija istorije i razmena verzija sa koautorima.</p></div></div>
   <div class="split">
     <ol class="steps">
       <li><b>Otvorite podešavanje</b>Kliknite <span class="ui">Podesi backup</span> (gore desno) ili izaberite meni
@@ -650,10 +764,11 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
     </ol>
     <figure class="narrow"><div class="shot"><img src="img/09-backup.webp" alt="Podešavanje backup-a" loading="lazy"></div></figure>
   </div>
-  <h3>Rad sa koautorom</h3>
+  <h3>Razmena sa koautorima</h3>
+  <p class="prose">Celokupan tok zajedničkog rada opisan je u odeljku <a href="#saradnja">10. Rad više autora</a>.
+    Svakodnevna razmena obavlja se na sledeći način:</p>
   <ol class="steps">
-    <li><b>Zajednički folder</b>Koautor instalira Revisio, otvori svoj primerak projekta i za backup izabere <b>isti
-      zajednički folder</b>.</li>
+    <li><b>Zajednički folder</b>Svi koautori za backup biraju <b>isti zajednički folder</b>.</li>
     <li><b>Pre početka rada: Preuzmi</b>Dugme <span class="ui">Preuzmi</span> preuzima koautorove verzije. Ako postoje nove
       izmene, otvara se pregled isti kao kod spajanja varijanti: predlozi se prihvataju ili odbacuju, a sukobi razrešavaju.</li>
     <li><b>Po završetku rada: Pošalji</b>Sačuvajte verziju i kliknite <span class="ui">Pošalji</span>.</li>
@@ -666,7 +781,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 <p class="part">Dodatno</p>
 
 <section class="ch" id="nova-verzija">
-  <div class="ch-head"><span class="num">13</span><div><h2>Ažuriranje aplikacije</h2><p>Revisio obaveštava o dostupnosti nove verzije.</p></div></div>
+  <div class="ch-head"><span class="num">14</span><div><h2>Ažuriranje aplikacije</h2><p>Revisio obaveštava o dostupnosti nove verzije.</p></div></div>
   <figure><div class="shot"><img src="img/11-nova-verzija.webp" alt="Obaveštenje o novoj verziji" loading="lazy"></div></figure>
   <ul class="dots">
     <li><b>Mac:</b> kliknite <span class="ui main">Ažuriraj</span>. Revisio preuzima novu verziju, zatvara se i ponovo
@@ -683,7 +798,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 </section>
 
 <section class="ch" id="scenariji">
-  <div class="ch-head"><span class="num">14</span><div><h2>Primeri primene</h2><p>Postupci za najčešće situacije.</p></div></div>
+  <div class="ch-head"><span class="num">15</span><div><h2>Primeri primene</h2><p>Postupci za najčešće situacije.</p></div></div>
 
   <article class="scenario"><h3>Slanje rada mentoru</h3>
     <p class="when">Cilj: kasnije videti sve izmene unete posle mentorovih komentara.</p>
@@ -692,6 +807,14 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       <li>Kada unesete ispravke prema komentarima, sačuvajte novu verziju.</li>
       <li>Izaberite novu verziju i u meniju „Prikaži izmene u odnosu na“ izaberite verziju „Poslato mentoru“. Prikazuju
         se sve ispravke odjednom.</li></ol></article>
+
+  <article class="scenario"><h3>Slanje revidiranog rada časopisu</h3>
+    <p class="when">Cilj: uz revidiran rad poslati i verziju sa označenim izmenama, kako to časopisi zahtevaju.</p>
+    <ol><li>Pri prvom slanju sačuvajte verziju sa oznakom <b>„Predato časopisu“</b>.</li>
+      <li>Unesite izmene prema recenzijama i sačuvajte novu verziju.</li>
+      <li>Izaberite novu verziju i u meniju „Prikaži izmene u odnosu na“ izaberite verziju „Predato časopisu“.</li>
+      <li>Uz naziv fajla kliknite <b>Word sa izmenama</b> i sačuvajte dokument. Pošaljite ga časopisu zajedno sa
+        konačnom verzijom rada.</li></ol></article>
 
   <article class="scenario"><h3>Promena stila citiranja</h3>
     <p class="when">Cilj: prilagoditi rad zahtevima časopisa bez menjanja glavne verzije.</p>
@@ -713,7 +836,16 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       <li>Kliknite <b>Otvori ovu verziju</b>. Fajl se otvara samo za čitanje; kopirajte pasus u svoj dokument.</li>
       <li>Ako vam je potreban ceo fajl u tadašnjem obliku, kliknite <b>Vrati ovaj fajl</b>. Trenutni fajl se čuva u korpi.</li></ol></article>
 
-  <article class="scenario"><h3>Zajednički rad sa koautorom</h3>
+  <article class="scenario"><h3>Podela poglavlja među koautorima</h3>
+    <p class="when">Cilj: tri autora istovremeno pišu različita poglavlja, a zatim ih objedinjuju u jedan rad.</p>
+    <ol><li>Svi koautori podešavaju backup na isti zajednički folder.</li>
+      <li>Svaki autor pravi svoju varijantu („Ana – uvod“, „Marko – metodologija“, „Jelena – rezultati“) i u njoj piše
+        svoje poglavlje, čuvajući verzije i šaljući ih dugmetom <b>Pošalji</b>.</li>
+      <li>Autor koji objedinjuje rad klikne <b>Preuzmi</b>, pređe na „Glavna“ i redom spaja sve tri varijante.</li>
+      <li>Pošto su poglavlja različita, izmene se prenose automatski. Pregledajte predloge, završite spajanje i kliknite
+        <b>Pošalji</b>; ostali koautori kliknu <b>Preuzmi</b> i nastavljaju od objedinjene verzije.</li></ol></article>
+
+  <article class="scenario"><h3>Zajednički rad na istom tekstu</h3>
     <p class="when">Cilj: dve osobe uređuju isti dokument, svaka na svom računaru.</p>
     <ol><li>Oba korisnika podešavaju backup na <b>isti zajednički folder</b> (na primer u servisu Dropbox).</li>
       <li>Pre početka rada: <b>Preuzmi</b> i pregled koautorovih izmena.</li>
@@ -728,7 +860,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 </section>
 
 <section class="ch" id="pitanja">
-  <div class="ch-head"><span class="num">15</span><div><h2>Česta pitanja</h2><p>Kliknite na pitanje da biste videli odgovor.</p></div></div>
+  <div class="ch-head"><span class="num">16</span><div><h2>Česta pitanja</h2><p>Kliknite na pitanje da biste videli odgovor.</p></div></div>
   <div class="faq">
     <details><summary>Da li se korišćenje aplikacije plaća?<svg class="i chev"><use href="#i-chev"/></svg></summary>
       <div class="a"><p>Ne. Aplikacija i registracija su besplatne. Registracija služi isključivo za aktivaciju aplikacije
