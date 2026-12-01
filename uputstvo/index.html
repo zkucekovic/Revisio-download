@@ -168,6 +168,17 @@ details[open] summary .chev{transform:rotate(180deg)}
 details .a{padding:0 14px 4px 44px;color:var(--subtext1);font-size:14.5px}
 summary .q{flex:none;width:22px;height:22px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px}
 
+/* broj poglavlja */
+.num{display:inline-flex;align-items:center;justify-content:center;flex:none;width:32px;height:32px;border-radius:9px;background:color-mix(in srgb,var(--mauve) var(--tint),transparent);color:var(--mauve);font:700 14px/1 system-ui,sans-serif}
+.quick span.num{display:inline-flex;color:var(--mauve);font-size:14px;line-height:1}
+.ch-head .num{width:38px;height:38px;border-radius:10px;font-size:16px}
+/* tabela */
+.tbl{width:100%;max-width:820px;border-collapse:collapse;margin:6px 0 20px;font-size:14.5px;background:var(--card);border:1px solid var(--crust);border-radius:12px;overflow:hidden}
+.tbl th{text-align:left;font:700 12px system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:var(--overlay1);background:var(--mantle);padding:9px 12px}
+.tbl td{padding:10px 12px;border-top:1px solid var(--crust);vertical-align:top;color:var(--subtext1)}
+.tbl td:first-child{white-space:nowrap}
+@media (max-width:640px){.tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}.tbl thead{display:none}.tbl tr{border-top:1px solid var(--crust)}.tbl td{border:0;padding:4px 12px}.tbl td:first-child{padding-top:10px;white-space:normal}.tbl td:last-child{padding-bottom:10px}}
+
 footer{margin-top:48px;padding:20px 0;border-top:1px solid var(--crust);color:var(--subtext0);font-size:13.5px;display:flex;gap:14px;flex-wrap:wrap}
 footer .sp{flex:1}
 
@@ -206,90 +217,88 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 <div class="wrap">
 <div class="hero">
   <span class="eyebrow">Korisničko uputstvo</span>
-  <h1>Sve verzije vašeg rada na jednom mestu</h1>
-  <p class="lead">Revisio pamti svaku važnu verziju vaših Word i Excel dokumenata, pokazuje tačno šta se promenilo,
-    omogućava da isprobate drugačiji pristup bez rizika i da spojite svoj rad sa radom koautora. Aplikacija se koristi
-    besplatno, uz kratku registraciju.</p>
+  <h1>Revisio — čuvanje i poređenje verzija dokumenata</h1>
+  <p class="lead">Revisio čuva verzije Word i Excel dokumenata, prikazuje razlike između njih i omogućava rad na
+    više varijanti istog dokumenta, kao i saradnju sa koautorima. Korišćenje je besplatno, uz registraciju.</p>
   <div class="quick">
-    <a href="#pojmovi"><span class="ic c-mauve">💡</span><b>Osnovni pojmovi</b><span>Verzija, varijanta, spajanje, backup — za dva minuta.</span></a>
-    <a href="#instalacija"><span class="ic c-blue">⤓</span><b>Instalacija</b><span>Windows ili Mac, i besplatna registracija.</span></a>
-    <a href="#cuvanje"><span class="ic c-green">💾</span><b>Svakodnevni rad</b><span>Čuvanje verzija i pregled izmena.</span></a>
-    <a href="#scenariji"><span class="ic c-peach">🧭</span><b>Scenariji</b><span>Mentor, recenzent, koautor — korak po korak.</span></a>
+    <a href="#pojmovi"><span class="num">2</span><b>Osnovni pojmovi</b><span>Značenje izraza koji se koriste u aplikaciji.</span></a>
+    <a href="#instalacija"><span class="num">3</span><b>Instalacija</b><span>Postupak za Windows i Mac.</span></a>
+    <a href="#cuvanje"><span class="num">6</span><b>Čuvanje verzije</b><span>Osnovna radnja u svakodnevnom radu.</span></a>
+    <a href="#scenariji"><span class="num">14</span><b>Primeri primene</b><span>Postupci za najčešće situacije.</span></a>
   </div>
 </div>
 
 <div class="layout">
 <nav class="toc" aria-label="Sadržaj">
-  <div class="grp">Upoznavanje</div>
-  <a href="#sta-je">Šta je Revisio</a><a href="#pojmovi">Osnovni pojmovi</a>
-  <div class="grp">Početak</div>
-  <a href="#instalacija">Instalacija</a><a href="#registracija">Registracija</a><a href="#prvi-koraci">Prvi koraci</a>
+  <div class="grp">Uvod</div>
+  <a href="#sta-je">1. O aplikaciji</a><a href="#pojmovi">2. Osnovni pojmovi</a>
+  <div class="grp">Početak rada</div>
+  <a href="#instalacija">3. Instalacija</a><a href="#registracija">4. Registracija</a><a href="#prvi-koraci">5. Prvo pokretanje</a>
   <div class="grp">Svakodnevni rad</div>
-  <a href="#cuvanje">Čuvanje verzije</a><a href="#izmene">Pregled izmena</a><a href="#istorija">Istorija i poređenje</a>
-  <a href="#vracanje">Vraćanje i korpa</a>
+  <a href="#cuvanje">6. Čuvanje verzije</a><a href="#izmene">7. Pregled izmena</a><a href="#istorija">8. Istorija i poređenje</a>
+  <a href="#vracanje">9. Vraćanje i korpa</a>
   <div class="grp">Varijante i saradnja</div>
-  <a href="#varijante">Varijante</a><a href="#spajanje">Spajanje</a><a href="#backup">Backup i koautor</a>
-  <div class="grp">Pomoć</div>
-  <a href="#scenariji">Scenariji</a><a href="#nova-verzija">Nova verzija aplikacije</a><a href="#pitanja">Česta pitanja</a>
+  <a href="#varijante">10. Varijante</a><a href="#spajanje">11. Spajanje</a><a href="#backup">12. Backup i koautori</a>
+  <div class="grp">Dodatno</div>
+  <a href="#nova-verzija">13. Ažuriranje aplikacije</a><a href="#scenariji">14. Primeri primene</a><a href="#pitanja">15. Česta pitanja</a>
 </nav>
 
 <main>
 
-<p class="part">Upoznavanje</p>
+<p class="part">Uvod</p>
 
 <section class="ch" id="sta-je">
-  <div class="ch-head"><span class="ic c-mauve">R</span><div><h2>Šta je Revisio</h2>
-    <p>Kao „Praćenje izmena“ u Wordu — ali za ceo projekat, za sve verzije unazad i za rad u timu.</p></div></div>
+  <div class="ch-head"><span class="num">1</span><div><h2>O aplikaciji</h2>
+    <p>Namena aplikacije i način na koji radi.</p></div></div>
   <div class="prose">
-    <p>Umesto fajlova <i>Rad.docx</i>, <i>Rad_ispravljen.docx</i>, <i>Rad_konacno.docx</i>…, radite u jednom fajlu kao i
-      do sada. Kad završite deo posla, u Revisiju kliknete <span class="ui main">💾 Sačuvaj verziju</span> i napišete jednu
-      rečenicu o tome šta ste uradili. Posle toga možete da:</p>
+    <p>Revisio zamenjuje praksu čuvanja više kopija istog dokumenta (na primer <i>Rad.docx</i>, <i>Rad_ispravljen.docx</i>,
+      <i>Rad_konačno.docx</i>). Dokument se uređuje u jednom fajlu, kao i ranije. Kada je deo posla završen, u aplikaciji se
+      čuva verzija uz kratak opis izmena.</p>
+    <p>Sačuvane verzije omogućavaju sledeće:</p>
     <ul class="dots">
-      <li>vidite šta je dodato, obrisano ili izmenjeno — reč po reč u Wordu, ćeliju po ćeliju u Excelu,</li>
-      <li>uporedite bilo koje dve verzije (npr. onu poslatu mentoru i današnju),</li>
-      <li>vratite tekst ili ceo fajl iz stare verzije — a svaku takvu radnju i poništite,</li>
-      <li>isprobate drugačiji pristup u <b>varijanti</b>, a da glavna verzija ostane netaknuta,</li>
-      <li>razmenjujete verzije sa koautorom i birate koje njegove izmene prihvatate.</li>
+      <li>pregled dodatog, obrisanog i izmenjenog teksta — po rečima u Word dokumentima, po ćelijama u Excel tabelama;</li>
+      <li>poređenje bilo koje dve verzije, na primer verzije poslate mentoru i trenutne;</li>
+      <li>vraćanje teksta ili celog fajla iz ranije verzije, pri čemu se svaka takva radnja može poništiti;</li>
+      <li>rad u zasebnoj <b>varijanti</b>, bez uticaja na glavnu verziju dokumenta;</li>
+      <li>razmenu verzija sa koautorom i izbor izmena koje se prihvataju.</li>
     </ul>
   </div>
   <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
-    <div><b>Vaši fajlovi ostaju tamo gde jesu.</b><p>Revisio ne premešta vaše dokumente. Word i Excel koristite isto kao i
-      ranije; Revisio samo pamti verzije u skrivenoj fascikli unutar foldera projekta.</p></div></div>
+    <div><b>Fajlovi ostaju na istom mestu</b><p>Revisio ne premešta dokumente. Word i Excel se koriste kao i ranije, a
+      verzije se čuvaju u skrivenom folderu unutar foldera projekta.</p></div></div>
   <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
-    <div><b>Revisio je besplatan.</b><p>Potrebna je samo besplatna registracija, jednom, pri prvom pokretanju. Aplikaciju
-      razvija i održava jedna osoba u slobodno vreme — ako vam koristi, projekat možete podržati dobrovoljnim prilogom
-      (vidi <a href="#pitanja">Česta pitanja</a>).</p></div></div>
+    <div><b>Korišćenje je besplatno</b><p>Potrebna je jednokratna besplatna registracija pri prvom pokretanju. Sve mogućnosti
+      su dostupne bez ograničenja i bez probnog perioda.</p></div></div>
 </section>
 
 <section class="ch" id="pojmovi">
-  <div class="ch-head"><span class="ic c-blue">💡</span><div><h2>Osnovni pojmovi</h2>
-    <p>Osam reči koje treba znati. Sve ostalo je kombinacija ovih.</p></div></div>
+  <div class="ch-head"><span class="num">2</span><div><h2>Osnovni pojmovi</h2>
+    <p>Izrazi koji se koriste u aplikaciji i u ovom uputstvu.</p></div></div>
   <div class="concepts">
-    <article class="concept"><header><span class="ic c-teal">📁</span><b>Projekat</b></header>
-      <p>Obična fascikla na računaru sa svim fajlovima jednog rada: disertacija, tabele, slike, literatura.</p></article>
-    <article class="concept"><header><span class="ic c-green">💾</span><b>Verzija</b></header>
-      <p>Snimak stanja svih fajlova projekta u jednom trenutku, sa kratkim opisom, datumom i imenom ko ju je sačuvao.
-        Pravite je vi, kad procenite da je deo posla završen.</p></article>
-    <article class="concept"><header><span class="ic c-mauve">✏️</span><b>Trenutno stanje</b></header>
-      <p>Fajlovi onakvi kakvi su sada u folderu. Sve što ste promenili posle poslednje verzije su <b>nesačuvane izmene</b>
-        — postaju verzija tek kad kliknete „Sačuvaj verziju“.</p></article>
-    <article class="concept"><header><span class="ic c-pink">🏷</span><b>Oznaka</b></header>
-      <p>Natpis uz važnu verziju, da se lako pronađe.</p>
-      <p class="ex">Npr. „Poslato mentoru“, „Predato časopisu“, „Posle recenzije“.</p></article>
-    <article class="concept"><header><span class="ic c-teal">🔀</span><b>Varijanta</b></header>
-      <p>Paralelna verzija istog rada, u kojoj slobodno isprobavate nešto dok glavna ostaje netaknuta. Između varijanti
-        prelazite jednim klikom.</p>
-      <p class="ex">Npr. drugačiji način citiranja (APA umesto Čikaga), prerada samo jednog poglavlja, skraćena verzija
-        za konferenciju.</p></article>
-    <article class="concept"><header><span class="ic c-peach">🔗</span><b>Spajanje</b></header>
-      <p>Prenošenje izmena iz druge varijante (ili od koautora) u vašu. Svaku izmenu pregledate i odlučite da li je
-        prihvatate.</p></article>
-    <article class="concept"><header><span class="ic c-blue">💽</span><b>Backup</b></header>
-      <p>Rezervna kopija cele istorije na drugom mestu — USB disk ili Dropbox/OneDrive/Google Drive folder. Služi i za
-        razmenu verzija sa koautorom.</p></article>
-    <article class="concept"><header><span class="ic c-red">🗑</span><b>Korpa</b></header>
-      <p>Pre svake radnje koja menja vaše fajlove (odbacivanje, vraćanje, prelazak na varijantu) Revisio sačuva njihovo
-        trenutno stanje u korpu na 30 dana — ništa se ne gubi.</p></article>
+    <article class="concept"><header><b>Projekat</b></header>
+      <p>Folder na računaru koji sadrži sve fajlove jednog rada: tekst, tabele, slike, literaturu.</p></article>
+    <article class="concept"><header><b>Verzija</b></header>
+      <p>Zapis stanja svih fajlova projekta u određenom trenutku, sa opisom, datumom i imenom osobe koja ga je sačuvala.
+        Verziju čuva korisnik, kada proceni da je deo posla završen.</p></article>
+    <article class="concept"><header><b>Trenutno stanje</b></header>
+      <p>Fajlovi u obliku u kome se trenutno nalaze u folderu. Promene nastale posle poslednje verzije su
+        <b>nesačuvane izmene</b>; one postaju deo istorije tek kada se sačuva nova verzija.</p></article>
+    <article class="concept"><header><b>Oznaka</b></header>
+      <p>Naziv koji se dodeljuje važnoj verziji radi lakšeg pronalaženja.</p>
+      <p class="ex">Primeri: „Poslato mentoru“, „Predato časopisu“, „Posle recenzije“.</p></article>
+    <article class="concept"><header><b>Varijanta</b></header>
+      <p>Zasebna linija rada na istom projektu, sa sopstvenom istorijom verzija. Promene u varijanti ne utiču na glavnu
+        verziju. Prelazak između varijanti obavlja se jednim izborom u meniju.</p>
+      <p class="ex">Primeri: drugi stil citiranja, prerada jednog poglavlja, skraćena verzija za konferenciju.</p></article>
+    <article class="concept"><header><b>Spajanje</b></header>
+      <p>Prenošenje izmena iz jedne varijante (ili od koautora) u drugu. Svaka izmena se pojedinačno pregleda i prihvata
+        ili odbacuje.</p></article>
+    <article class="concept"><header><b>Backup</b></header>
+      <p>Rezervna kopija cele istorije na drugom mestu: USB disku ili folderu koji se sinhronizuje preko servisa Dropbox,
+        OneDrive ili Google Drive. Koristi se i za razmenu verzija sa koautorom.</p></article>
+    <article class="concept"><header><b>Korpa</b></header>
+      <p>Pre svake radnje koja menja fajlove (odbacivanje, vraćanje, prelazak na drugu varijantu) Revisio u korpi čuva
+        njihovo prethodno stanje. Sadržaj korpe se čuva 30 dana.</p></article>
   </div>
 
   <figure class="diagram" aria-label="Primer istorije sa varijantom i spajanjem">
@@ -313,24 +322,25 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       <circle class="n" cx="370" cy="120" r="10"/><circle class="n" cx="500" cy="120" r="10"/>
       <circle class="nv" cx="560" cy="190" r="10"/><circle class="nm" cx="660" cy="120" r="11"/>
       <text class="t" x="120" y="82" text-anchor="middle">Verzija 1</text><text class="s" x="120" y="98" text-anchor="middle">prva radna</text>
-      <rect class="tag" x="186" y="20" width="108" height="22" rx="11"/><text class="tagt" x="240" y="35" text-anchor="middle">🏷 Poslato mentoru</text>
+      <rect class="tag" x="180" y="20" width="120" height="22" rx="11"/><text class="tagt" x="240" y="35" text-anchor="middle">Oznaka: Poslato mentoru</text>
       <text class="t" x="240" y="82" text-anchor="middle">Verzija 2</text><text class="s" x="240" y="98" text-anchor="middle">dodati rezultati</text>
       <text class="t" x="370" y="82" text-anchor="middle">Verzija 3</text><text class="s" x="370" y="98" text-anchor="middle">posle komentara</text>
       <text class="t" x="500" y="82" text-anchor="middle">Verzija 4</text><text class="s" x="500" y="98" text-anchor="middle">rad na glavnoj</text>
       <text class="t" x="560" y="222" text-anchor="middle" style="fill:var(--teal)">nov uvod</text>
-      <text class="t" x="664" y="82" text-anchor="middle" style="fill:var(--peach)">Spojeno</text><text class="s" x="664" y="98" text-anchor="middle">uvod prihvaćen</text>
+      <text class="t" x="664" y="82" text-anchor="middle" style="fill:var(--peach)">Spajanje</text><text class="s" x="664" y="98" text-anchor="middle">uvod prihvaćen</text>
     </svg>
-    <figcaption><svg class="i"><use href="#i-info"/></svg>Varijanta „Prerada uvoda“ odvaja se od verzije 3. Dok u njoj
-      prerađujete uvod, na glavnoj nastavljate ostalo; kad je uvod gotov, spajanjem ga prenosite u glavnu.</figcaption>
+    <figcaption><svg class="i"><use href="#i-info"/></svg>Primer: varijanta „Prerada uvoda“ odvaja se od verzije 3. U njoj se
+      prerađuje uvod, dok se ostatak teksta i dalje uređuje u glavnoj varijanti. Po završetku, novi uvod se spajanjem
+      prenosi u glavnu varijantu.</figcaption>
   </figure>
 </section>
 
-<p class="part">Početak</p>
+<p class="part">Početak rada</p>
 
 <section class="ch" id="instalacija">
-  <div class="ch-head"><span class="ic c-blue">⤓</span><div><h2>Instalacija</h2><p>Par minuta, jednom na svakom računaru.</p></div></div>
+  <div class="ch-head"><span class="num">3</span><div><h2>Instalacija</h2><p>Obavlja se jednom na svakom računaru.</p></div></div>
   <div class="dl">
-    <div class="txt"><b>Poslednja verzija Revisija</b><span>Na stranici koja se otvori, u delu <b>Assets</b>, izaberite fajl za svoj računar.</span></div>
+    <div class="txt"><b>Poslednja verzija aplikacije</b><span>Na stranici koja se otvori, u delu <b>Assets</b>, izaberite fajl za svoj računar.</span></div>
     <a class="btn accent" href="https://github.com/zkucekovic/Revisio-download/releases/latest"><svg class="i"><use href="#i-down"/></svg>Preuzmi Revisio</a>
   </div>
   <div class="tabs" id="osTabs">
@@ -340,361 +350,420 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
     </div>
     <div class="panel" id="p-win" role="tabpanel" aria-labelledby="t-win">
       <ol class="steps">
-        <li><b>Preuzmite instaler</b>Fajl koji se završava sa <b>Windows-Setup.exe</b>.</li>
-        <li><b>Pokrenite ga</b>Dvaput kliknite na preuzeti fajl i pratite korake. Administratorska lozinka nije potrebna.</li>
-        <li><b>Ako Windows upozori</b>Na plavom prozoru <i>„Windows je zaštitio računar“</i> kliknite <b>Više informacija</b>, pa <b>Ipak pokreni</b>.</li>
+        <li><b>Preuzmite instaler</b>Izaberite fajl čiji se naziv završava sa <b>Windows-Setup.exe</b>.</li>
+        <li><b>Pokrenite instaler</b>Dvaput kliknite na preuzeti fajl i pratite uputstva na ekranu. Administratorska lozinka nije potrebna.</li>
+        <li><b>Potvrdite pokretanje</b>Ako se pojavi plavi prozor <i>„Windows je zaštitio računar“</i>, kliknite
+          <b>Više informacija</b>, a zatim <b>Ipak pokreni</b>.</li>
       </ol>
       <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
-        <div><b>Instaler javlja grešku 4551?</b><p>To je Smart App Control — vidi <a href="#smart-app-control">ispod</a>.</p></div></div>
+        <div><b>Instaler prijavljuje grešku 4551</b><p>Uzrok je funkcija Smart App Control. Postupak je opisan u
+          odeljku <a href="#smart-app-control">Windows: greška 4551</a>.</p></div></div>
     </div>
     <div class="panel" id="p-mac" role="tabpanel" aria-labelledby="t-mac" hidden>
       <ol class="steps">
-        <li><b>Proverite koji Mac imate</b>Meni <b></b> › <b>O ovom Mac računaru</b>: za <i>Apple M1–M4</i> preuzmite <b>mac-arm64.dmg</b>, za <i>Intel</i> preuzmite <b>mac-intel.dmg</b>.</li>
-        <li><b>Prevucite u Applications</b>Otvorite preuzeti fajl i prevucite <b>Revisio</b> u folder <b>Applications</b>.</li>
-        <li><b>Prvo pokretanje</b>Mac kaže da ne može da proveri aplikaciju — kliknite <b>Gotovo</b> (ne „Premesti u smeće“).</li>
-        <li><b>Dozvolite otvaranje</b><b>Podešavanja sistema</b> › <b>Privatnost i bezbednost</b> › <b>Ipak otvori</b>, pa potvrdite lozinkom računara.</li>
+        <li><b>Utvrdite vrstu računara</b>U meniju <b></b> izaberite <b>O ovom Mac računaru</b>. Za procesor
+          <i>Apple M1–M4</i> preuzmite fajl <b>mac-arm64.dmg</b>, a za procesor <i>Intel</i> fajl <b>mac-intel.dmg</b>.</li>
+        <li><b>Kopirajte aplikaciju</b>Otvorite preuzeti fajl i prevucite ikonu <b>Revisio</b> u folder <b>Applications</b>.</li>
+        <li><b>Prvo pokretanje</b>Pri prvom pokretanju sistem prijavljuje da ne može da proveri aplikaciju. Kliknite
+          <b>Gotovo</b> (ne birajte „Premesti u smeće“).</li>
+        <li><b>Dozvolite otvaranje</b>Otvorite <b>Podešavanja sistema</b> › <b>Privatnost i bezbednost</b>, kliknite
+          <b>Ipak otvori</b> i potvrdite lozinkom računara.</li>
       </ol>
     </div>
   </div>
   <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
-    <div><b>Zašto upozorenja?</b><p>Windows i Mac upozoravaju na svaku aplikaciju koja nije iz njihove prodavnice. Na Mac-u se
-      to radi samo jednom — nove verzije Revisio posle toga sam preuzima i otvara bez upozorenja.</p></div></div>
+    <div><b>Zašto se pojavljuju upozorenja</b><p>Windows i macOS upozoravaju na aplikacije koje nisu preuzete iz njihovih
+      prodavnica. Na Mac računaru potvrda je potrebna samo pri prvoj instalaciji; nove verzije se posle toga instaliraju
+      bez upozorenja.</p></div></div>
 
   <h3 id="smart-app-control">Windows: greška 4551 (Smart App Control)</h3>
   <div class="prose">
-    <p>Na nekim računarima sa Windows-om 11 instaler se zaustavi porukom da ne može da pokrene fajl u privremenom folderu
-      (<b>greška 4551</b>), ili Windows javi da je <b>Pametna kontrola aplikacija</b> (Smart App Control) blokirala program.
-      Ovde ne postoji dugme „Ipak pokreni“.</p>
-    <p><b>Zašto:</b> Smart App Control pušta samo programe koji su digitalno potpisani ili ih Microsoft već prepoznaje. Revisio je
-      besplatan i (još) nije potpisan, jer potpisivanje košta — pa ga Smart App Control blokira, iako je bezbedan. To nije
-      greška u Revisiju niti u vašem računaru.</p>
+    <p>Na pojedinim računarima sa sistemom Windows 11 instaler se zaustavlja porukom da ne može da pokrene fajl iz
+      privremenog foldera (<b>greška 4551</b>), ili sistem javlja da je <b>Pametna kontrola aplikacija</b> (Smart App Control)
+      blokirala program. U tom slučaju opcija „Ipak pokreni“ ne postoji.</p>
+    <p>Smart App Control dozvoljava pokretanje samo onih programa koji su digitalno potpisani ili koje Microsoft već
+      prepoznaje. Revisio trenutno nije digitalno potpisan, pa ga ova funkcija blokira. Ovo ne znači da je aplikacija
+      neispravna ili da postoji problem sa računarom.</p>
   </div>
   <ol class="steps">
-    <li><b>Otvorite podešavanje</b><b>Windows bezbednost</b> › <b>Kontrola aplikacija i pregledača</b> › <b>Podešavanja pametne kontrole aplikacija</b>.</li>
-    <li><b>Isključite je</b>Izaberite <b>Isključeno</b>.</li>
-    <li><b>Instalirajte Revisio</b>Pokrenite instaler ponovo — sada prolazi.</li>
+    <li><b>Otvorite podešavanje</b><b>Windows bezbednost</b> › <b>Kontrola aplikacija i pregledača</b> ›
+      <b>Podešavanja pametne kontrole aplikacija</b>.</li>
+    <li><b>Isključite funkciju</b>Izaberite opciju <b>Isključeno</b>.</li>
+    <li><b>Ponovite instalaciju</b>Ponovo pokrenite instaler.</li>
   </ol>
   <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
-    <div><b>Šta se time menja</b><p>Ostale zaštite — Windows Defender (antivirus) i SmartScreen — ostaju uključene. Na ažuriranom
-      Windows-u 11 Smart App Control možete kasnije ponovo uključiti, ali dok je uključen, blokiraće i svaku novu verziju
-      Revisija. Ako je računar službeni (pod upravom IT službe), zamolite njih da dozvole Revisio.</p></div></div>
+    <div><b>Posledice ove promene</b><p>Ostale zaštite — antivirusni program Windows Defender i SmartScreen — ostaju
+      uključene. Dok je Smart App Control uključen, blokiraće i svaku novu verziju aplikacije. Na službenom računaru, kojim
+      upravlja IT služba, obratite se toj službi sa zahtevom da dozvoli Revisio.</p></div></div>
 </section>
 
 <section class="ch" id="registracija">
-  <div class="ch-head"><span class="ic c-peach">🔑</span><div><h2>Registracija</h2><p>Besplatna, jednom, pri prvom pokretanju. Ključ važi za vaš računar.</p></div></div>
+  <div class="ch-head"><span class="num">4</span><div><h2>Registracija</h2><p>Besplatna; obavlja se jednom, pri prvom pokretanju aplikacije.</p></div></div>
   <div class="split">
-    <ol class="steps">
-      <li><b>Upišite podatke</b>Ime i prezime (upisuje se u licencu), čime se bavite i svoju e-adresu, pa kliknite
-        <span class="ui main">Pošalji kôd</span>.</li>
-      <li><b>Upišite kôd iz mejla</b>Za nekoliko sekundi stiže mejl sa šestocifrenim kodom (proverite i folder za neželjenu
-        poštu). Upišite ga i kliknite <span class="ui main">🔑 Registruj</span> — aplikacija se odmah aktivira.
-        Ako kasnije ponovo instalirate Revisio na istom računaru, samo se ponovo registrujte — dobijate isti ključ.</li>
-    </ol>
-    <p><b>Bez internet veze?</b> Otvorite <b>Nemate internet vezu ili ste ključ dobili e-poštom?</b> ispod formulara,
-      upišite ime i kliknite <span class="ui">✉ Pošalji e-poštom</span> (ili <span class="ui">Otvori u Gmail-u</span> /
-      <span class="ui">Kopiraj poruku</span>). Ključ stiže odgovorom za nekoliko minuta — nalepite ga u polje
-      <b>Licencni ključ</b> i kliknite <span class="ui main">🔑 Aktiviraj</span>.</p>
+    <div>
+      <ol class="steps">
+        <li><b>Unesite podatke</b>Upišite ime i prezime (navodi se u licenci), izaberite oblast kojom se bavite i unesite
+          svoju e-adresu. Kliknite <span class="ui main">Pošalji kôd</span>.</li>
+        <li><b>Unesite kôd</b>Na navedenu adresu u roku od nekoliko sekundi stiže poruka sa šestocifrenim kodom. Ako poruka
+          nije u prijemnom sandučetu, proverite folder za neželjenu poštu. Upišite kôd i kliknite
+          <span class="ui main">Registruj</span>. Aplikacija se aktivira odmah.</li>
+      </ol>
+      <p class="prose">Licencni ključ važi za računar na kome je izdat. Pri ponovnoj instalaciji na istom računaru
+        dovoljno je ponoviti registraciju; dobija se isti ključ.</p>
+      <h3>Registracija bez internet veze</h3>
+      <ol class="steps">
+        <li><b>Otvorite drugi način registracije</b>Ispod formulara kliknite na
+          <b>Nemate internet vezu ili ste ključ dobili e-poštom?</b></li>
+        <li><b>Pošaljite zahtev</b>Upišite ime i kliknite <span class="ui">Pošalji e-poštom</span>. Ako se program za
+          e-poštu ne otvori, koristite <span class="ui">Otvori u Gmail-u</span> ili <span class="ui">Kopiraj poruku</span>.</li>
+        <li><b>Aktivirajte ključ</b>Ključ stiže odgovorom u roku od nekoliko minuta. Nalepite ga u polje
+          <b>Licencni ključ</b> i kliknite <span class="ui main">Aktiviraj</span>.</li>
+      </ol>
+    </div>
     <figure class="narrow"><div class="shot"><img src="img/12-registracija.webp" alt="Ekran za registraciju" loading="lazy"></div></figure>
   </div>
 </section>
 
 <section class="ch" id="prvi-koraci">
-  <div class="ch-head"><span class="ic c-green">📁</span><div><h2>Prvi koraci</h2><p>Otvorite folder projekta i uključite praćenje verzija.</p></div></div>
+  <div class="ch-head"><span class="num">5</span><div><h2>Prvo pokretanje</h2><p>Izbor foldera projekta i uključivanje praćenja verzija.</p></div></div>
   <ol class="steps">
-    <li><b>Otvorite folder projekta</b>Kliknite <span class="ui main">Otvori folder projekta</span> i izaberite folder u kome je vaš rad.</li>
-    <li><b>Uključite praćenje</b>Prvi put kliknite <span class="ui main">Uključi praćenje verzija</span> — jednom po projektu.</li>
-    <li><b>Upišite svoje ime</b>Ono stoji uz svaku verziju, da se u zajedničkom radu vidi ko je šta menjao.</li>
+    <li><b>Otvorite folder projekta</b>Kliknite <span class="ui main">Otvori folder projekta</span> i izaberite folder
+      u kome se nalazi vaš rad.</li>
+    <li><b>Uključite praćenje verzija</b>Kliknite <span class="ui main">Uključi praćenje verzija</span>. Ovo se radi
+      jednom za svaki projekat.</li>
+    <li><b>Unesite svoje ime</b>Ime se navodi uz svaku sačuvanu verziju, kako bi se u zajedničkom radu znalo ko je
+      uneo koje izmene.</li>
   </ol>
   <div class="split">
     <figure><div class="shot"><img src="img/01-pocetak.webp" alt="Početni ekran" loading="lazy"></div>
-      <figcaption><svg class="i"><use href="#i-img"/></svg>Početni ekran sa nedavnim projektima.</figcaption></figure>
+      <figcaption><svg class="i"><use href="#i-img"/></svg>Početni ekran sa spiskom nedavno otvorenih projekata.</figcaption></figure>
     <figure><div class="shot"><img src="img/02-ukljuci.webp" alt="Uključivanje praćenja verzija" loading="lazy"></div>
-      <figcaption><svg class="i"><use href="#i-img"/></svg>Pri prvom otvaranju foldera. „Ne sada“ vraća na početak.</figcaption></figure>
+      <figcaption><svg class="i"><use href="#i-img"/></svg>Ekran pri prvom otvaranju foldera. Dugme „Ne sada“ vraća na početni ekran.</figcaption></figure>
   </div>
-  <h3>Gde je šta</h3>
+  <h3>Raspored ekrana</h3>
   <figure><div class="shot"><img src="img/10-traka.webp" alt="Gornja traka" loading="lazy"></div></figure>
   <div class="split">
     <ul class="dots">
-      <li><b>Naziv projekta</b> (levo) je meni: prikaži folder, nedavni projekti, otvori drugi folder.</li>
-      <li><span class="ui">⬇ Preuzmi</span> <span class="ui">⬆ Pošalji</span> — razmena sa backup-om (vidi <a href="#backup">Backup</a>).</li>
-      <li><b>Meni aplikacije</b> (vaši inicijali, desno): ime, korpa, backup, svetla/tamna tema, uputstvo i „O aplikaciji“.</li>
-      <li><b>Levo</b> je istorija verzija i izbor varijante; <b>desno</b> je ono što ste izabrali. Levi deo možete suziti
-        ili proširiti: prevucite njegovu desnu ivicu (dvoklik na ivicu vraća prvobitnu širinu).</li>
+      <li><b>Naziv projekta</b> (gore levo) otvara meni sa opcijama: prikaz foldera u sistemu, nedavni projekti i
+        otvaranje drugog foldera.</li>
+      <li>Dugmad <span class="ui">Preuzmi</span> i <span class="ui">Pošalji</span> služe za razmenu sa backup-om
+        (odeljak <a href="#backup">12</a>).</li>
+      <li><b>Meni aplikacije</b> (inicijali, gore desno) sadrži ime korisnika, korpu, podešavanje backup-a, izbor svetle ili
+        tamne teme, ovo uputstvo i podatke o aplikaciji.</li>
+      <li><b>Leva traka</b> prikazuje istoriju verzija i izbor varijante, a <b>desni deo</b> sadržaj izabrane stavke.
+        Širina leve trake menja se prevlačenjem njene desne ivice; dvoklik na ivicu vraća početnu širinu.</li>
     </ul>
     <figure class="narrow"><div class="shot"><img src="img/19-meni.webp" alt="Meni aplikacije" loading="lazy"></div></figure>
   </div>
   <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
-    <div><b>Ne brišite skrivenu fasciklu</b><p>U folderu projekta postoji skrivena fascikla sa istorijom verzija. Ako je
-      obrišete, Revisio će to jasno reći — ali verzije se mogu vratiti samo iz backup-a.</p></div></div>
+    <div><b>Skriveni folder ne treba brisati</b><p>Folder projekta sadrži skriveni folder sa istorijom verzija. Ako se on
+      obriše, Revisio će to prijaviti, ali se verzije mogu povratiti samo iz backup-a.</p></div></div>
 </section>
 
 <p class="part">Svakodnevni rad</p>
 
 <section class="ch" id="cuvanje">
-  <div class="ch-head"><span class="ic c-green">💾</span><div><h2>Čuvanje verzije</h2><p>Kad god biste inače napravili novu kopiju fajla.</p></div></div>
+  <div class="ch-head"><span class="num">6</span><div><h2>Čuvanje verzije</h2><p>Preporučuje se uvek kada biste inače napravili novu kopiju fajla.</p></div></div>
   <ol class="steps">
-    <li><b>Zatvorite dokument</b>u Wordu ili Excelu, da bi se sačuvala poslednja izmena.</li>
-    <li><b>Kliknite „Trenutno stanje“</b>levo gore — vidite koji su fajlovi promenjeni i šta je novo. Revisio se i sam osveži kad se vratite u njega.</li>
-    <li><b>Opišite šta ste uradili</b>npr. <i>„Ispravke posle komentara mentora“</i>. Po želji dodajte <b>oznaku</b> („Poslato mentoru“).</li>
-    <li><b>Sačuvajte</b>Kliknite <span class="ui main">💾 Sačuvaj verziju</span>.</li>
+    <li><b>Zatvorite dokument</b>Zatvorite dokument u programu Word ili Excel, kako bi poslednje izmene bile sačuvane u fajlu.</li>
+    <li><b>Otvorite „Trenutno stanje“</b>Kliknite na <b>Trenutno stanje</b> na vrhu leve trake. Prikazuju se promenjeni
+      fajlovi i izmene u njima. Prikaz se osvežava automatski.</li>
+    <li><b>Opišite izmene</b>U polje <b>Šta je promenjeno?</b> upišite kratak opis, na primer <i>„Ispravke prema
+      komentarima mentora“</i>. Po potrebi u polje <b>Oznaka prekretnice</b> upišite oznaku, na primer „Poslato mentoru“.</li>
+    <li><b>Sačuvajte verziju</b>Kliknite <span class="ui main">Sačuvaj verziju</span>.</li>
   </ol>
   <figure><div class="shot"><img src="img/03-sacuvaj.webp" alt="Čuvanje verzije" loading="lazy"></div>
-    <figcaption><svg class="i"><use href="#i-img"/></svg>Promenjeni fajlovi su podeljeni na Word i Excel (vidi se šta je promenjeno) i ostale (čuvaju se, bez pregleda).</figcaption></figure>
+    <figcaption><svg class="i"><use href="#i-img"/></svg>Promenjeni fajlovi su podeljeni u dve grupe: Word i Excel (sa
+      prikazom izmena) i ostali fajlovi (čuvaju se bez prikaza izmena).</figcaption></figure>
   <ul class="dots">
-    <li><b>Spisak promenjenih fajlova</b> ima po jedan red za svaki fajl: ime fajla, a pored njega sitnije folder u kom je.
-      Gore piše koliko je fajlova izmenjeno, novo ili obrisano.</li>
-    <li><b>Oznaka na početku reda</b> pokazuje šta se desilo sa fajlom: <span class="ui">✎</span> izmenjen,
-      <span class="ui">+</span> nov, <span class="ui">−</span> obrisan, <span class="ui">🔒</span> otvoren u Wordu ili Excelu.</li>
-    <li><b>Kad pređete mišem preko reda</b> pojavljuju se dugmad: prikaži izmene u tom fajlu, otvori ga, odbaci izmene.
-      Klik na naslov grupe („Word i Excel“, „Ostali fajlovi“) sklapa grupu.</li>
+    <li><b>Spisak promenjenih fajlova</b> sadrži po jedan red za svaki fajl: naziv fajla i, sitnijim slovima, folder u
+      kome se nalazi. Na vrhu spiska navodi se broj izmenjenih, novih i obrisanih fajlova.</li>
+    <li><b>Oznaka na početku reda</b> pokazuje stanje fajla: <span class="ui">✎</span> izmenjen,
+      <span class="ui">+</span> nov, <span class="ui">−</span> obrisan, <span class="ui">🔒</span> otvoren u programu
+      Word ili Excel.</li>
+    <li><b>Dugmad uz fajl</b> pojavljuju se kada se pokazivač miša postavi na red: prikaz izmena u fajlu, otvaranje fajla
+      i odbacivanje izmena. Klik na naziv grupe („Word i Excel“, „Ostali fajlovi“) skuplja ili proširuje grupu.</li>
+    <li><b>Leva traka</b> pod stavkom „Trenutno stanje“ prikazuje broj promenjenih fajlova. Broj pojedinačnih izmena
+      prikazan je u pregledu izmena, između dugmadi „Prethodna“ i „Sledeća“.</li>
   </ul>
   <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
-    <div><b>Predomislili ste se?</b><p>Odmah posle čuvanja, u poruci na dnu kliknite <span class="ui">Poništi</span>:
-      verzija se uklanja, izmene ostaju u fajlovima, a opis se vraća u formular.</p></div></div>
+    <div><b>Poništavanje čuvanja</b><p>Neposredno posle čuvanja, u obaveštenju na dnu ekrana kliknite
+      <span class="ui">Poništi</span>. Verzija se uklanja, izmene ostaju u fajlovima, a opis se vraća u formular.</p></div></div>
 </section>
 
 <section class="ch" id="izmene">
-  <div class="ch-head"><span class="ic c-teal">🔍</span><div><h2>Pregled izmena</h2><p>Samo ono što se promenilo — ostatak je sklopljen.</p></div></div>
+  <div class="ch-head"><span class="num">7</span><div><h2>Pregled izmena</h2><p>Prikazuju se samo izmenjeni delovi dokumenta; ostatak je skupljen.</p></div></div>
   <div class="legend">
-    <div><span class="sw del">tekst</span>obrisano</div><div><span class="sw ins">tekst</span>dodato</div>
-    <div><span class="sw chg">pasus</span>izmenjen pasus</div><div><span class="sw chg">ćelija</span>izmenjena ćelija u Excelu</div>
+    <div><span class="sw del">tekst</span>obrisan tekst</div><div><span class="sw ins">tekst</span>dodat tekst</div>
+    <div><span class="sw chg">pasus</span>izmenjen pasus</div><div><span class="sw chg">ćelija</span>izmenjena ćelija (Excel)</div>
   </div>
   <figure><div class="shot"><img src="img/05-word.webp" alt="Izmene u Word dokumentu" loading="lazy"></div>
-    <figcaption><svg class="i"><use href="#i-img"/></svg>Prikazuju se samo promenjeni pasusi i po jedan pre i posle njih. Traka u sredini krije nepromenjen tekst.</figcaption></figure>
+    <figcaption><svg class="i"><use href="#i-img"/></svg>Prikazuju se izmenjeni pasusi i po jedan pasus pre i posle njih.
+      Traka između njih označava skupljen nepromenjen tekst.</figcaption></figure>
   <ul class="dots">
-    <li><b>Klik na traku</b> „⋯ 28 nepromenjenih pasusa ⋯“ otvara taj deo; <span class="ui">▴ Sakrij</span> ga sklapa.
-      <span class="ui">⊕ Prikaži sve</span> i <span class="ui">⊖ Samo izmene</span> rade za ceo dokument.</li>
-    <li><span class="ui">↑ Prethodna</span> i <span class="ui">↓ Sledeća</span> (dole desno, ili tasteri <kbd>p</kbd> i <kbd>n</kbd>)
-      vode na <b>početak</b> izmene i kratko je istaknu; brojač pokazuje i fajl. Na prvoj i poslednjoj izmeni odgovarajuće dugme je isključeno.</li>
-    <li>Strelica <span class="ui">▾</span> pored imena fajla sklapa ceo fajl.</li>
-    <li><b>Klik na ime fajla</b> otvara ga u programu za tu vrstu fajla (Word, Excel, PDF…).</li>
+    <li><b>Prikaz nepromenjenog teksta:</b> klik na traku „⋯ 28 nepromenjenih pasusa ⋯“ prikazuje taj deo, a dugme
+      <span class="ui">Sakrij</span> ga ponovo skuplja. Dugmad <span class="ui">Prikaži sve</span> i
+      <span class="ui">Samo izmene</span> deluju na ceo dokument.</li>
+    <li><b>Kretanje kroz izmene:</b> dugmad <span class="ui">Prethodna</span> i <span class="ui">Sledeća</span> (dole
+      desno), odnosno tasteri <kbd>p</kbd> i <kbd>n</kbd>, vode na početak prethodne ili sledeće izmene i kratko je ističu.
+      Između njih se prikazuje ukupan broj izmena i redni broj tekuće.</li>
+    <li><b>Skupljanje fajla:</b> strelica <span class="ui">▾</span> pored naziva fajla skuplja ceo fajl.</li>
+    <li><b>Otvaranje fajla:</b> klik na naziv fajla otvara ga u odgovarajućem programu (Word, Excel, PDF čitač i sl.).</li>
   </ul>
   <figure><div class="shot"><img src="img/21-sledeca.webp" alt="Kretanje kroz izmene" loading="lazy"></div>
-    <figcaption><svg class="i"><use href="#i-img"/></svg>Tekuća izmena je uokvirena; dole desno je brojač.</figcaption></figure>
-  <h3>Excel</h3>
-  <p class="prose">Izmenjene ćelije imaju istu oznaku kao izmenjeni pasusi; stara vrednost je precrtana, nova zelena. Redovi
-    bez izmena su sklopljeni, a „Sledeća“ ide red po red.</p>
+    <figcaption><svg class="i"><use href="#i-img"/></svg>Tekuća izmena je uokvirena; brojač izmena nalazi se dole desno.</figcaption></figure>
+  <h3>Excel tabele</h3>
+  <p class="prose">Izmenjene ćelije označene su na isti način kao izmenjeni pasusi: stara vrednost je precrtana, a nova
+    prikazana zelenom bojom. Redovi bez izmena su skupljeni, a dugme „Sledeća“ prelazi sa reda na red.</p>
   <figure><div class="shot"><img src="img/07-excel.webp" alt="Izmene u Excel tabeli" loading="lazy"></div></figure>
   <h3>Ostali fajlovi</h3>
   <div class="split">
-    <p>PDF, slike, PowerPoint i drugi fajlovi se <b>čuvaju</b> u verzijama, ali Revisio ne prikazuje šta je u njima promenjeno.
-      Nalaze se u posebnoj kartici na dnu; otvorite ih da pogledate.</p>
+    <p>PDF dokumenti, slike, PowerPoint prezentacije i ostali fajlovi <b>čuvaju se</b> u verzijama, ali Revisio ne
+      prikazuje izmene u njima. Navode se u posebnoj kartici na dnu prikaza i mogu se otvoriti radi pregleda.</p>
     <figure><div class="shot"><img src="img/18-ostali-fajlovi.webp" alt="Ostali fajlovi" loading="lazy"></div></figure>
   </div>
   <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
-    <div><b>Šta se ne vidi u pregledu</b><p>Promene formatiranja, slika, fusnota i komentara u Wordu se ne prikazuju — ali se čuvaju i vraćaju zajedno sa fajlom.</p></div></div>
+    <div><b>Ograničenja prikaza</b><p>Promene formatiranja, slika, fusnota i komentara u Word dokumentima ne prikazuju se
+      u pregledu. One se ipak čuvaju i vraćaju zajedno sa fajlom.</p></div></div>
 </section>
 
 <section class="ch" id="istorija">
-  <div class="ch-head"><span class="ic c-blue">🕘</span><div><h2>Istorija i poređenje</h2><p>Svaka verzija, sa opisom, datumom i autorom.</p></div></div>
-  <p class="prose">Kliknite na verziju u istoriji levo da vidite šta je u njoj promenjeno u odnosu na prethodnu. Verzije sa
-    oznakom imaju ljubičastu tačku i natpis.</p>
+  <div class="ch-head"><span class="num">8</span><div><h2>Istorija i poređenje</h2><p>Spisak svih verzija, sa opisom, datumom i autorom.</p></div></div>
+  <p class="prose">Klik na verziju u levoj traci prikazuje izmene u toj verziji u odnosu na prethodnu. Verzije sa oznakom
+    imaju ljubičastu tačku i naziv oznake.</p>
   <figure><div class="shot"><img src="img/04-verzija.webp" alt="Prikaz jedne verzije" loading="lazy"></div></figure>
   <div class="split">
     <div>
-      <h3 style="margin-top:0">Poređenje bilo koje dve verzije</h3>
-      <p>U meniju <b>Prikaži izmene u odnosu na</b> izaberite drugu verziju — npr. onu sa oznakom „Poslato mentoru“ — i
-        vidite sve što se promenilo od tada. <span class="ui">↺ Vrati na prethodnu verziju</span> vraća uobičajeno poređenje.</p>
-      <h3>Oznaka i kasnije</h3>
-      <p>Kliknite na verziju, pa na <span class="ui">＋ Oznaka</span>.</p>
+      <h3 style="margin-top:0">Poređenje dve verzije</h3>
+      <p>U meniju <b>Prikaži izmene u odnosu na</b> izaberite verziju sa kojom želite poređenje, na primer verziju sa
+        oznakom „Poslato mentoru“. Prikazuju se sve izmene nastale od te verzije. Dugme
+        <span class="ui">Vrati na prethodnu verziju</span> vraća uobičajeni prikaz.</p>
+      <h3>Dodavanje oznake postojećoj verziji</h3>
+      <p>Izaberite verziju u levoj traci i kliknite <span class="ui">＋ Oznaka</span>.</p>
     </div>
     <figure><div class="shot"><img src="img/08-poredjenje.webp" alt="Izbor verzije za poređenje" loading="lazy"></div></figure>
   </div>
 </section>
 
 <section class="ch" id="vracanje">
-  <div class="ch-head"><span class="ic c-red">↺</span><div><h2>Vraćanje i korpa</h2><p>Sve što menja vaše fajlove ide preko korpe i može da se poništi.</p></div></div>
-  <ul class="dots">
-    <li><b>Odbaci izmene</b> — u „Trenutnom stanju“, ikonica <span class="ui">↶</span> pored fajla vraća taj fajl na poslednju
-      sačuvanu verziju; <span class="ui">↶ Odbaci sve izmene</span> to radi za sve fajlove.</li>
-    <li><b>Vrati ovaj fajl</b> — u pregledu stare verzije: fajl postaje kao u toj verziji (kao nesačuvana izmena, pa ga sačuvate kad ste spremni).</li>
-    <li><b>Vrati ceo projekat na ovu verziju</b> — svi fajlovi postaju kao tada. Fajlovi koji nikad nisu sačuvani ostaju netaknuti.</li>
-    <li><b>Kopija iz ove verzije</b> — fajl iz stare verzije se snima <i>pored</i> trenutnog, npr. <i>Disertacija (verzija 2026-11-30).docx</i>.</li>
-    <li><b>Otvori ovu verziju</b> — otvara fajl iz stare verzije samo za čitanje, bez ikakvog rizika.</li>
-  </ul>
+  <div class="ch-head"><span class="num">9</span><div><h2>Vraćanje i korpa</h2><p>Svaka radnja koja menja fajlove može se poništiti.</p></div></div>
+  <table class="tbl">
+    <thead><tr><th>Radnja</th><th>Gde se nalazi</th><th>Rezultat</th></tr></thead>
+    <tbody>
+      <tr><td><b>Odbacivanje izmena</b></td><td>Trenutno stanje, ikona <span class="ui">↶</span> uz fajl ili dugme
+        <span class="ui">Odbaci sve izmene</span></td><td>Fajl (ili svi fajlovi) se vraća na poslednju sačuvanu verziju.</td></tr>
+      <tr><td><b>Vrati ovaj fajl</b></td><td>Pregled ranije verzije</td><td>Fajl dobija sadržaj iz te verzije. Promena se
+        prikazuje kao nesačuvana izmena i čuva se kao nova verzija kada odlučite.</td></tr>
+      <tr><td><b>Vrati ceo projekat na ovu verziju</b></td><td>Pregled ranije verzije</td><td>Svi fajlovi dobijaju sadržaj iz te
+        verzije. Fajlovi koji nikada nisu bili sačuvani ostaju nepromenjeni.</td></tr>
+      <tr><td><b>Kopija iz ove verzije</b></td><td>Pregled ranije verzije</td><td>Fajl iz te verzije čuva se pored trenutnog,
+        na primer <i>Disertacija (verzija 2026-11-30).docx</i>.</td></tr>
+      <tr><td><b>Otvori ovu verziju</b></td><td>Pregled ranije verzije</td><td>Fajl iz te verzije otvara se samo za čitanje;
+        trenutni fajlovi se ne menjaju.</td></tr>
+    </tbody>
+  </table>
   <div class="split">
     <figure><div class="shot"><img src="img/17-odbaci.webp" alt="Potvrda odbacivanja izmena" loading="lazy"></div>
-      <figcaption><svg class="i"><use href="#i-img"/></svg>Svaka takva radnja traži potvrdu.</figcaption></figure>
+      <figcaption><svg class="i"><use href="#i-img"/></svg>Svaka od ovih radnji zahteva potvrdu.</figcaption></figure>
     <figure><div class="shot"><img src="img/16-korpa.webp" alt="Korpa" loading="lazy"></div>
-      <figcaption><svg class="i"><use href="#i-img"/></svg>Korpa (meni aplikacije › Korpa): prethodna stanja, 30 dana.</figcaption></figure>
+      <figcaption><svg class="i"><use href="#i-img"/></svg>Korpa (meni aplikacije › Korpa) sadrži prethodna stanja fajlova iz poslednjih 30 dana.</figcaption></figure>
   </div>
   <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
-    <div><b>Dva načina da se predomislite</b><p>Odmah posle radnje — dugme <span class="ui">Poništi</span> u poruci na dnu.
-      Kasnije — <b>Korpa</b> › <span class="ui">Vrati</span>.</p></div></div>
+    <div><b>Poništavanje radnje</b><p>Neposredno posle radnje: dugme <span class="ui">Poništi</span> u obaveštenju na dnu
+      ekrana. Kasnije: meni aplikacije › <b>Korpa</b> › <span class="ui">Vrati</span>.</p></div></div>
 </section>
 
 <p class="part">Varijante i saradnja</p>
 
 <section class="ch" id="varijante">
-  <div class="ch-head"><span class="ic c-teal">🔀</span><div><h2>Varijante</h2><p>Isprobajte nešto bez rizika — glavna verzija ostaje netaknuta.</p></div></div>
+  <div class="ch-head"><span class="num">10</span><div><h2>Varijante</h2><p>Rad na izmenama bez uticaja na glavnu verziju.</p></div></div>
   <div class="prose">
-    <p><b>Varijanta</b> je paralelna verzija istog rada. Svaka varijanta ima svoju istoriju verzija, a fajlovi u folderu
-      uvek su kao u varijanti u kojoj se trenutno nalazite. Kada je koristiti:</p>
+    <p><b>Varijanta</b> je zasebna linija rada na istom projektu. Svaka varijanta ima sopstvenu istoriju verzija, a fajlovi
+      u folderu uvek odgovaraju varijanti koja je trenutno izabrana. Varijanta se preporučuje u sledećim slučajevima:</p>
     <ul class="dots">
-      <li><b>Drugačiji način citiranja</b> — časopis traži APA umesto Čikaga: napravite varijantu „APA citiranje“ i prepravite reference u njoj.</li>
-      <li><b>Fokus na jedan segment</b> — želite da potpuno preradite uvod ili jedno poglavlje, a da ostatak ostane stabilan:
-        varijanta „Prerada uvoda“, pa kasnije spajanje samo onog što valja.</li>
-      <li><b>Druga namena</b> — skraćena verzija rada za konferenciju, ili verzija za drugi časopis, dok glavna ide dalje.</li>
-      <li><b>Hrabar eksperiment</b> — drugačija struktura teksta ili tabela; ako ne uspe, samo se vratite na glavnu.</li>
+      <li><b>Drugi stil citiranja</b> — časopis zahteva APA stil umesto čikaškog. Reference se prepravljaju u varijanti
+        „APA citiranje“, dok glavna verzija ostaje nepromenjena.</li>
+      <li><b>Prerada jednog dela</b> — temeljna prerada uvoda ili jednog poglavlja, dok ostatak teksta ostaje stabilan.
+        Po završetku se spajanjem prenosi samo ono što je potrebno.</li>
+      <li><b>Druga namena</b> — skraćena verzija rada za konferenciju ili verzija za drugi časopis.</li>
+      <li><b>Probne izmene</b> — drugačija struktura teksta ili tabela. Ako rezultat nije zadovoljavajući, dovoljno je
+        vratiti se na glavnu varijantu.</li>
     </ul>
   </div>
   <div class="split">
     <ol class="steps">
-      <li><b>Otvorite izbor varijante</b>Na vrhu istorije, polje <b>Varijanta</b>.</li>
-      <li><b>Nova varijanta…</b>Upišite naziv (npr. „APA citiranje“). Počinje od trenutnog stanja; nesačuvane izmene prelaze u nju.
-        Varijanta može da počne i od bilo koje stare verzije — u pregledu verzije: <span class="ui">Nova varijanta odavde</span>.</li>
-      <li><b>Radite kao i obično</b>Čuvajte verzije — one pripadaju samo toj varijanti.</li>
-      <li><b>Prelazak</b>Izaberite drugu varijantu u istom meniju; fajlovi u folderu postaju kao u njoj. Ako imate nesačuvane
-        izmene, Revisio pita šta s njima (najbolje ih je prvo sačuvati).</li>
+      <li><b>Otvorite izbor varijante</b>Polje <b>Varijanta</b> nalazi se na vrhu leve trake.</li>
+      <li><b>Napravite novu varijantu</b>Izaberite <b>Nova varijanta…</b> i upišite naziv (na primer „APA citiranje“).
+        Nova varijanta počinje od trenutnog stanja i preuzima nesačuvane izmene. Varijanta može da počne i od ranije
+        verzije: u pregledu te verzije kliknite <span class="ui">Nova varijanta odavde</span>.</li>
+      <li><b>Radite uobičajeno</b>Verzije sačuvane u varijanti pripadaju samo toj varijanti.</li>
+      <li><b>Pređite na drugu varijantu</b>Izaberite je u istom meniju; fajlovi u folderu dobijaju njen sadržaj. Ako
+        postoje nesačuvane izmene, Revisio traži odluku o njima. Preporučuje se da ih prethodno sačuvate kao verziju.</li>
     </ol>
     <figure class="narrow"><div class="shot"><img src="img/13-varijante.webp" alt="Meni varijanti" loading="lazy"></div></figure>
   </div>
   <figure class="narrow"><div class="shot"><img src="img/14-nova-varijanta.webp" alt="Nova varijanta" loading="lazy"></div></figure>
-  <p class="prose">U istom meniju varijanta se preimenuje ili briše (uz potvrdu i dugme „Poništi“). Glavna varijanta se ne može obrisati.</p>
+  <p class="prose">U istom meniju varijanta se može preimenovati ili obrisati. Brisanje zahteva potvrdu i može se poništiti.
+    Glavna varijanta ne može se obrisati.</p>
 </section>
 
 <section class="ch" id="spajanje">
-  <div class="ch-head"><span class="ic c-peach">🔗</span><div><h2>Spajanje</h2><p>Prenesite dobre izmene — i samo njih.</p></div></div>
+  <div class="ch-head"><span class="num">11</span><div><h2>Spajanje</h2><p>Prenošenje odabranih izmena iz jedne varijante u drugu.</p></div></div>
   <ol class="steps">
-    <li><b>Budite u varijanti u koju spajate</b>(najčešće „Glavna“), bez nesačuvanih izmena.</li>
-    <li><b>Spoji varijantu…</b>Meni varijanti › <b>Spoji varijantu u „Glavna“</b> › izaberite varijantu.</li>
-    <li><b>Pregledajte izmene</b>Svaka izmena iz druge varijante je jedan od dva slučaja (vidi ispod).</li>
-    <li><b>Završite</b>Kliknite <span class="ui main">Završi spajanje</span>. Nastaje verzija „Spojeno: …“; i ovo se može poništiti.</li>
+    <li><b>Izaberite ciljnu varijantu</b>Pređite na varijantu u koju se izmene prenose (najčešće „Glavna“). U njoj ne sme
+      biti nesačuvanih izmena.</li>
+    <li><b>Pokrenite spajanje</b>U meniju varijanti izaberite <b>Spoji varijantu u „Glavna“</b>, a zatim varijantu iz koje
+      se izmene preuzimaju.</li>
+    <li><b>Pregledajte izmene</b>Svaka izmena pripada jednoj od dve vrste, opisane u nastavku.</li>
+    <li><b>Završite spajanje</b>Kliknite <span class="ui main">Završi spajanje</span>. Nastaje nova verzija pod nazivom
+      „Spojeno: …“. I ova radnja se može poništiti.</li>
   </ol>
   <figure><div class="shot"><img src="img/15-spajanje.webp" alt="Pregled spajanja" loading="lazy"></div></figure>
   <div class="concepts">
-    <article class="concept"><header><span class="ic c-green">✓</span><b>Predlog</b></header>
-      <p>Mesto koje je menjala samo druga varijanta. <span class="ui">Prihvati</span> (podrazumevano) ili <span class="ui">Odbaci</span>.
-        „Prihvati sve predloge“ i „Odbaci sve predloge“ rade za sve odjednom.</p></article>
-    <article class="concept"><header><span class="ic c-peach">!</span><b>Sukob</b></header>
-      <p>Isto mesto menjano u obe varijante. Vidite obe verzije jednu pored druge i birate <span class="ui">Moja</span>,
-        <span class="ui">Njihova</span> ili <span class="ui">Obe</span>. Spajanje se ne može završiti dok ne izaberete.</p></article>
+    <article class="concept"><header><b>Predlog</b></header>
+      <p>Mesto koje je izmenjeno samo u drugoj varijanti. Izmena se prihvata dugmetom <span class="ui">Prihvati</span>
+        (podrazumevano) ili odbacuje dugmetom <span class="ui">Odbaci</span>. Dugmad „Prihvati sve predloge“ i „Odbaci sve
+        predloge“ deluju na sve predloge odjednom.</p></article>
+    <article class="concept"><header><b>Sukob</b></header>
+      <p>Mesto koje je izmenjeno u obe varijante. Obe verzije prikazuju se jedna pored druge, a bira se
+        <span class="ui">Moja</span>, <span class="ui">Njihova</span> ili <span class="ui">Obe</span>. Spajanje se ne može
+        završiti dok se ne razreše svi sukobi.</p></article>
   </div>
   <ul class="dots">
-    <li><b>Word</b> se spaja po pasusima — svaki pasus zadržava svoje formatiranje.</li>
-    <li><b>Excel</b> se spaja po redovima ćelija.</li>
-    <li><b>Ceo fajl</b> se bira kad delimično spajanje ne bi bilo bezbedno: ostali fajlovi, Word sa slikama, fusnotama ili
-      komentarima u izmenjenim delovima, Excel sa grafikonima. Kod sukoba „Obe“ zadržava vaš, a njihov snima kao kopiju pored.</li>
+    <li><b>Word dokumenti</b> spajaju se po pasusima; svaki pasus zadržava svoje formatiranje.</li>
+    <li><b>Excel tabele</b> spajaju se po redovima.</li>
+    <li><b>Izbor celog fajla</b> nudi se kada delimično spajanje ne bi bilo pouzdano: kod ostalih vrsta fajlova, kod Word
+      dokumenata sa slikama, fusnotama ili komentarima u izmenjenim delovima i kod Excel tabela sa grafikonima. Ako se
+      kod takvog sukoba izabere „Obe“, zadržava se vaš fajl, a drugi se čuva kao kopija pored njega.</li>
   </ul>
 </section>
 
 <section class="ch" id="backup">
-  <div class="ch-head"><span class="ic c-blue">💽</span><div><h2>Backup i rad sa koautorom</h2><p>Istorija na još jednom mestu — za sigurnost i zajednički rad.</p></div></div>
+  <div class="ch-head"><span class="num">12</span><div><h2>Backup i rad sa koautorima</h2><p>Rezervna kopija istorije i razmena verzija.</p></div></div>
   <div class="split">
     <ol class="steps">
-      <li><b>Podesite backup</b>Gore desno <span class="ui">Podesi backup</span> (ili meni aplikacije › Backup…).</li>
-      <li><b>Izaberite mesto</b>Folder na USB disku, ili folder koji se sinhronizuje preko Dropbox-a, OneDrive-a ili Google Drive-a. Ne sme biti unutar foldera projekta.</li>
-      <li><b>Pošalji</b>Posle čuvanja verzije kliknite <span class="ui">⬆ Pošalji</span> — šalju se i varijante.</li>
+      <li><b>Otvorite podešavanje</b>Kliknite <span class="ui">Podesi backup</span> (gore desno) ili izaberite meni
+        aplikacije › Backup.</li>
+      <li><b>Izaberite lokaciju</b>Izaberite folder na USB disku ili folder koji se sinhronizuje preko servisa Dropbox,
+        OneDrive ili Google Drive. Folder ne sme da se nalazi unutar foldera projekta.</li>
+      <li><b>Pošaljite verzije</b>Posle čuvanja verzije kliknite <span class="ui">Pošalji</span>. Šalju se i sve varijante.</li>
     </ol>
     <figure class="narrow"><div class="shot"><img src="img/09-backup.webp" alt="Podešavanje backup-a" loading="lazy"></div></figure>
   </div>
   <h3>Rad sa koautorom</h3>
   <ol class="steps">
-    <li><b>Isti deljeni folder</b>Koautor instalira Revisio, otvori svoj primerak projekta i izabere <b>isti deljeni folder</b> za backup.</li>
-    <li><b>Pre rada: Preuzmi</b><span class="ui">⬇ Preuzmi</span> donosi koautorove verzije. Ako ima nečeg novog, otvara se
-      <b>pregled izmena</b>, isti kao kod spajanja varijanti: predloge prihvatate ili odbacujete, sukobe rešavate.</li>
-    <li><b>Posle rada: Pošalji</b>Sačuvajte verziju i kliknite <span class="ui">⬆ Pošalji</span>.</li>
+    <li><b>Zajednički folder</b>Koautor instalira Revisio, otvori svoj primerak projekta i za backup izabere <b>isti
+      zajednički folder</b>.</li>
+    <li><b>Pre početka rada: Preuzmi</b>Dugme <span class="ui">Preuzmi</span> preuzima koautorove verzije. Ako postoje nove
+      izmene, otvara se pregled isti kao kod spajanja varijanti: predlozi se prihvataju ili odbacuju, a sukobi razrešavaju.</li>
+    <li><b>Po završetku rada: Pošalji</b>Sačuvajte verziju i kliknite <span class="ui">Pošalji</span>.</li>
   </ol>
   <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
-    <div><b>Nove varijante od koautora</b><p>„Preuzmi“ donosi i varijante koje je koautor napravio; pojavljuju se u meniju varijanti, a vaši fajlovi se ne menjaju dok na njih ne pređete.</p></div></div>
+    <div><b>Varijante koautora</b><p>Dugme „Preuzmi“ preuzima i varijante koje je koautor napravio. One se pojavljuju u meniju
+      varijanti, a vaši fajlovi se ne menjaju dok ne pređete na neku od njih.</p></div></div>
 </section>
 
-<p class="part">Pomoć</p>
-
-<section class="ch" id="scenariji">
-  <div class="ch-head"><span class="ic c-peach">🧭</span><div><h2>Scenariji</h2><p>Česte situacije, korak po korak.</p></div></div>
-
-  <article class="scenario"><h3><span class="ic c-pink">🏷</span>Šaljem rad mentoru</h3>
-    <p class="when">Želite da kasnije tačno vidite šta ste promenili posle njegovih komentara.</p>
-    <ol><li>Zatvorite dokument i sačuvajte verziju sa oznakom <b>„Poslato mentoru“</b>.</li>
-      <li>Pošaljite fajl mentoru kao i obično i nastavite rad.</li>
-      <li>Kad dobijete komentare i unesete ispravke, sačuvajte novu verziju.</li>
-      <li>Kliknite na nju i u „Prikaži izmene u odnosu na“ izaberite verziju „Poslato mentoru“ — vidite sve ispravke odjednom.</li></ol></article>
-
-  <article class="scenario"><h3><span class="ic c-teal">🔀</span>Časopis traži drugi način citiranja</h3>
-    <p class="when">Ne želite da kvarite glavnu verziju dok ne budete sigurni.</p>
-    <ol><li>Sačuvajte verziju, pa napravite varijantu <b>„APA citiranje“</b>.</li>
-      <li>Prepravite reference i čuvajte verzije u toj varijanti.</li>
-      <li>U svakom trenutku se vratite na „Glavna“ — fajl je opet sa starim citatima.</li>
-      <li>Kad odlučite: spojite varijantu u glavnu (Prihvati sve), ili je samo ostavite za taj časopis.</li></ol></article>
-
-  <article class="scenario"><h3><span class="ic c-mauve">✏️</span>Želim da preradim samo uvod</h3>
-    <p class="when">Fokus na jedan segment, a ostatak teksta i dalje doterujete.</p>
-    <ol><li>Napravite varijantu <b>„Prerada uvoda“</b> i u njoj prerađujte uvod.</li>
-      <li>Za ostatak teksta pređite na „Glavna“ i radite tamo — svaka varijanta pamti svoje.</li>
-      <li>Kad je uvod gotov: na „Glavna“ › Spoji varijantu › „Prerada uvoda“.</li>
-      <li>Prihvatite predloge iz uvoda, odbacite slučajne izmene drugde, a gde ste menjali isto mesto izaberite koju verziju zadržavate.</li></ol></article>
-
-  <article class="scenario"><h3><span class="ic c-red">↺</span>Obrisao sam pasus koji mi sada treba</h3>
-    <p class="when">Tekst postoji u nekoj ranijoj verziji.</p>
-    <ol><li>U istoriji kliknite na verziju u kojoj je pasus još postojao.</li>
-      <li>Kliknite <b>Otvori ovu verziju</b> — fajl se otvara samo za čitanje — i prekopirajte pasus u svoj dokument.</li>
-      <li>Ili, ako želite ceo fajl kakav je tada bio: <b>Vrati ovaj fajl</b> (trenutni ide u korpu).</li></ol></article>
-
-  <article class="scenario"><h3><span class="ic c-blue">👥</span>Pišem rad sa koautorom</h3>
-    <p class="when">Oboje menjate isti dokument, svako na svom računaru.</p>
-    <ol><li>Oboje podesite backup na <b>isti deljeni folder</b> (npr. u Dropbox-u).</li>
-      <li>Pre rada: <b>Preuzmi</b> i pregledajte koautorove izmene.</li>
-      <li>Posle rada: <b>Sačuvaj verziju</b>, pa <b>Pošalji</b>.</li>
-      <li>Ako ste menjali isti pasus, u pregledu birate čiju verziju zadržavate (ili obe).</li></ol></article>
-
-  <article class="scenario"><h3><span class="ic c-green">💻</span>Prelazim na novi računar</h3>
-    <p class="when">Želite da ponesete i sve verzije, ne samo fajlove.</p>
-    <ol><li>Na starom računaru: <b>Pošalji</b> u backup (npr. na USB disk).</li>
-      <li>Na novom: instalirajte Revisio i zatražite novi ključ (ključ važi za jedan računar).</li>
-      <li>Napravite prazan folder za projekat, uključite praćenje, podesite isti backup i kliknite <b>Preuzmi</b>.</li></ol></article>
-</section>
+<p class="part">Dodatno</p>
 
 <section class="ch" id="nova-verzija">
-  <div class="ch-head"><span class="ic c-teal">✨</span><div><h2>Nova verzija aplikacije</h2><p>Revisio sam javlja kad je spremna.</p></div></div>
+  <div class="ch-head"><span class="num">13</span><div><h2>Ažuriranje aplikacije</h2><p>Revisio obaveštava o dostupnosti nove verzije.</p></div></div>
   <figure><div class="shot"><img src="img/11-nova-verzija.webp" alt="Obaveštenje o novoj verziji" loading="lazy"></div></figure>
-  <p class="prose"><b>Mac:</b> kliknite <span class="ui main">⤓ Ažuriraj</span>. Revisio sam preuzima novu verziju, zatvori se i
-    ponovo otvori — za minut je gotovo, bez instaliranja i bez upozorenja.</p>
-  <p class="prose"><b>Windows:</b> kliknite <span class="ui main">⤓ Preuzmi</span> i instalirajte novu verziju preko postojeće.</p>
-  <p class="prose">Licenca, podešavanja i sve verzije dokumenata ostaju sačuvani. Koju verziju imate, piše u meniju aplikacije ›
-    „O aplikaciji“.</p>
+  <ul class="dots">
+    <li><b>Mac:</b> kliknite <span class="ui main">Ažuriraj</span>. Revisio preuzima novu verziju, zatvara se i ponovo
+      otvara. Postupak traje oko jednog minuta i ne zahteva instalaciju.</li>
+    <li><b>Windows:</b> kliknite <span class="ui main">Preuzmi</span> i instalirajte novu verziju preko postojeće.</li>
+  </ul>
+  <p class="prose">Licenca, podešavanja i sve verzije dokumenata ostaju sačuvani. Broj instalirane verzije naveden je u
+    meniju aplikacije › „O aplikaciji“.</p>
   <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
-    <div><b>Mac: „Revisio.app Not Opened“ posle ažuriranja?</b><p>To se desi kad se nova verzija preuzme preko pregledača
-      (verzije 0.6.1 i starije nemaju dugme „Ažuriraj“). Kliknite <b>Gotovo</b>, pa <b>Podešavanja sistema</b> ›
-      <b>Privatnost i bezbednost</b> › <b>Ipak otvori</b> i potvrdite lozinkom. Od sledeće verzije ažurirajte dugmetom
-      <span class="ui">Ažuriraj</span> u aplikaciji i ovo se više neće pojavljivati.</p></div></div>
+    <div><b>Mac: poruka „Revisio.app Not Opened“ posle ažuriranja</b><p>Poruka se pojavljuje kada je nova verzija preuzeta
+      preko internet pregledača (verzije 0.6.1 i starije nemaju dugme „Ažuriraj“). Kliknite <b>Gotovo</b>, zatim otvorite
+      <b>Podešavanja sistema</b> › <b>Privatnost i bezbednost</b>, kliknite <b>Ipak otvori</b> i potvrdite lozinkom. Kasnija
+      ažuriranja obavljajte dugmetom <span class="ui">Ažuriraj</span> u aplikaciji.</p></div></div>
+</section>
+
+<section class="ch" id="scenariji">
+  <div class="ch-head"><span class="num">14</span><div><h2>Primeri primene</h2><p>Postupci za najčešće situacije.</p></div></div>
+
+  <article class="scenario"><h3>Slanje rada mentoru</h3>
+    <p class="when">Cilj: kasnije videti sve izmene unete posle mentorovih komentara.</p>
+    <ol><li>Zatvorite dokument i sačuvajte verziju sa oznakom <b>„Poslato mentoru“</b>.</li>
+      <li>Pošaljite fajl mentoru na uobičajen način i nastavite rad.</li>
+      <li>Kada unesete ispravke prema komentarima, sačuvajte novu verziju.</li>
+      <li>Izaberite novu verziju i u meniju „Prikaži izmene u odnosu na“ izaberite verziju „Poslato mentoru“. Prikazuju
+        se sve ispravke odjednom.</li></ol></article>
+
+  <article class="scenario"><h3>Promena stila citiranja</h3>
+    <p class="when">Cilj: prilagoditi rad zahtevima časopisa bez menjanja glavne verzije.</p>
+    <ol><li>Sačuvajte verziju, a zatim napravite varijantu <b>„APA citiranje“</b>.</li>
+      <li>Prepravite reference i čuvajte verzije u toj varijanti.</li>
+      <li>Prelaskom na varijantu „Glavna“ fajl se vraća na prethodni stil citiranja.</li>
+      <li>Kada donesete odluku, spojite varijantu u glavnu (opcija „Prihvati sve predloge“) ili je zadržite samo za taj časopis.</li></ol></article>
+
+  <article class="scenario"><h3>Prerada jednog dela teksta</h3>
+    <p class="when">Cilj: preraditi uvod, a istovremeno nastaviti rad na ostatku teksta.</p>
+    <ol><li>Napravite varijantu <b>„Prerada uvoda“</b> i u njoj prerađujte uvod.</li>
+      <li>Za rad na ostatku teksta pređite na varijantu „Glavna“. Svaka varijanta čuva sopstvene izmene.</li>
+      <li>Kada je uvod završen, u varijanti „Glavna“ izaberite <b>Spoji varijantu</b> › „Prerada uvoda“.</li>
+      <li>Prihvatite predloge koji se odnose na uvod, odbacite nenamerne izmene na drugim mestima i razrešite sukobe.</li></ol></article>
+
+  <article class="scenario"><h3>Vraćanje obrisanog teksta</h3>
+    <p class="when">Cilj: povratiti pasus koji postoji u nekoj od ranijih verzija.</p>
+    <ol><li>U levoj traci izaberite verziju u kojoj pasus postoji.</li>
+      <li>Kliknite <b>Otvori ovu verziju</b>. Fajl se otvara samo za čitanje; kopirajte pasus u svoj dokument.</li>
+      <li>Ako vam je potreban ceo fajl u tadašnjem obliku, kliknite <b>Vrati ovaj fajl</b>. Trenutni fajl se čuva u korpi.</li></ol></article>
+
+  <article class="scenario"><h3>Zajednički rad sa koautorom</h3>
+    <p class="when">Cilj: dve osobe uređuju isti dokument, svaka na svom računaru.</p>
+    <ol><li>Oba korisnika podešavaju backup na <b>isti zajednički folder</b> (na primer u servisu Dropbox).</li>
+      <li>Pre početka rada: <b>Preuzmi</b> i pregled koautorovih izmena.</li>
+      <li>Po završetku rada: <b>Sačuvaj verziju</b>, zatim <b>Pošalji</b>.</li>
+      <li>Ako je isti pasus menjan na oba mesta, u pregledu se bira koja verzija se zadržava (ili obe).</li></ol></article>
+
+  <article class="scenario"><h3>Prelazak na novi računar</h3>
+    <p class="when">Cilj: preneti i sve verzije, a ne samo fajlove.</p>
+    <ol><li>Na starom računaru kliknite <b>Pošalji</b> da biste ažurirali backup (na primer na USB disku).</li>
+      <li>Na novom računaru instalirajte Revisio i registrujte se. Ključ važi za jedan računar, pa se na novom izdaje novi.</li>
+      <li>Napravite prazan folder za projekat, uključite praćenje verzija, podesite isti backup i kliknite <b>Preuzmi</b>.</li></ol></article>
 </section>
 
 <section class="ch" id="pitanja">
-  <div class="ch-head"><span class="ic c-pink">?</span><div><h2>Česta pitanja</h2><p>Kliknite na pitanje.</p></div></div>
+  <div class="ch-head"><span class="num">15</span><div><h2>Česta pitanja</h2><p>Kliknite na pitanje da biste videli odgovor.</p></div></div>
   <div class="faq">
-    <details><summary><span class="q c-green">€</span>Da li Revisio nešto košta?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Ne. Revisio je besplatan; registracija je takođe besplatna i služi samo da se aplikacija aktivira na vašem
-        računaru. Sve mogućnosti su dostupne svima, bez ograničenja i bez probnog perioda.</p></div></details>
-    <details><summary><span class="q c-pink">♥</span>Kako mogu da podržim razvoj?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Ako vam Revisio olakšava rad, njegov dalji razvoj i održavanje možete podržati dobrovoljnim prilogom,
-        u iznosu koji vam odgovara. Kada je doniranje uključeno, u meniju aplikacije gore desno pojavljuje se stavka
-        <b>„Podrži razvoj“</b>. Prilog nije obavezan i ne utiče na to šta aplikacija može. Hvala!</p></div></details>
-    <details><summary><span class="q c-red">!</span>Windows ne da da instaliram Revisio (greška 4551).<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>To je Smart App Control, koji blokira programe bez digitalnog potpisa. Rešenje je opisano u delu
-        <a href="#smart-app-control">Windows: greška 4551</a>: Windows bezbednost › Kontrola aplikacija i pregledača ›
-        Pametna kontrola aplikacija › Isključeno, pa ponovo pokrenite instaler.</p></div></details>
-    <details><summary><span class="q c-peach">?</span>Revisio kaže da je fajl „otvoren u drugom programu“.<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Zatvorite dokument u Wordu ili Excelu, pa pokušajte ponovo. Dok je fajl otvoren, Revisio ne menja ništa — ni deo fajlova.</p></div></details>
-    <details><summary><span class="q c-blue">?</span>Šta je razlika između verzije i varijante?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p><b>Verzija</b> je jedan snimak stanja — tačka u istoriji. <b>Varijanta</b> je cela paralelna linija
-        verzija. U jednoj varijanti imate mnogo verzija; varijanti obično ima malo (glavna i po neka za eksperiment).</p></div></details>
-    <details><summary><span class="q c-green">?</span>Gde se čuvaju moje verzije? Idu li na internet?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Na vašem računaru, u skrivenoj fascikli unutar foldera projekta. Na internet ne ide ništa, osim ako sami
-        izaberete backup u folderu koji sinhronizuje Dropbox, OneDrive ili Google Drive.</p></div></details>
-    <details><summary><span class="q c-mauve">?</span>Šta ako premestim, preimenujem ili obrišem folder projekta?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Premeštanje i preimenovanje su bezbedni — istorija putuje sa folderom; samo ga ponovo otvorite. Ako folder
-        nestane dok je Revisio otvoren, aplikacija to jasno kaže i vraća na početni ekran.</p></div></details>
-    <details><summary><span class="q c-teal">?</span>Šta ako obrišem Revisio?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Dokumenti i sve verzije ostaju u folderu projekta. Posle ponovne instalacije otvorite isti folder — sve je tu.</p></div></details>
-    <details><summary><span class="q c-blue">?</span>Mogu li da pratim i druge fajlove?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Da — čuvaju se verzije svih fajlova u folderu (PDF, slike, PowerPoint…). Pregled izmena postoji za Word i Excel.</p></div></details>
-    <details><summary><span class="q c-mauve">?</span>Na stranici za preuzimanje piše i „Source code“ — šta je to?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>To GitHub automatski dodaje uz svako izdanje. Ta arhiva sadrži samo stranicu za preuzimanje i ovo uputstvo,
-        ne i aplikaciju — za instalaciju vam treba samo fajl za vaš računar (<b>Windows-Setup.exe</b> ili <b>.dmg</b>).</p></div></details>
-    <details><summary><span class="q c-peach">?</span>Nešto ne radi. Kome da se javim?<svg class="i chev"><use href="#i-chev"/></svg></summary>
-      <div class="a"><p>Pošaljite opis autoru (adresa je u meniju aplikacije › „O aplikaciji“) i, ako možete, priložite fajl <code>greske.log</code>:</p>
-        <ul class="dots"><li><b>Windows:</b> u adresnu traku Explorera upišite <code>%APPDATA%\Revisio</code></li>
+    <details><summary>Da li se korišćenje aplikacije plaća?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Ne. Aplikacija i registracija su besplatne. Registracija služi isključivo za aktivaciju aplikacije
+        na računaru. Sve mogućnosti su dostupne bez ograničenja i bez probnog perioda.</p></div></details>
+    <details><summary>Windows ne dozvoljava instalaciju (greška 4551).<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Uzrok je funkcija Smart App Control, koja blokira programe bez digitalnog potpisa. Postupak je opisan u
+        odeljku <a href="#smart-app-control">Windows: greška 4551</a>.</p></div></details>
+    <details><summary>Revisio prijavljuje da je fajl „otvoren u drugom programu“.<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Zatvorite dokument u programu Word ili Excel i ponovite radnju. Dok je fajl otvoren, Revisio ne menja
+        nijedan fajl.</p></div></details>
+    <details><summary>Koja je razlika između verzije i varijante?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p><b>Verzija</b> je jedan zapis stanja, odnosno jedna tačka u istoriji. <b>Varijanta</b> je zasebna
+        linija verzija. Jedna varijanta obično sadrži mnogo verzija, dok varijanti ima malo — glavna i, po potrebi, nekoliko
+        dodatnih.</p></div></details>
+    <details><summary>Gde se čuvaju verzije i da li se šalju na internet?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Verzije se čuvaju na vašem računaru, u skrivenom folderu unutar foldera projekta. Ništa se ne šalje na
+        internet, osim ako za backup izaberete folder koji sinhronizuje Dropbox, OneDrive ili Google Drive.</p></div></details>
+    <details><summary>Šta se dešava ako se folder projekta premesti, preimenuje ili obriše?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Premeštanje i preimenovanje su bezbedni, jer se istorija nalazi u samom folderu; dovoljno je ponovo
+        otvoriti folder na novoj lokaciji. Ako folder nestane dok je Revisio otvoren, aplikacija to prijavljuje i vraća se
+        na početni ekran.</p></div></details>
+    <details><summary>Šta se dešava ako se Revisio deinstalira?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Dokumenti i sve verzije ostaju u folderu projekta. Posle ponovne instalacije dovoljno je otvoriti isti
+        folder.</p></div></details>
+    <details><summary>Da li se mogu pratiti i druge vrste fajlova?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Da. Čuvaju se verzije svih fajlova u folderu (PDF, slike, PowerPoint i dr.). Prikaz izmena postoji za
+        Word i Excel fajlove.</p></div></details>
+    <details><summary>Šta je „Source code“ na stranici za preuzimanje?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Tu arhivu GitHub automatski dodaje uz svako izdanje. Ona sadrži stranicu za preuzimanje i ovo
+        uputstvo, a ne aplikaciju. Za instalaciju je potreban samo fajl za vaš računar (<b>Windows-Setup.exe</b> ili
+        <b>.dmg</b>).</p></div></details>
+    <details><summary>Kome se prijavljuje problem u radu?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Pošaljite opis problema autoru; adresa je navedena u meniju aplikacije › „O aplikaciji“. Ako je
+        moguće, priložite fajl <code>greske.log</code>, koji se nalazi na sledećoj lokaciji:</p>
+        <ul class="dots"><li><b>Windows:</b> u adresnu traku programa File Explorer upišite <code>%APPDATA%\Revisio</code></li>
           <li><b>Mac:</b> Finder › <b>Idi › Idi u folder…</b> › <code>~/Library/Application Support/Revisio</code></li></ul></div></details>
   </div>
   <footer><span>Revisio · korisničko uputstvo</span><span class="sp"></span>
