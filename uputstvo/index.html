@@ -224,8 +224,8 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
   <div class="quick">
     <a href="#instalacija"><span class="num">3</span><b>Instalacija</b><span>Postupak za Windows i Mac.</span></a>
     <a href="#cuvanje"><span class="num">6</span><b>Čuvanje verzije</b><span>Osnovna radnja u svakodnevnom radu.</span></a>
-    <a href="#saradnja"><span class="num">10</span><b>Rad više autora</b><span>Paralelni rad i objedinjavanje u jedan dokument.</span></a>
-    <a href="#scenariji"><span class="num">15</span><b>Primeri primene</b><span>Postupci za najčešće situacije.</span></a>
+    <a href="#saradnja"><span class="num">11</span><b>Rad više autora</b><span>Paralelni rad i objedinjavanje u jedan dokument.</span></a>
+    <a href="#scenariji"><span class="num">16</span><b>Primeri primene</b><span>Postupci za najčešće situacije.</span></a>
   </div>
 </div>
 
@@ -237,12 +237,12 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
   <a href="#instalacija">3. Instalacija</a><a href="#registracija">4. Registracija</a><a href="#prvi-koraci">5. Prvo pokretanje</a>
   <div class="grp">Svakodnevni rad</div>
   <a href="#cuvanje">6. Čuvanje verzije</a><a href="#izmene">7. Pregled izmena</a><a href="#istorija">8. Istorija i poređenje</a>
-  <a href="#vracanje">9. Vraćanje i korpa</a>
+  <a href="#vracanje">9. Vraćanje i korpa</a><a href="#uredjivanje">10. Uređivanje istorije</a>
   <div class="grp">Zajednički rad</div>
-  <a href="#saradnja">10. Rad više autora</a><a href="#varijante">11. Varijante</a><a href="#spajanje">12. Spajanje</a>
-  <a href="#backup">13. Backup i razmena</a>
+  <a href="#saradnja">11. Rad više autora</a><a href="#varijante">12. Varijante</a><a href="#spajanje">13. Spajanje</a>
+  <a href="#backup">14. Backup i razmena</a>
   <div class="grp">Dodatno</div>
-  <a href="#nova-verzija">14. Ažuriranje aplikacije</a><a href="#scenariji">15. Primeri primene</a><a href="#pitanja">16. Česta pitanja</a>
+  <a href="#nova-verzija">15. Ažuriranje aplikacije</a><a href="#scenariji">16. Primeri primene</a><a href="#pitanja">17. Česta pitanja</a>
 </nav>
 
 <main>
@@ -268,7 +268,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
   <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
     <div><b>Zajednički rad više autora</b><p>Najveću prednost Revisio pruža pri radu u timu. Koautori rade istovremeno,
       svako na svom računaru i u svojoj varijanti, a njihovi delovi se spajanjem uklapaju u jedinstven fajl — bez ručnog
-      prenošenja teksta iz jedne kopije u drugu. Postupak je opisan u odeljku <a href="#saradnja">10. Rad više autora</a>.</p></div></div>
+      prenošenja teksta iz jedne kopije u drugu. Postupak je opisan u odeljku <a href="#saradnja">11. Rad više autora</a>.</p></div></div>
   <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
     <div><b>Fajlovi ostaju na istom mestu</b><p>Revisio ne premešta dokumente. Word i Excel se koriste kao i ranije, a
       verzije se čuvaju u skrivenom folderu unutar foldera projekta.</p></div></div>
@@ -453,7 +453,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       <li><b>Naziv projekta</b> (gore levo) otvara meni sa opcijama: prikaz foldera u sistemu, nedavni projekti i
         otvaranje drugog foldera.</li>
       <li>Dugmad <span class="ui">Preuzmi</span> i <span class="ui">Pošalji</span> služe za razmenu sa backup-om
-        (odeljak <a href="#backup">13</a>).</li>
+        (odeljak <a href="#backup">14</a>).</li>
       <li><b>Meni aplikacije</b> (inicijali, gore desno) sadrži ime korisnika, korpu, podešavanje backup-a, izbor svetle ili
         tamne teme, ovo uputstvo i podatke o aplikaciji.</li>
       <li><b>Leva traka</b> prikazuje istoriju verzija i izbor varijante, a <b>desni deo</b> sadržaj izabrane stavke.
@@ -605,10 +605,70 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       ekrana. Kasnije: meni aplikacije › <b>Korpa</b> › <span class="ui">Vrati</span>.</p></div></div>
 </section>
 
+<section class="ch" id="uredjivanje">
+  <div class="ch-head"><span class="num">10</span><div><h2>Uređivanje istorije</h2>
+    <p>Otkazivanje verzija, izmena opisa, objedinjavanje i poništavanje izmena.</p></div></div>
+  <div class="split">
+    <div class="prose">
+      <p>Istorija verzija ne mora da ostane onakva kakva je nastala. Verzija sačuvana greškom može se otkazati, opis
+        izmeniti, dve verzije objediniti u jednu, a izmene iz neke ranije verzije poništiti bez gubitka kasnijeg rada.</p>
+      <p>Radnje nad verzijom nalaze se u meniju <span class="ui">Još</span> u prikazu verzije (izaberite verziju u levoj
+        traci). Radnja <span class="ui">Dodaj u poslednju verziju</span> nalazi se u „Trenutnom stanju“, pored dugmeta
+        „Sačuvaj verziju“.</p>
+      <p>Svaka od ovih radnji može se poništiti dugmetom <span class="ui">Poništi</span> u obaveštenju koje se pojavi
+        odmah posle nje.</p>
+    </div>
+    <figure class="narrow"><div class="shot"><img src="img/22-radnje-verzije.webp" alt="Meni radnji nad verzijom" loading="lazy"></div></figure>
+  </div>
+  <table class="tbl">
+    <thead><tr><th>Radnja</th><th>Kada se koristi</th><th>Rezultat</th></tr></thead>
+    <tbody>
+      <tr><td><b>Dodaj u poslednju verziju</b></td><td>Posle čuvanja verzije primetili ste da je nešto izostalo.</td>
+        <td>Trenutne izmene ulaze u poslednju verziju i nova verzija ne nastaje. Ako je upisan opis, on zamenjuje
+        prethodni.</td></tr>
+      <tr><td><b>Izmeni opis</b></td><td>Opis verzije je netačan ili nepotpun.</td>
+        <td>Menja se samo opis; sadržaj verzije ostaje isti.</td></tr>
+      <tr><td><b>Objedini sa prethodnom verzijom</b></td><td>Dve uzastopne verzije čine jednu celinu.</td>
+        <td>Nastaje jedna verzija sa sadržajem novije i oba opisa. Fajlovi se ne menjaju.</td></tr>
+      <tr><td><b>Poništi izmene iz ove verzije</b></td><td>Izmene iz neke ranije verzije treba ukloniti, a kasniji rad
+        zadržati.</td>
+        <td>Nastaje nova verzija bez tih izmena. Pre čuvanja svaka izmena se pregleda, kao kod spajanja. Postojeće verzije
+        ostaju nepromenjene.</td></tr>
+      <tr><td><b>Otkaži ovu verziju</b><br><b>Otkaži sve verzije posle ove</b></td><td>Verzija je sačuvana greškom, ili
+        se rad nastavlja od ranije verzije.</td>
+        <td>Verzije nestaju iz istorije ove varijante. Bira se šta biva sa fajlovima (vidi ispod).</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Otkazivanje verzija</h3>
+  <p class="prose">Pri otkazivanju bira se jedna od dve mogućnosti:</p>
+  <ul class="dots">
+    <li><b>Zadrži trenutni sadržaj fajlova</b> — fajlovi se ne menjaju. Izmene iz otkazanih verzija ostaju u fajlovima
+      kao nesačuvane izmene, pa se mogu pregledati i sačuvati ponovo, na primer podeljene u drugačije verzije.</li>
+    <li><b>Vrati i fajlove</b> — fajlovi postaju kao u verziji koja posle otkazivanja postaje poslednja. Trenutni sadržaj,
+      zajedno sa nesačuvanim izmenama, čuva se u korpi.</li>
+  </ul>
+
+  <h3>Razlika između otkazivanja i poništavanja izmena</h3>
+  <div class="concepts">
+    <article class="concept"><header><b>Otkazivanje</b></header>
+      <p>Verzije se uklanjaju iz istorije, kao da nikada nisu sačuvane. Moguće je samo dok verzije nisu poslate u
+        backup.</p></article>
+    <article class="concept"><header><b>Poništavanje izmena</b></header>
+      <p>Dodaje se nova verzija koja uklanja izmene, a ranije verzije ostaju. Koristi se i za verzije koje su već poslate
+        u backup, jer ih koautori možda već imaju.</p></article>
+  </div>
+  <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
+    <div><b>Ograničenja</b><p>Verzija koja je već poslata u backup ne može se otkazati, objediniti niti joj se može menjati
+      opis — za nju se koristi „Poništi izmene iz ove verzije“. Isto važi za verziju od koje počinje neka druga varijanta.
+      Ako je backup podešen, ali trenutno nije dostupan (na primer USB disk nije priključen), ove radnje nisu moguće dok
+      backup ne postane dostupan, jer se ne može proveriti šta je već poslato.</p></div></div>
+</section>
+
 <p class="part">Zajednički rad</p>
 
 <section class="ch" id="saradnja">
-  <div class="ch-head"><span class="num">10</span><div><h2>Rad više autora</h2>
+  <div class="ch-head"><span class="num">11</span><div><h2>Rad više autora</h2>
     <p>Paralelni rad koautora i objedinjavanje njihovih delova u jedinstven dokument.</p></div></div>
   <div class="prose">
     <p>Pri zajedničkom pisanju koautori najčešće razmenjuju fajlove e-poštom i ručno prenose izmene iz jedne kopije u
@@ -690,7 +750,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 </section>
 
 <section class="ch" id="varijante">
-  <div class="ch-head"><span class="num">11</span><div><h2>Varijante</h2><p>Rad na izmenama bez uticaja na glavnu verziju.</p></div></div>
+  <div class="ch-head"><span class="num">12</span><div><h2>Varijante</h2><p>Rad na izmenama bez uticaja na glavnu verziju.</p></div></div>
   <div class="prose">
     <p><b>Varijanta</b> je zasebna linija rada na istom projektu. Svaka varijanta ima sopstvenu istoriju verzija, a fajlovi
       u folderu uvek odgovaraju varijanti koja je trenutno izabrana. Varijanta se preporučuje u sledećim slučajevima:</p>
@@ -719,10 +779,19 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
   <figure class="narrow"><div class="shot"><img src="img/14-nova-varijanta.webp" alt="Nova varijanta" loading="lazy"></div></figure>
   <p class="prose">U istom meniju varijanta se može preimenovati ili obrisati. Brisanje zahteva potvrdu i može se poništiti.
     Glavna varijanta ne može se obrisati.</p>
+  <h3>Prenos pojedinačne verzije iz druge varijante</h3>
+  <p class="prose">Kada iz druge varijante treba preuzeti samo izmene jedne verzije, a ne celu varijantu, u meniju varijanti
+    izaberite <b>Prenesi verziju iz varijante…</b> i zatim varijantu. Prikazuje se spisak verzija koje trenutna varijanta
+    nema; uz željenu verziju kliknite <span class="ui">Prenesi</span>. Izmene se pregledaju kao kod spajanja, a posle
+    potvrde nastaje nova verzija sa istim opisom i napomenom iz koje varijante potiče.</p>
+  <h3>Poređenje sa drugom varijantom</h3>
+  <p class="prose">U meniju varijanti izaberite <b>Uporedi sa varijantom…</b> i zatim varijantu. Prikazuju se sve razlike
+    između poslednjih verzija dve varijante, bez spajanja i bez promene fajlova. Isto poređenje dostupno je i u meniju
+    <b>Prikaži izmene u odnosu na</b>, u grupi „Poslednja verzija druge varijante“.</p>
 </section>
 
 <section class="ch" id="spajanje">
-  <div class="ch-head"><span class="num">12</span><div><h2>Spajanje</h2><p>Prenošenje odabranih izmena iz jedne varijante u drugu.</p></div></div>
+  <div class="ch-head"><span class="num">13</span><div><h2>Spajanje</h2><p>Prenošenje odabranih izmena iz jedne varijante u drugu.</p></div></div>
   <ol class="steps">
     <li><b>Izaberite ciljnu varijantu</b>Pređite na varijantu u koju se izmene prenose (najčešće „Glavna“). U njoj ne sme
       biti nesačuvanih izmena.</li>
@@ -753,7 +822,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 </section>
 
 <section class="ch" id="backup">
-  <div class="ch-head"><span class="num">13</span><div><h2>Backup i razmena</h2><p>Rezervna kopija istorije i razmena verzija sa koautorima.</p></div></div>
+  <div class="ch-head"><span class="num">14</span><div><h2>Backup i razmena</h2><p>Rezervna kopija istorije i razmena verzija sa koautorima.</p></div></div>
   <div class="split">
     <ol class="steps">
       <li><b>Otvorite podešavanje</b>Kliknite <span class="ui">Podesi backup</span> (gore desno) ili izaberite meni
@@ -765,7 +834,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
     <figure class="narrow"><div class="shot"><img src="img/09-backup.webp" alt="Podešavanje backup-a" loading="lazy"></div></figure>
   </div>
   <h3>Razmena sa koautorima</h3>
-  <p class="prose">Celokupan tok zajedničkog rada opisan je u odeljku <a href="#saradnja">10. Rad više autora</a>.
+  <p class="prose">Celokupan tok zajedničkog rada opisan je u odeljku <a href="#saradnja">11. Rad više autora</a>.
     Svakodnevna razmena obavlja se na sledeći način:</p>
   <ol class="steps">
     <li><b>Zajednički folder</b>Svi koautori za backup biraju <b>isti zajednički folder</b>.</li>
@@ -781,7 +850,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 <p class="part">Dodatno</p>
 
 <section class="ch" id="nova-verzija">
-  <div class="ch-head"><span class="num">14</span><div><h2>Ažuriranje aplikacije</h2><p>Revisio obaveštava o dostupnosti nove verzije.</p></div></div>
+  <div class="ch-head"><span class="num">15</span><div><h2>Ažuriranje aplikacije</h2><p>Revisio obaveštava o dostupnosti nove verzije.</p></div></div>
   <figure><div class="shot"><img src="img/11-nova-verzija.webp" alt="Obaveštenje o novoj verziji" loading="lazy"></div></figure>
   <ul class="dots">
     <li><b>Mac:</b> kliknite <span class="ui main">Ažuriraj</span>. Revisio preuzima novu verziju, zatvara se i ponovo
@@ -798,7 +867,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 </section>
 
 <section class="ch" id="scenariji">
-  <div class="ch-head"><span class="num">15</span><div><h2>Primeri primene</h2><p>Postupci za najčešće situacije.</p></div></div>
+  <div class="ch-head"><span class="num">16</span><div><h2>Primeri primene</h2><p>Postupci za najčešće situacije.</p></div></div>
 
   <article class="scenario"><h3>Slanje rada mentoru</h3>
     <p class="when">Cilj: kasnije videti sve izmene unete posle mentorovih komentara.</p>
@@ -830,6 +899,13 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       <li>Kada je uvod završen, u varijanti „Glavna“ izaberite <b>Spoji varijantu</b> › „Prerada uvoda“.</li>
       <li>Prihvatite predloge koji se odnose na uvod, odbacite nenamerne izmene na drugim mestima i razrešite sukobe.</li></ol></article>
 
+  <article class="scenario"><h3>Verzija sačuvana greškom</h3>
+    <p class="when">Cilj: ukloniti verziju koja ne treba da postoji, na primer sačuvanu pre završetka izmena.</p>
+    <ol><li>U levoj traci izaberite tu verziju, otvorite meni <b>Još</b> i izaberite <b>Otkaži ovu verziju</b>.</li>
+      <li>Izaberite <b>Zadrži trenutni sadržaj fajlova</b>: izmene ostaju u fajlovima kao nesačuvane.</li>
+      <li>Dovršite izmene i sačuvajte verziju ponovo, sa odgovarajućim opisom.</li>
+      <li>Ako je verzija već poslata u backup, umesto otkazivanja izaberite <b>Poništi izmene iz ove verzije</b>.</li></ol></article>
+
   <article class="scenario"><h3>Vraćanje obrisanog teksta</h3>
     <p class="when">Cilj: povratiti pasus koji postoji u nekoj od ranijih verzija.</p>
     <ol><li>U levoj traci izaberite verziju u kojoj pasus postoji.</li>
@@ -860,7 +936,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
 </section>
 
 <section class="ch" id="pitanja">
-  <div class="ch-head"><span class="num">16</span><div><h2>Česta pitanja</h2><p>Kliknite na pitanje da biste videli odgovor.</p></div></div>
+  <div class="ch-head"><span class="num">17</span><div><h2>Česta pitanja</h2><p>Kliknite na pitanje da biste videli odgovor.</p></div></div>
   <div class="faq">
     <details><summary>Da li se korišćenje aplikacije plaća?<svg class="i chev"><use href="#i-chev"/></svg></summary>
       <div class="a"><p>Ne. Aplikacija i registracija su besplatne. Registracija služi isključivo za aktivaciju aplikacije
