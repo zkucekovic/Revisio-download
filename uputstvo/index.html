@@ -659,8 +659,9 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
         u backup, jer ih koautori možda već imaju.</p></article>
   </div>
   <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
-    <div><b>Ograničenja</b><p>Verzija koja je već poslata u backup ne može se otkazati, objediniti niti joj se može menjati
-      opis — za nju se koristi „Poništi izmene iz ove verzije“. Isto važi za verziju od koje počinje neka druga varijanta.
+    <div><b>Ograničenja</b><p>Verzije poslate u backup označene su u levoj traci malom ikonom oblaka. Takva verzija ne
+      može se otkazati, objediniti niti joj se može menjati opis, jer je koautori možda već imaju — za nju se koristi
+      „Poništi izmene iz ove verzije“. Nedostupne radnje su u meniju „Još“ isključene, uz kratko objašnjenje. Isto važi za verziju od koje počinje neka druga varijanta.
       Ako je backup podešen, ali trenutno nije dostupan (na primer USB disk nije priključen), ove radnje nisu moguće dok
       backup ne postane dostupan, jer se ne može proveriti šta je već poslato.</p></div></div>
 </section>
@@ -845,6 +846,15 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
   <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
     <div><b>Varijante koautora</b><p>Dugme „Preuzmi“ preuzima i varijante koje je koautor napravio. One se pojavljuju u meniju
       varijanti, a vaši fajlovi se ne menjaju dok ne pređete na neku od njih.</p></div></div>
+  <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
+    <div><b>Brisanje i preimenovanje varijante</b><p>Kada obrišete ili preimenujete varijantu i kliknete „Pošalji“, promena
+      stiže i do koautora pri njihovom sledećem „Preuzmi“, uz obaveštenje ko ju je napravio. Ako koautor u toj varijanti
+      ima verzije koje još nije poslao, varijanta mu se ne briše — zadržava se, a o tome dobija obaveštenje.</p></div></div>
+  <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
+    <div><b>Folder projekta ne treba deliti preko Dropbox-a</b><p>Svaki koautor (i svaki računar) treba da ima svoj primerak
+      projekta, a preko Dropbox-a, OneDrive-a ili Google Drive-a deli se samo folder za backup. Ako dve osobe rade u istom
+      sinhronizovanom folderu projekta, istorija verzija može da se ošteti. Revisio prepoznaje projekat u takvom folderu
+      i na to upozorava.</p></div></div>
 </section>
 
 <p class="part">Dodatno</p>
@@ -961,6 +971,11 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
     <details><summary>Šta se dešava ako se Revisio deinstalira?<svg class="i chev"><use href="#i-chev"/></svg></summary>
       <div class="a"><p>Dokumenti i sve verzije ostaju u folderu projekta. Posle ponovne instalacije dovoljno je otvoriti isti
         folder.</p></div></details>
+    <details><summary>Može li folder projekta da bude u Dropbox-u ili OneDrive-u?<svg class="i chev"><use href="#i-chev"/></svg></summary>
+      <div class="a"><p>Može, ako projekat koristite samo na jednom računaru. Za rad na više računara ili sa koautorima
+        svaki računar treba da ima svoj primerak projekta van sinhronizovanog foldera, a u Dropbox-u ili OneDrive-u treba
+        da bude samo backup. Kada je projekat u sinhronizovanom folderu, Revisio prikazuje objašnjenje koje se zatvara
+        dugmetom „Razumem“.</p></div></details>
     <details><summary>Da li se mogu pratiti i druge vrste fajlova?<svg class="i chev"><use href="#i-chev"/></svg></summary>
       <div class="a"><p>Da. Čuvaju se verzije svih fajlova u folderu (PDF, slike, PowerPoint i dr.). Prikaz izmena postoji za
         Word i Excel fajlove.</p></div></details>
