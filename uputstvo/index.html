@@ -265,10 +265,22 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       <li>razmenu verzija sa koautorima i izbor izmena koje se prihvataju.</li>
     </ul>
   </div>
+  <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
+    <div><b>Revisio dopunjuje Word i AI asistente, ne zamenjuje ih</b><p>Word, Excel i asistenti veštačke inteligencije
+      ugrađeni u njih namenjeni su detaljnom uređivanju jednog dokumenta. Revisio ima drugu ulogu: on je trajan zapis
+      i urednički sto za ceo projekat — za sve njegove fajlove i za sve koji na njemu rade, bilo da su to autori ili
+      alati veštačke inteligencije. Tekst se piše i uređuje u programima na koje ste navikli, a Revisio beleži kako
+      je rad nastajao, čuva svaku fazu i omogućava da se izmene različitih autora uporede i objedine.</p></div></div>
   <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
     <div><b>Zajednički rad više autora</b><p>Najveću prednost Revisio pruža pri radu u timu. Koautori rade istovremeno,
       svako na svom računaru i u svojoj varijanti, a njihovi delovi se spajanjem uklapaju u jedinstven fajl — bez ručnog
       prenošenja teksta iz jedne kopije u drugu. Postupak je opisan u odeljku <a href="#saradnja">11. Rad više autora</a>.</p></div></div>
+  <div class="note tip"><span class="ni"><svg class="i"><use href="#i-info"/></svg></span>
+    <div><b>Trajan zapis o nastanku rada i izjava o upotrebi AI</b><p>Kada se u Word-u prihvate praćene izmene, trag o
+      tome ko je šta napisao nestaje. U Revisiu svaka sačuvana verzija trajno zadržava autora, datum i opis. Istorija
+      verzija tako postaje proverljiv zapis o nastanku rada: koji deo je napisao koji autor, kada i šta je menjano uz
+      pomoć alata veštačke inteligencije. Na tome se zasniva izjava o upotrebi AI koju časopisi sve češće traže.
+      Postupak je opisan u odeljku <a href="#poreklo">8. Istorija i poređenje › Zapis o nastanku rada</a>.</p></div></div>
   <div class="note ok"><span class="ni"><svg class="i"><use href="#i-check"/></svg></span>
     <div><b>Fajlovi ostaju na istom mestu</b><p>Revisio ne premešta dokumente. Word i Excel se koriste kao i ranije, a
       verzije se čuvaju u skrivenom folderu unutar foldera projekta.</p></div></div>
@@ -553,6 +565,28 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
     </div>
     <figure><div class="shot"><img src="img/08-poredjenje.webp" alt="Izbor verzije za poređenje" loading="lazy"></div></figure>
   </div>
+  <h3 id="poreklo">Zapis o nastanku rada (izjava o upotrebi AI)</h3>
+  <p class="prose">Funkcija „Praćenje izmena“ u Word-u beleži autora izmene samo dok izmena nije prihvaćena. Posle
+    prihvatanja tekst izgleda kao da ga je napisao vlasnik dokumenta. Revisio taj podatak ne gubi: svaka verzija trajno
+    zadržava ime autora koji ju je sačuvao, datum i opis, a verzije koautora primljene razmenom zadržavaju njihova imena.
+    Istorija verzija zato može da posluži kao dokaz o tome kako je rad nastajao, na primer za izjavu o upotrebi alata
+    veštačke inteligencije (AI) koju časopisi i fakulteti sve češće traže.</p>
+  <ol class="steps">
+    <li><b>Sačuvajte verziju pre upotrebe AI alata</b>Tako je jasno razgraničeno šta je postojalo pre nego što je alat
+      korišćen.</li>
+    <li><b>Posle rada sa alatom odmah sačuvajte novu verziju</b>U opisu navedite alat i namenu, na primer:
+      „Uvod jezički doteran uz pomoć alata Claude; sadržaj proverio autor“. Izmene koje je alat uneo tada čine jednu
+      zasebnu verziju i mogu se u svakom trenutku tačno pokazati.</li>
+    <li><b>Svoje dorade sačuvajte kao posebnu verziju</b>Ako tekst koji je predložio alat dalje menjate, sačuvajte te
+      izmene zasebno. Iz istorije se tada vidi šta je predložio alat, a šta je delo autora.</li>
+    <li><b>Pri pisanju izjave koristite istoriju</b>Spisak verzija sa opisima pokazuje gde je i u koje svrhe alat
+      korišćen. Po potrebi napravite <a href="#word-sa-izmenama">Word dokument sa označenim izmenama</a> za verziju u
+      kojoj je alat korišćen i priložite ga kao dokaz.</li>
+  </ol>
+  <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
+    <div><b>Revisio beleži, ali ne prepoznaje upotrebu AI</b><p>Aplikacija ne može sama da utvrdi da li je tekst napisao
+      čovek ili alat. Kao autor verzije beleži se osoba koja ju je sačuvala, a podatak o upotrebi alata postoji samo ako
+      je naveden u opisu. Zapis je pouzdan onoliko koliko se verzije redovno čuvaju i tačno opisuju.</p></div></div>
   <h3 id="word-sa-izmenama">Word dokument sa označenim izmenama</h3>
   <p class="prose">Časopisi pri reviziji rada, kao i mentori, često traže dokument u kome su izmene označene Word-ovom
     funkcijom „Praćenje izmena“ (Track Changes). Revisio takav dokument pravi za bilo koje dve verzije.</p>
@@ -894,6 +928,15 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
       <li>Izaberite novu verziju i u meniju „Prikaži izmene u odnosu na“ izaberite verziju „Predato časopisu“.</li>
       <li>Uz naziv fajla kliknite <b>Word sa izmenama</b> i sačuvajte dokument. Pošaljite ga časopisu zajedno sa
         konačnom verzijom rada.</li></ol></article>
+
+  <article class="scenario"><h3>Izjava o upotrebi AI za časopis</h3>
+    <p class="when">Cilj: tačno i proverljivo navesti gde je u radu korišćen alat veštačke inteligencije.</p>
+    <ol><li>Pre svake upotrebe AI alata sačuvajte verziju.</li>
+      <li>Odmah posle rada sa alatom sačuvajte novu verziju i u opisu navedite alat i namenu, na primer „Sažetak
+        skraćen uz pomoć alata Claude“.</li>
+      <li>Pri predaji rada pregledajte istoriju verzija: opisi pokazuju gde je i zašto alat korišćen, što je osnova za
+        izjavu.</li>
+      <li>Ako časopis zatraži dokaz, za verziju u kojoj je alat korišćen napravite <b>Word sa izmenama</b>.</li></ol></article>
 
   <article class="scenario"><h3>Promena stila citiranja</h3>
     <p class="when">Cilj: prilagoditi rad zahtevima časopisa bez menjanja glavne verzije.</p>
