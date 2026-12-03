@@ -463,7 +463,7 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
   <div class="split">
     <ul class="dots">
       <li><b>Naziv projekta</b> (gore levo) otvara meni sa opcijama: prikaz foldera u sistemu, nedavni projekti,
-        otvaranje drugog foldera i <span class="ui">Ukloni sa spiska projekata</span>.</li>
+        otvaranje drugog foldera i <span class="ui">Ukloni projekat…</span> (vidi ispod).</li>
       <li>Dugmad <span class="ui">Preuzmi</span> i <span class="ui">Pošalji</span> služe za razmenu sa backup-om
         (odeljak <a href="#backup">14</a>).</li>
       <li><b>Meni aplikacije</b> (inicijali, gore desno) sadrži ime korisnika, korpu, podešavanje backup-a, izbor svetle ili
@@ -473,12 +473,21 @@ dialog.zoom p{color:#e6e9ef;text-align:center;font-size:13px;margin:8px 0 0}
     </ul>
     <figure class="narrow"><div class="shot"><img src="img/19-meni.webp" alt="Meni aplikacije" loading="lazy"></div></figure>
   </div>
-  <p>Projekat koji vam više ne treba uklanja se sa spiska nedavnih dugmetom <b>×</b> pored njega na početnom ekranu
-    ili iz menija projekta (<span class="ui">Ukloni sa spiska projekata</span>). Folder, fajlovi i sačuvane verzije
-    ostaju netaknuti — kad taj folder ponovo otvorite, sve je tu kao pre.</p>
+  <h3 id="ukloni-projekat">Uklanjanje projekta</h3>
+  <p>Projekat koji vam više ne treba uklanja se iz menija projekta (<span class="ui">Ukloni projekat…</span>) ili
+    dugmetom <b>×</b> pored projekta na spisku nedavnih na početnom ekranu. Vaši fajlovi (dokumenti, tabele…) ostaju
+    netaknuti; birate jednu od dve mogućnosti:</p>
+  <ul class="dots">
+    <li><b>Samo ukloni sa spiska projekata</b> — projekat nestaje sa spiska, a sve sačuvane verzije ostaju u folderu.
+      Kad taj folder ponovo otvorite, sve je tu kao pre.</li>
+    <li><b>Ukloni i istoriju verzija</b> — sve sačuvane verzije, varijante i oznake idu u korpu za otpatke (na Mac-u
+      „Otpad“, na Windowsu „Korpa“) pod imenom „Istorija verzija Revisio – naziv projekta“. Dok korpu ne ispraznite,
+      istorija se može vratiti u folder projekta. Backup, ako ga imate, ostaje kakav je.</li>
+  </ul>
   <div class="note warn"><span class="ni"><svg class="i"><use href="#i-alert"/></svg></span>
-    <div><b>Skriveni folder ne treba brisati</b><p>Folder projekta sadrži skriveni folder sa istorijom verzija. Ako se on
-      obriše, Revisio će to prijaviti, ali se verzije mogu povratiti samo iz backup-a.</p></div></div>
+    <div><b>Skriveni folder ne treba brisati ručno</b><p>Folder projekta sadrži skriveni folder sa istorijom verzija. Ako se on
+      obriše ručno, Revisio će to prijaviti, ali se verzije mogu povratiti samo iz backup-a. Za uklanjanje istorije koristite
+      <span class="ui">Ukloni projekat…</span>.</p></div></div>
 </section>
 
 <p class="part">Svakodnevni rad</p>
